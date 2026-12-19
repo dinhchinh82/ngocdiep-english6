@@ -1,0 +1,528 @@
+{
+  "roadmap5Sessions": [
+    {
+      "session": 1,
+      "title": "Unit 1–2",
+      "tasks": "Học hiện tại đơn, trạng từ tần suất, sở hữu cách, giới từ; làm Ex.1–3."
+    },
+    {
+      "session": 2,
+      "title": "Unit 3–4",
+      "tasks": "Học hiện tại tiếp diễn, so sánh hơn; làm Ex.4–9."
+    },
+    {
+      "session": 3,
+      "title": "Unit 5–6",
+      "tasks": "Học danh từ, some/any, must/should; làm Ex.10–16, 19–20."
+    },
+    {
+      "session": 4,
+      "title": "Đề thử 1",
+      "tasks": "Bấm giờ 60 phút; nghe 2 lần; chữa lỗi sau khi làm."
+    },
+    {
+      "session": 5,
+      "title": "Đề thử 2 + Speaking",
+      "tasks": "Làm đề, chữa lỗi, nói 3 chủ đề (mỗi chủ đề khoảng 1 phút)."
+    }
+  ],
+  "grammarLessons": [
+    {
+      "id": "g1",
+      "number": 1,
+      "title": "1. Present simple / Hiện tại đơn",
+      "bodyHtml": "<b>S + V(s/es)</b> • Phủ định: S + don’t/doesn’t + V • Câu hỏi: Do/Does + S + V?<br/>Với be: am/is/are; không dùng do/does cùng be.<br/>Dùng cho thói quen, sự thật. Dấu hiệu: every day, usually, often.<br/><b>Ví dụ:</b> My brother plays football every day. (Anh trai em chơi bóng mỗi ngày.)<br/>Does she play football? — Yes, she does. <b>Lưu ý:</b> sau does/doesn’t dùng V nguyên mẫu.",
+      "formula": "S + V(s/es) · Phủ định: S + don’t/doesn’t + V · Hỏi: Do/Does + S + V? · Be: am/is/are",
+      "examples": [
+        {
+          "en": "My brother plays football every day.",
+          "vi": "Anh trai em chơi bóng đá mỗi ngày."
+        },
+        {
+          "en": "Does she play football? — Yes, she does.",
+          "vi": "Bạn ấy có chơi bóng đá không? — Có."
+        }
+      ],
+      "commonTraps": [
+        "Không dùng do/does cùng với động từ to be (am/is/are).",
+        "Sau does/doesn’t phải dùng động từ nguyên mẫu (không thêm -s/-es)."
+      ],
+      "unitIds": [
+        "u1"
+      ],
+      "practiceFilter": {
+        "grammarIds": [
+          "g1"
+        ]
+      }
+    },
+    {
+      "id": "g2",
+      "number": 2,
+      "title": "2. Adverbs of frequency / Trạng từ tần suất",
+      "bodyHtml": "always (luôn luôn) → usually → often → sometimes → rarely → never (không bao giờ).<br/>Đặt <b>trước động từ thường, sau am/is/are</b>: She often reads. / He is never late.<br/>How often ...? hỏi tần suất. Twice a week = hai lần mỗi tuần.",
+      "formula": "always → usually → often → sometimes → rarely → never (trước V thường, sau be)",
+      "examples": [
+        {
+          "en": "She often reads books after school.",
+          "vi": "Bạn ấy thường đọc sách sau giờ học."
+        },
+        {
+          "en": "He is never late for school.",
+          "vi": "Cậu ấy không bao giờ đi học muộn."
+        }
+      ],
+      "commonTraps": [
+        "Đặt trạng từ SAU am/is/are (\"is never\"), KHÔNG viết \"never is\".",
+        "Hỏi tần suất dùng \"How often...?\", trả lời \"Twice a week\"."
+      ],
+      "unitIds": [
+        "u1"
+      ],
+      "practiceFilter": {
+        "grammarIds": [
+          "g2"
+        ]
+      }
+    },
+    {
+      "id": "g3",
+      "number": 3,
+      "title": "3. Possessive case / Sở hữu cách",
+      "bodyHtml": "Một người: Mai’s pencil case (hộp bút của Mai). Số nhiều tận cùng bằng s: my sisters’ room (phòng của các chị/em gái). Số nhiều bất quy tắc: children’s toys. Không nhầm với dạng số nhiều thông thường.",
+      "formula": "1 người: Mai’s pencil case · Số nhiều tận cùng -s: sisters’ room · Bất quy tắc: children’s toys",
+      "examples": [
+        {
+          "en": "This is my two sisters’ bedroom.",
+          "vi": "Đây là phòng ngủ của hai chị gái em."
+        },
+        {
+          "en": "These are the children’s toys.",
+          "vi": "Đây là đồ chơi của bọn trẻ."
+        }
+      ],
+      "commonTraps": [
+        "Phân biệt số ít (\"my sister’s room\") và số nhiều (\"my two sisters’ room\").",
+        "Đừng nhầm sở hữu cách với danh từ số nhiều thông thường (brothers)."
+      ],
+      "unitIds": [
+        "u2"
+      ],
+      "practiceFilter": {
+        "grammarIds": [
+          "g3"
+        ]
+      }
+    },
+    {
+      "id": "g4",
+      "number": 4,
+      "title": "4. Prepositions of place / Giới từ chỉ vị trí",
+      "bodyHtml": "in: trong; on: trên (bề mặt); under: dưới; next to: cạnh; behind: phía sau; in front of: phía trước; between A and B: ở giữa A và B; opposite: đối diện.<br/>The picture is on the wall. / The cat is between the sofa and the TV cabinet.",
+      "formula": "in (trong) · on (trên bề mặt) · under (dưới) · next to (cạnh) · behind · in front of · between A and B · opposite",
+      "examples": [
+        {
+          "en": "The picture is on the wall.",
+          "vi": "Bức tranh ở trên tường."
+        },
+        {
+          "en": "The cat is between the sofa and the TV cabinet.",
+          "vi": "Con mèo ở giữa ghế sofa và kệ TV."
+        }
+      ],
+      "commonTraps": [
+        "Nhớ cặp từ \"between A and B\" (giữa hai vật).",
+        "Không viết \"behind of\" (chỉ có \"in front of\")."
+      ],
+      "unitIds": [
+        "u2"
+      ],
+      "practiceFilter": {
+        "grammarIds": [
+          "g4"
+        ]
+      }
+    },
+    {
+      "id": "g5",
+      "number": 5,
+      "title": "5. Present continuous / Hiện tại tiếp diễn",
+      "bodyHtml": "<b>S + am/is/are + V-ing</b> • Phủ định: S + am/is/are + not + V-ing.<br/>Dùng cho việc đang diễn ra (now, Look!, Listen!) hoặc kế hoạch đã sắp xếp trong tương lai gần.<br/>Look! Mai is riding her bike. (Nhìn kìa! Mai đang đi xe đạp.)<br/>We are visiting our grandparents next Sunday. (Chủ nhật tới chúng em sẽ thăm ông bà.)<br/>ride → riding; swim → swimming; play → playing.",
+      "formula": "S + am/is/are + V-ing · Phủ định: S + am/is/are + not + V-ing",
+      "examples": [
+        {
+          "en": "Look! Mai is riding her bike.",
+          "vi": "Nhìn kìa! Mai đang đi xe đạp."
+        },
+        {
+          "en": "We are visiting our grandparents next Sunday.",
+          "vi": "Chủ nhật tới chúng em sẽ thăm ông bà."
+        }
+      ],
+      "commonTraps": [
+        "Chú ý chính tả: ride → riding, swim → swimming, play → playing.",
+        "Dùng cho cả việc đang diễn ra (now, Look!, Listen!) và kế hoạch đã sắp xếp."
+      ],
+      "unitIds": [
+        "u3"
+      ],
+      "practiceFilter": {
+        "grammarIds": [
+          "g5"
+        ]
+      }
+    },
+    {
+      "id": "g6",
+      "number": 6,
+      "title": "6. Comparative adjectives / So sánh hơn",
+      "bodyHtml": "<b>S + be + adj-er / more + adj + than + ...</b><br/>small → smaller; big → bigger; nice → nicer; noisy → noisier; beautiful → more beautiful; exciting → more exciting.<br/>Bất quy tắc: good → better; bad → worse.<br/>Ha Noi is bigger than Hue. (Hà Nội lớn hơn Huế.)<br/>Không dùng more smaller hoặc gooder.",
+      "formula": "S + be + adj-er / more + adj + than + ... (Bất quy tắc: good → better; bad → worse)",
+      "examples": [
+        {
+          "en": "Ha Noi is bigger than Hue.",
+          "vi": "Hà Nội lớn hơn Huế."
+        },
+        {
+          "en": "Life in the city is more exciting than life in the countryside.",
+          "vi": "Cuộc sống ở thành phố sôi động hơn ở nông thôn."
+        }
+      ],
+      "commonTraps": [
+        "Không dùng \"more smaller\" hoặc \"gooder\".",
+        "Tính từ 2 âm tiết tận cùng -y đổi thành -ier (noisy → noisier)."
+      ],
+      "unitIds": [
+        "u4"
+      ],
+      "practiceFilter": {
+        "grammarIds": [
+          "g6"
+        ]
+      }
+    },
+    {
+      "id": "g7",
+      "number": 7,
+      "title": "7. Countable & uncountable nouns / Danh từ đếm được và không đếm được",
+      "bodyHtml": "a book / two books; a friend / many friends — milk, water, money, sun cream, food (khi nói chung)<br>many, a few + N số nhiều; How many ...? — much, a little + N; How much ...?<br>There are some books. — There is some milk.",
+      "formula": "Đếm được (C): many, a few, How many · Không đếm được (U): much, a little, How much",
+      "examples": [
+        {
+          "en": "There are some books. How many students are there?",
+          "vi": "Có vài quyển sách. Có bao nhiêu học sinh?"
+        },
+        {
+          "en": "There isn’t much milk. Can I have a little water?",
+          "vi": "Không có nhiều sữa. Em xin một ít nước được không?"
+        }
+      ],
+      "commonTraps": [
+        "milk, water, money, sun cream, food (nói chung) là không đếm được.",
+        "Không dùng \"many\" hoặc \"a few\" trước danh từ không đếm được."
+      ],
+      "unitIds": [
+        "u5"
+      ],
+      "practiceFilter": {
+        "grammarIds": [
+          "g7"
+        ]
+      }
+    },
+    {
+      "id": "g8",
+      "number": 8,
+      "title": "8. Must / Mustn’t (bắt buộc / cấm)",
+      "bodyHtml": "<b>S + must/mustn’t + V nguyên mẫu.</b> You must follow the rules. (Em phải tuân thủ nội quy.) You mustn’t swim here. (Cấm bơi ở đây.) Mustn’t không có nghĩa là “không cần”.",
+      "formula": "S + must / mustn’t + V nguyên mẫu (bắt buộc / cấm đoán)",
+      "examples": [
+        {
+          "en": "You must follow the rules.",
+          "vi": "Em phải tuân thủ nội quy."
+        },
+        {
+          "en": "You mustn’t swim here.",
+          "vi": "Cấm bơi ở đây."
+        }
+      ],
+      "commonTraps": [
+        "Mustn’t nghĩa là \"CẤM\", không phải \"không cần\".",
+        "Sau must/mustn’t không thêm \"to\", \"-s\" hay \"-ing\"."
+      ],
+      "unitIds": [
+        "u5"
+      ],
+      "practiceFilter": {
+        "grammarIds": [
+          "g8"
+        ]
+      }
+    },
+    {
+      "id": "g9",
+      "number": 9,
+      "title": "9. Should / Shouldn’t (nên / không nên)",
+      "bodyHtml": "<b>S + should/shouldn’t + V nguyên mẫu.</b> You should visit your grandparents at Tet. / You shouldn’t break things. Không thêm to, -s hoặc -ing sau should.",
+      "formula": "S + should / shouldn’t + V nguyên mẫu (lời khuyên: nên / không nên)",
+      "examples": [
+        {
+          "en": "You should visit your grandparents at Tet.",
+          "vi": "Em nên thăm ông bà vào dịp Tết."
+        },
+        {
+          "en": "You shouldn’t break things.",
+          "vi": "Em không nên làm vỡ đồ đạc."
+        }
+      ],
+      "commonTraps": [
+        "Không thêm \"to\", \"-s\" hoặc \"-ing\" sau should/shouldn’t.",
+        "Không dùng \"don’t should\"."
+      ],
+      "unitIds": [
+        "u6"
+      ],
+      "practiceFilter": {
+        "grammarIds": [
+          "g9"
+        ]
+      }
+    },
+    {
+      "id": "g10",
+      "number": 10,
+      "title": "10. Some / Any (một ít, một vài)",
+      "bodyHtml": "some thường dùng trong câu khẳng định, any thường dùng trong câu hỏi và phủ định. Some cũng dùng trong lời mời/yêu cầu lịch sự: Can I have some water, please?<br/>We need some sun cream and a sleeping bag. / There isn’t any milk. / Are there any flowers?",
+      "formula": "some: câu khẳng định, lời mời/yêu cầu lịch sự · any: câu phủ định & câu hỏi",
+      "examples": [
+        {
+          "en": "We need some sun cream and a sleeping bag.",
+          "vi": "Chúng ta cần ít kem chống nắng và một túi ngủ."
+        },
+        {
+          "en": "There isn’t any milk. / Can I have some water, please?",
+          "vi": "Không còn sữa. / Cho em xin ít nước được không ạ?"
+        }
+      ],
+      "commonTraps": [
+        "Lời mời/yêu cầu lịch sự (\"Can I have...?\", \"Would you like...?\") dùng SOME, không dùng any.",
+        "Trong câu phủ định (\"There aren’t... / There isn’t...\") dùng ANY."
+      ],
+      "unitIds": [
+        "u6",
+        "u5"
+      ],
+      "practiceFilter": {
+        "grammarIds": [
+          "g10"
+        ]
+      }
+    }
+  ],
+  "bonusGrammarTip": {
+    "title": "Mẹo thêm: there is / there are và giới từ thời gian",
+    "bodyHtml": "There is + danh từ số ít/không đếm được; There are + danh từ số nhiều.<br/>at + giờ; on + ngày/thứ; in + tháng/năm; from ... to ... = từ ... đến ..."
+  },
+  "phoneticsLessons": [
+    {
+      "id": "phon-1",
+      "title": "Pronunciation / Phát âm",
+      "bodyHtml": "/ɑː/ – /ʌ/ — smart, park, scarf – mother, brother, Monday. Chú ý: warm không cùng âm với smart; homework có /əʊ/ ở phần o.<br>/s/ – /z/ – /ɪz/ — books, maps, clocks /s/; bags, rulers, beds /z/; houses, watches, dishes /ɪz/.<br>/b/ – /p/ — beach, bathroom – palace, ponytail. Chú ý b câm trong climb và p câm trong cupboard.<br>/ɪ/ – /iː/ — cinema, historic, building – cheap, street, peaceful. Quiet có /aɪ/, breakfast có /e/.<br>/t/ – /d/ — travel, forest – day, door. Chú ý chữ t câm trong listen.<br>/s/ – /ʃ/ — sweep, sticky, special (âm đầu /s/) – sugar, shop (âm đầu /ʃ/)."
+    },
+    {
+      "id": "phon-2",
+      "title": "Quy tắc đọc đuôi -s / -es",
+      "bodyHtml": "<b>/s/</b> sau các âm vô thanh /p, t, k, f, θ/: maps, books.<br/><b>/ɪz/</b> sau /s, z, ʃ, ʒ, tʃ, dʒ/: boxes, watches.<br/><b>/z/</b> sau các âm còn lại: bags, pencils, rivers.<br/>Xét âm cuối trước đuôi -s/-es, không chỉ nhìn chữ cái."
+    },
+    {
+      "id": "phon-3",
+      "title": "Word stress / Trọng âm",
+      "bodyHtml": "Dấu ˈ chỉ âm tiết được nhấn. Nhiều danh từ và tính từ hai âm tiết nhấn âm đầu, nhưng có ngoại lệ; phải nhớ theo từ.<br/>Nhấn đầu: <b>STU</b>dent, <b>MOD</b>ern, <b>IS</b>land, <b>PIC</b>nic, <b>PA</b>tient, <b>DRAG</b>on.<br/>Nhấn sau: po<b>LICE</b>, ho<b>TEL</b>, bam<b>BOO</b>, re<b>LAX</b>, be<b>TWEEN</b>, po<b>LITE</b>, re<b>CEIVE</b>.<br/>Từ dài: <b>DIC</b>tionary, vo<b>CAB</b>ulary, cre<b>A</b>tive, fan<b>TAS</b>tic, pa<b>GO</b>da, a<b>MAZ</b>ing."
+    },
+    {
+      "id": "phon-4",
+      "title": "Mẹo làm Reading & Writing",
+      "bodyHtml": "Đọc câu hỏi trước, tìm từ khóa trong đoạn; gạch chân NOT/OPPOSITE; đừng suy diễn ngoài văn bản. Với sắp xếp câu, tìm First → Then/After → Finally. Khi viết, kiểm tra chủ ngữ, động từ, giới từ và thì trước khi chọn."
+    }
+  ],
+  "minimalPairs": [
+    {
+      "pair": "/ɑː/ – /ʌ/",
+      "items": [
+        "smart – mother",
+        "park – brother",
+        "scarf – Monday"
+      ],
+      "note": "Lưu ý: warm (/ɔː/), homework (/əʊ/). UK English."
+    },
+    {
+      "pair": "/s/ – /z/ – /ɪz/",
+      "items": [
+        "books /s/ – bags /z/",
+        "maps /s/ – rulers /z/",
+        "watches /ɪz/ – dishes /ɪz/"
+      ],
+      "note": "Xét âm cuối trước đuôi -s/-es."
+    },
+    {
+      "pair": "/b/ – /p/",
+      "items": [
+        "beach – palace",
+        "bathroom – ponytail"
+      ],
+      "note": "Chữ b câm trong climb; p câm trong cupboard."
+    },
+    {
+      "pair": "/ɪ/ – /iː/",
+      "items": [
+        "cinema – cheap",
+        "historic – street",
+        "building – peaceful"
+      ],
+      "note": "quiet có /aɪ/, breakfast có /e/."
+    },
+    {
+      "pair": "/t/ – /d/",
+      "items": [
+        "travel – day",
+        "forest – door"
+      ],
+      "note": "Chữ t câm trong listen."
+    },
+    {
+      "pair": "/s/ – /ʃ/",
+      "items": [
+        "sweep – sugar",
+        "sticky – shop"
+      ],
+      "note": "sugar bắt đầu bằng /ʃ/ dù viết bằng s."
+    }
+  ],
+  "speakingTopics": [
+    {
+      "id": "sp-friends",
+      "title": "1. My best friend",
+      "titleVi": "Bạn thân của em",
+      "unitIds": [
+        "u3"
+      ],
+      "outline": "name → age/appearance → personality → activities → why you like your friend.",
+      "sampleEn": "My best friend is Mai. She is twelve years old. She is tall and has long black hair. She is friendly and helpful. We often do our homework together and play badminton after school. I like her because she always helps me when I have a problem.",
+      "guidingQuestions": [
+        "What is your best friend like?",
+        "What do you often do together?",
+        "Why do you like your friend?"
+      ],
+      "checklist": [
+        "Nói đủ 5–7 câu theo dàn ý (không đọc giấy)",
+        "Dùng đúng thì hiện tại đơn & động từ have/has",
+        "Dùng ít nhất 2 từ vựng tính cách / ngoại hình Unit 3",
+        "Nói rõ ràng, liền mạch trong khoảng 60 giây"
+      ]
+    },
+    {
+      "id": "sp-neighbourhood",
+      "title": "2. My neighbourhood",
+      "titleVi": "Khu phố của em",
+      "unitIds": [
+        "u4"
+      ],
+      "outline": "location → places → likes/dislikes → comparison.",
+      "sampleEn": "I live in a neighbourhood in Ha Noi. There is a park, a market and a school near my house. I like the park because it is peaceful. I often go for a walk there with my family. My street is sometimes noisy because there are many cars, but I really like my neighbourhood.",
+      "guidingQuestions": [
+        "Where do you live?",
+        "What is near your house?",
+        "What do you like or dislike about your neighbourhood?"
+      ],
+      "checklist": [
+        "Nói đủ 5–7 câu theo dàn ý (không đọc giấy)",
+        "Dùng đúng there is / there are và so sánh hơn (nếu có)",
+        "Dùng ít nhất 2 từ vựng khu phố Unit 4 (peaceful, noisy, market...)",
+        "Nói rõ ràng, liền mạch trong khoảng 60 giây"
+      ]
+    },
+    {
+      "id": "sp-tet",
+      "title": "3. My Tet holiday",
+      "titleVi": "Ngày Tết của em",
+      "unitIds": [
+        "u6"
+      ],
+      "outline": "before Tet → during Tet → food → advice/feelings.",
+      "sampleEn": "Tet is my favourite holiday. Before Tet, my family cleans and decorates our house. We buy peach blossoms and make banh chung. At Tet, I wear new clothes, visit my grandparents and get lucky money. We should wish everyone good health. We shouldn’t say bad words. I love Tet because my family spends time together.",
+      "guidingQuestions": [
+        "What do you do before Tet?",
+        "What food do you eat?",
+        "What should or shouldn’t people do at Tet?"
+      ],
+      "checklist": [
+        "Nói đủ 5–7 câu theo dàn ý (không đọc giấy)",
+        "Dùng đúng should / shouldn’t + V nguyên mẫu",
+        "Dùng ít nhất 2 từ vựng ngày Tết Unit 6 (peach blossom, lucky money...)",
+        "Nói rõ ràng, liền mạch trong khoảng 60 giây"
+      ]
+    }
+  ],
+  "preExamChecklist": [
+    "Em có thể nói 5–7 câu về mỗi chủ đề mà không đọc giấy.",
+    "Em biết khi nào thêm -s/-es, khi nào dùng am/is/are + V-ing.",
+    "Em phân biệt mustn’t và shouldn’t, many và much, some và any.",
+    "Em đã làm ít nhất hai đề thử, chữa và làm lại câu sai."
+  ],
+  "usefulPhrases": [
+    {
+      "en": "do homework / do judo",
+      "vi": "làm bài tập / tập judo"
+    },
+    {
+      "en": "play football / play games",
+      "vi": "chơi bóng đá / chơi trò chơi"
+    },
+    {
+      "en": "be good at drawing",
+      "vi": "giỏi vẽ"
+    },
+    {
+      "en": "from Monday to Friday",
+      "vi": "từ thứ Hai đến thứ Sáu"
+    },
+    {
+      "en": "next to the library",
+      "vi": "bên cạnh thư viện"
+    },
+    {
+      "en": "on Saturday / at 7 a.m. / in January",
+      "vi": "vào thứ Bảy / lúc 7 giờ sáng / vào tháng Một"
+    },
+    {
+      "en": "Happy New Year! – The same to you!",
+      "vi": "Chúc mừng năm mới! – Bạn cũng vậy nhé!"
+    }
+  ],
+  "synonymsAntonyms": [
+    {
+      "expr": "peaceful ≈ quiet, calm (yên tĩnh) ↔ noisy (ồn ào)",
+      "unitIds": [
+        "u4"
+      ]
+    },
+    {
+      "expr": "amazing ≈ wonderful (tuyệt vời)",
+      "unitIds": [
+        "u5"
+      ]
+    },
+    {
+      "expr": "interesting (thú vị) ↔ boring (nhàm chán)",
+      "unitIds": [
+        "u1"
+      ]
+    },
+    {
+      "expr": "big (lớn) ↔ small (nhỏ); narrow (hẹp) ↔ wide (rộng)",
+      "unitIds": [
+        "u4"
+      ]
+    }
+  ]
+}

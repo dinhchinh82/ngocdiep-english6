@@ -1,0 +1,2108 @@
+[
+  {
+    "id": "t2-1",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 1,
+    "skill": "listening",
+    "kind": "mcq",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [],
+    "difficulty": "unknown",
+    "prompt": "What is Nam’s favourite room?",
+    "options": [
+      {
+        "id": "t2-1:opt0",
+        "text": "The kitchen"
+      },
+      {
+        "id": "t2-1:opt1",
+        "text": "The living room"
+      },
+      {
+        "id": "t2-1:opt2",
+        "text": "His bedroom"
+      },
+      {
+        "id": "t2-1:opt3",
+        "text": "The bathroom"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-1:opt2"
+      ]
+    },
+    "explanationVi": "His bedroom is his favourite room.",
+    "groupId": "grp-t2-l1",
+    "audioRef": "t2-1.mp3",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q1",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-2",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 2,
+    "skill": "listening",
+    "kind": "mcq",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [],
+    "difficulty": "unknown",
+    "prompt": "Where is the bookshelf?",
+    "options": [
+      {
+        "id": "t2-2:opt0",
+        "text": "Next to the desk"
+      },
+      {
+        "id": "t2-2:opt1",
+        "text": "Under the bed"
+      },
+      {
+        "id": "t2-2:opt2",
+        "text": "Behind the door"
+      },
+      {
+        "id": "t2-2:opt3",
+        "text": "In the kitchen"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-2:opt0"
+      ]
+    },
+    "explanationVi": "The bookshelf is next to the desk.",
+    "groupId": "grp-t2-l1",
+    "audioRef": "t2-1.mp3",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q2",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-3",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 3,
+    "skill": "listening",
+    "kind": "mcq",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [],
+    "difficulty": "unknown",
+    "prompt": "Who does Nam share his bedroom with?",
+    "options": [
+      {
+        "id": "t2-3:opt0",
+        "text": "His cousin"
+      },
+      {
+        "id": "t2-3:opt1",
+        "text": "His friend"
+      },
+      {
+        "id": "t2-3:opt2",
+        "text": "His younger sister"
+      },
+      {
+        "id": "t2-3:opt3",
+        "text": "His older brother"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-3:opt3"
+      ]
+    },
+    "explanationVi": "He shares it with his older brother.",
+    "groupId": "grp-t2-l1",
+    "audioRef": "t2-1.mp3",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q3",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-4",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 4,
+    "skill": "listening",
+    "kind": "mcq",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [],
+    "difficulty": "unknown",
+    "prompt": "What does Nam often do in his room?",
+    "options": [
+      {
+        "id": "t2-4:opt0",
+        "text": "Watch TV"
+      },
+      {
+        "id": "t2-4:opt1",
+        "text": "Read books"
+      },
+      {
+        "id": "t2-4:opt2",
+        "text": "Cook dinner"
+      },
+      {
+        "id": "t2-4:opt3",
+        "text": "Play football"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-4:opt1"
+      ]
+    },
+    "explanationVi": "He often reads books there.",
+    "groupId": "grp-t2-l1",
+    "audioRef": "t2-1.mp3",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q4",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-5",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 5,
+    "skill": "listening",
+    "kind": "tf",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ],
+    "grammarIds": [],
+    "difficulty": "unknown",
+    "prompt": "Mai lives near a park.",
+    "options": [
+      {
+        "id": "t2-5:opt0",
+        "text": "True"
+      },
+      {
+        "id": "t2-5:opt1",
+        "text": "False"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-5:opt0"
+      ]
+    },
+    "explanationVi": "There is a park next to her house.",
+    "groupId": "grp-t2-l2",
+    "audioRef": "t2-2.mp3",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q5",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-6",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 6,
+    "skill": "listening",
+    "kind": "tf",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ],
+    "grammarIds": [],
+    "difficulty": "unknown",
+    "prompt": "There is a cinema in her neighbourhood.",
+    "options": [
+      {
+        "id": "t2-6:opt0",
+        "text": "True"
+      },
+      {
+        "id": "t2-6:opt1",
+        "text": "False"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-6:opt1"
+      ]
+    },
+    "explanationVi": "There isn’t a cinema.",
+    "groupId": "grp-t2-l2",
+    "audioRef": "t2-2.mp3",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q6",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-7",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 7,
+    "skill": "listening",
+    "kind": "tf",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ],
+    "grammarIds": [],
+    "difficulty": "unknown",
+    "prompt": "Her street is quiet at weekends.",
+    "options": [
+      {
+        "id": "t2-7:opt0",
+        "text": "True"
+      },
+      {
+        "id": "t2-7:opt1",
+        "text": "False"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-7:opt1"
+      ]
+    },
+    "explanationVi": "It is crowded and noisy at weekends.",
+    "groupId": "grp-t2-l2",
+    "audioRef": "t2-2.mp3",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q7",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-8",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 8,
+    "skill": "listening",
+    "kind": "tf",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ],
+    "grammarIds": [],
+    "difficulty": "unknown",
+    "prompt": "Mai likes walking in the park with her mother.",
+    "options": [
+      {
+        "id": "t2-8:opt0",
+        "text": "True"
+      },
+      {
+        "id": "t2-8:opt1",
+        "text": "False"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-8:opt0"
+      ]
+    },
+    "explanationVi": "She likes walking there with her mum.",
+    "groupId": "grp-t2-l2",
+    "audioRef": "t2-2.mp3",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q8",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-9",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 9,
+    "skill": "phonetics",
+    "kind": "mcq",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "school"
+    ],
+    "grammarIds": [],
+    "phoneticsSubskill": "sound",
+    "soundPair": "/ɑː/-/ʌ/",
+    "difficulty": "unknown",
+    "prompt": "Choose the word with a different sound.",
+    "options": [
+      {
+        "id": "t2-9:opt0",
+        "text": "p<u>ar</u>k"
+      },
+      {
+        "id": "t2-9:opt1",
+        "text": "w<u>ar</u>m"
+      },
+      {
+        "id": "t2-9:opt2",
+        "text": "sm<u>ar</u>t"
+      },
+      {
+        "id": "t2-9:opt3",
+        "text": "sc<u>ar</u>f"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-9:opt1"
+      ]
+    },
+    "explanationVi": "warm /ɔː/; others /ɑː/ in British English.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q9",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-10",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 10,
+    "skill": "phonetics",
+    "kind": "mcq",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [],
+    "phoneticsSubskill": "sound",
+    "soundPair": "/s/-/z/-/ɪz/",
+    "difficulty": "unknown",
+    "prompt": "Choose the word with a different sound.",
+    "options": [
+      {
+        "id": "t2-10:opt0",
+        "text": "box<u>es</u>"
+      },
+      {
+        "id": "t2-10:opt1",
+        "text": "watch<u>es</u>"
+      },
+      {
+        "id": "t2-10:opt2",
+        "text": "bag<u>s</u>"
+      },
+      {
+        "id": "t2-10:opt3",
+        "text": "dish<u>es</u>"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-10:opt2"
+      ]
+    },
+    "explanationVi": "bags /z/; others /ɪz/.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q10",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-11",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 11,
+    "skill": "phonetics",
+    "kind": "mcq",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ],
+    "grammarIds": [],
+    "phoneticsSubskill": "sound",
+    "soundPair": "/ɪ/-/iː/",
+    "difficulty": "unknown",
+    "prompt": "Choose the word with a different sound.",
+    "options": [
+      {
+        "id": "t2-11:opt0",
+        "text": "c<u>i</u>nema"
+      },
+      {
+        "id": "t2-11:opt1",
+        "text": "qu<u>i</u>et"
+      },
+      {
+        "id": "t2-11:opt2",
+        "text": "v<u>i</u>sit"
+      },
+      {
+        "id": "t2-11:opt3",
+        "text": "h<u>i</u>storic"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-11:opt1"
+      ]
+    },
+    "explanationVi": "quiet /aɪ/; others /ɪ/.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q11",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-12",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 12,
+    "skill": "phonetics",
+    "kind": "mcq",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "daily-routines"
+    ],
+    "grammarIds": [],
+    "phoneticsSubskill": "sound",
+    "soundPair": "/s/-/ʃ/",
+    "difficulty": "unknown",
+    "prompt": "Choose the word with a different sound.",
+    "options": [
+      {
+        "id": "t2-12:opt0",
+        "text": "<u>s</u>ugar"
+      },
+      {
+        "id": "t2-12:opt1",
+        "text": "<u>s</u>weep"
+      },
+      {
+        "id": "t2-12:opt2",
+        "text": "<u>s</u>tick"
+      },
+      {
+        "id": "t2-12:opt3",
+        "text": "<u>s</u>un"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-12:opt0"
+      ]
+    },
+    "explanationVi": "sugar /ʃ/; others /s/.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q12",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-13",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 13,
+    "skill": "phonetics",
+    "kind": "mcq",
+    "unitIds": [
+      "u3"
+    ],
+    "topicIds": [],
+    "grammarIds": [],
+    "phoneticsSubskill": "stress",
+    "difficulty": "unknown",
+    "prompt": "Choose the word with a different stress pattern.",
+    "options": [
+      {
+        "id": "t2-13:opt0",
+        "text": "clever"
+      },
+      {
+        "id": "t2-13:opt1",
+        "text": "funny"
+      },
+      {
+        "id": "t2-13:opt2",
+        "text": "polite"
+      },
+      {
+        "id": "t2-13:opt3",
+        "text": "patient"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-13:opt2"
+      ]
+    },
+    "explanationVi": "polite: stress on syllable 2.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q13",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-14",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 14,
+    "skill": "phonetics",
+    "kind": "mcq",
+    "unitIds": [
+      "u4",
+      "u6"
+    ],
+    "topicIds": [],
+    "grammarIds": [],
+    "phoneticsSubskill": "stress",
+    "difficulty": "unknown",
+    "prompt": "Choose the word with a different stress pattern.",
+    "options": [
+      {
+        "id": "t2-14:opt0",
+        "text": "pagoda"
+      },
+      {
+        "id": "t2-14:opt1",
+        "text": "calendar"
+      },
+      {
+        "id": "t2-14:opt2",
+        "text": "furniture"
+      },
+      {
+        "id": "t2-14:opt3",
+        "text": "relative"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-14:opt0"
+      ]
+    },
+    "explanationVi": "pagoda: stress on syllable 2.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q14",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-15",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 15,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "daily-routines"
+    ],
+    "grammarIds": [
+      "g1"
+    ],
+    "difficulty": "unknown",
+    "prompt": "My father _____ to work at seven every day.",
+    "options": [
+      {
+        "id": "t2-15:opt0",
+        "text": "go"
+      },
+      {
+        "id": "t2-15:opt1",
+        "text": "is going"
+      },
+      {
+        "id": "t2-15:opt2",
+        "text": "goes"
+      },
+      {
+        "id": "t2-15:opt3",
+        "text": "going"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-15:opt2"
+      ]
+    },
+    "explanationVi": "Present simple, father goes.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q15",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-16",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 16,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u3"
+    ],
+    "topicIds": [
+      "daily-routines"
+    ],
+    "grammarIds": [
+      "g5"
+    ],
+    "difficulty": "unknown",
+    "prompt": "We _____ our grandparents this weekend. We have bought the tickets.",
+    "options": [
+      {
+        "id": "t2-16:opt0",
+        "text": "are visiting"
+      },
+      {
+        "id": "t2-16:opt1",
+        "text": "is visiting"
+      },
+      {
+        "id": "t2-16:opt2",
+        "text": "visits"
+      },
+      {
+        "id": "t2-16:opt3",
+        "text": "visiting"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-16:opt0"
+      ]
+    },
+    "explanationVi": "Arranged future plan.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q16",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-17",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 17,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [
+      "g4"
+    ],
+    "difficulty": "unknown",
+    "prompt": "The pictures are _____ the wall.",
+    "options": [
+      {
+        "id": "t2-17:opt0",
+        "text": "in"
+      },
+      {
+        "id": "t2-17:opt1",
+        "text": "on"
+      },
+      {
+        "id": "t2-17:opt2",
+        "text": "between"
+      },
+      {
+        "id": "t2-17:opt3",
+        "text": "under"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-17:opt1"
+      ]
+    },
+    "explanationVi": "on the wall.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q17",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-18",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 18,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ],
+    "grammarIds": [
+      "g6"
+    ],
+    "difficulty": "unknown",
+    "prompt": "Life in the countryside is _____ than life in the city.",
+    "options": [
+      {
+        "id": "t2-18:opt0",
+        "text": "peaceful"
+      },
+      {
+        "id": "t2-18:opt1",
+        "text": "peacefuler"
+      },
+      {
+        "id": "t2-18:opt2",
+        "text": "most peaceful"
+      },
+      {
+        "id": "t2-18:opt3",
+        "text": "more peaceful"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-18:opt3"
+      ]
+    },
+    "explanationVi": "more + long adjective + than.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q18",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-19",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 19,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "school"
+    ],
+    "grammarIds": [
+      "g6"
+    ],
+    "difficulty": "unknown",
+    "prompt": "Your English is _____ than mine.",
+    "options": [
+      {
+        "id": "t2-19:opt0",
+        "text": "gooder"
+      },
+      {
+        "id": "t2-19:opt1",
+        "text": "best"
+      },
+      {
+        "id": "t2-19:opt2",
+        "text": "better"
+      },
+      {
+        "id": "t2-19:opt3",
+        "text": "more good"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-19:opt2"
+      ]
+    },
+    "explanationVi": "good → better.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q19",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-20",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 20,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "daily-routines"
+    ],
+    "grammarIds": [
+      "g7"
+    ],
+    "difficulty": "unknown",
+    "prompt": "Can I have _____ water, please?",
+    "options": [
+      {
+        "id": "t2-20:opt0",
+        "text": "a few"
+      },
+      {
+        "id": "t2-20:opt1",
+        "text": "a little"
+      },
+      {
+        "id": "t2-20:opt2",
+        "text": "many"
+      },
+      {
+        "id": "t2-20:opt3",
+        "text": "a"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-20:opt1"
+      ]
+    },
+    "explanationVi": "a little + uncountable water.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q20",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-21",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 21,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u1",
+      "u5"
+    ],
+    "topicIds": [
+      "school"
+    ],
+    "grammarIds": [
+      "g7"
+    ],
+    "difficulty": "unknown",
+    "prompt": "How _____ classrooms are there in your school?",
+    "options": [
+      {
+        "id": "t2-21:opt0",
+        "text": "much"
+      },
+      {
+        "id": "t2-21:opt1",
+        "text": "often"
+      },
+      {
+        "id": "t2-21:opt2",
+        "text": "long"
+      },
+      {
+        "id": "t2-21:opt3",
+        "text": "many"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-21:opt3"
+      ]
+    },
+    "explanationVi": "How many + countable plural.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q21",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-22",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 22,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [
+      "g10"
+    ],
+    "difficulty": "unknown",
+    "prompt": "There aren’t _____ flowers in the garden.",
+    "options": [
+      {
+        "id": "t2-22:opt0",
+        "text": "some"
+      },
+      {
+        "id": "t2-22:opt1",
+        "text": "much"
+      },
+      {
+        "id": "t2-22:opt2",
+        "text": "any"
+      },
+      {
+        "id": "t2-22:opt3",
+        "text": "a little"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-22:opt2"
+      ]
+    },
+    "explanationVi": "any in negative sentence.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q22",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-23",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 23,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel"
+    ],
+    "grammarIds": [
+      "g8"
+    ],
+    "difficulty": "unknown",
+    "prompt": "Visitors _____ leave rubbish in the caves.",
+    "options": [
+      {
+        "id": "t2-23:opt0",
+        "text": "mustn’t"
+      },
+      {
+        "id": "t2-23:opt1",
+        "text": "must"
+      },
+      {
+        "id": "t2-23:opt2",
+        "text": "should"
+      },
+      {
+        "id": "t2-23:opt3",
+        "text": "should to"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-23:opt0"
+      ]
+    },
+    "explanationVi": "Prohibition: mustn’t + V.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q23",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-24",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 24,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "tet"
+    ],
+    "grammarIds": [
+      "g9"
+    ],
+    "difficulty": "unknown",
+    "prompt": "You _____ say bad words at Tet.",
+    "options": [
+      {
+        "id": "t2-24:opt0",
+        "text": "should"
+      },
+      {
+        "id": "t2-24:opt1",
+        "text": "shouldn’t"
+      },
+      {
+        "id": "t2-24:opt2",
+        "text": "shouldn’t to"
+      },
+      {
+        "id": "t2-24:opt3",
+        "text": "shouldn’t saying"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-24:opt1"
+      ]
+    },
+    "explanationVi": "Advice not to do something.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q24",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-25",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 25,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel"
+    ],
+    "grammarIds": [
+      "vocab-dialogue"
+    ],
+    "difficulty": "unknown",
+    "prompt": "We use a _____ to find the right direction.",
+    "options": [
+      {
+        "id": "t2-25:opt0",
+        "text": "torch"
+      },
+      {
+        "id": "t2-25:opt1",
+        "text": "plaster"
+      },
+      {
+        "id": "t2-25:opt2",
+        "text": "sleeping bag"
+      },
+      {
+        "id": "t2-25:opt3",
+        "text": "compass"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-25:opt3"
+      ]
+    },
+    "explanationVi": "A compass shows direction.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q25",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-26",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 26,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "tet"
+    ],
+    "grammarIds": [
+      "vocab-dialogue"
+    ],
+    "subtopicIds": [
+      "short-responses"
+    ],
+    "difficulty": "unknown",
+    "prompt": "Happy New Year! – _____",
+    "options": [
+      {
+        "id": "t2-26:opt0",
+        "text": "No, thanks."
+      },
+      {
+        "id": "t2-26:opt1",
+        "text": "Yes, please."
+      },
+      {
+        "id": "t2-26:opt2",
+        "text": "The same to you!"
+      },
+      {
+        "id": "t2-26:opt3",
+        "text": "I’m sorry."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-26:opt2"
+      ]
+    },
+    "explanationVi": "Reply to a New Year wish.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q26",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-27",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 27,
+    "skill": "reading",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "school",
+      "travel",
+      "signs"
+    ],
+    "grammarIds": [],
+    "subtopicIds": [
+      "prepositions-of-time"
+    ],
+    "difficulty": "unknown",
+    "prompt": "Our trip starts _____ 7:30 a.m.",
+    "options": [
+      {
+        "id": "t2-27:opt0",
+        "text": "on"
+      },
+      {
+        "id": "t2-27:opt1",
+        "text": "in"
+      },
+      {
+        "id": "t2-27:opt2",
+        "text": "at"
+      },
+      {
+        "id": "t2-27:opt3",
+        "text": "from"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-27:opt2"
+      ]
+    },
+    "explanationVi": "at + time.",
+    "groupId": "grp-t2-r1",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q27",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-28",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 28,
+    "skill": "reading",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "school",
+      "travel",
+      "signs"
+    ],
+    "grammarIds": [
+      "g10"
+    ],
+    "difficulty": "unknown",
+    "prompt": "Please bring a hat and _____ sun cream.",
+    "options": [
+      {
+        "id": "t2-28:opt0",
+        "text": "some"
+      },
+      {
+        "id": "t2-28:opt1",
+        "text": "a"
+      },
+      {
+        "id": "t2-28:opt2",
+        "text": "an"
+      },
+      {
+        "id": "t2-28:opt3",
+        "text": "many"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-28:opt0"
+      ]
+    },
+    "explanationVi": "sun cream is uncountable.",
+    "groupId": "grp-t2-r1",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q28",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-29",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 29,
+    "skill": "reading",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel"
+    ],
+    "grammarIds": [],
+    "difficulty": "unknown",
+    "prompt": "What is the passage mainly about?",
+    "options": [
+      {
+        "id": "t2-29:opt0",
+        "text": "A school library"
+      },
+      {
+        "id": "t2-29:opt1",
+        "text": "A visit to Ha Long Bay"
+      },
+      {
+        "id": "t2-29:opt2",
+        "text": "A new house"
+      },
+      {
+        "id": "t2-29:opt3",
+        "text": "A football match"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-29:opt1"
+      ]
+    },
+    "explanationVi": "The text describes a trip to Ha Long Bay.",
+    "groupId": "grp-t2-r2",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q29",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-30",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 30,
+    "skill": "reading",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel"
+    ],
+    "grammarIds": [],
+    "difficulty": "unknown",
+    "prompt": "How can visitors see the islands?",
+    "options": [
+      {
+        "id": "t2-30:opt0",
+        "text": "By train"
+      },
+      {
+        "id": "t2-30:opt1",
+        "text": "By bus"
+      },
+      {
+        "id": "t2-30:opt2",
+        "text": "By bike"
+      },
+      {
+        "id": "t2-30:opt3",
+        "text": "By boat"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-30:opt3"
+      ]
+    },
+    "explanationVi": "They take a boat trip.",
+    "groupId": "grp-t2-r2",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q30",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-31",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 31,
+    "skill": "reading",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel"
+    ],
+    "grammarIds": [],
+    "difficulty": "unknown",
+    "prompt": "Which word is closest in meaning to “amazing”?",
+    "options": [
+      {
+        "id": "t2-31:opt0",
+        "text": "wonderful"
+      },
+      {
+        "id": "t2-31:opt1",
+        "text": "boring"
+      },
+      {
+        "id": "t2-31:opt2",
+        "text": "ordinary"
+      },
+      {
+        "id": "t2-31:opt3",
+        "text": "dangerous"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-31:opt0"
+      ]
+    },
+    "explanationVi": "amazing ≈ wonderful.",
+    "groupId": "grp-t2-r2",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q31",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-32",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 32,
+    "skill": "reading",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel"
+    ],
+    "grammarIds": [],
+    "difficulty": "unknown",
+    "prompt": "Which statement is NOT true?",
+    "options": [
+      {
+        "id": "t2-32:opt0",
+        "text": "The family is going there next Sunday."
+      },
+      {
+        "id": "t2-32:opt1",
+        "text": "They are bringing water."
+      },
+      {
+        "id": "t2-32:opt2",
+        "text": "Visitors can leave rubbish on the islands."
+      },
+      {
+        "id": "t2-32:opt3",
+        "text": "They are bringing a camera."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-32:opt2"
+      ]
+    },
+    "explanationVi": "They mustn’t leave rubbish.",
+    "groupId": "grp-t2-r2",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q32",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-33",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 33,
+    "skill": "reading",
+    "kind": "mcq",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "signs",
+      "tet"
+    ],
+    "grammarIds": [],
+    "difficulty": "unknown",
+    "prompt": "What does the notice mean? <b>SHOP CLOSED 15–20 FEBRUARY. OPEN AGAIN 21 FEBRUARY.</b>",
+    "options": [
+      {
+        "id": "t2-33:opt0",
+        "text": "The shop opens on 20 February."
+      },
+      {
+        "id": "t2-33:opt1",
+        "text": "The shop is open every day."
+      },
+      {
+        "id": "t2-33:opt2",
+        "text": "The shop closes for one day."
+      },
+      {
+        "id": "t2-33:opt3",
+        "text": "The shop opens again on 21 February."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-33:opt3"
+      ]
+    },
+    "explanationVi": "Open again 21 February.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q33",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-34",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 34,
+    "skill": "reading",
+    "kind": "mcq",
+    "unitIds": [
+      "u2",
+      "u3"
+    ],
+    "topicIds": [
+      "daily-routines"
+    ],
+    "grammarIds": [],
+    "difficulty": "unknown",
+    "prompt": "Choose the phrase that fits the blank.<br/>My grandparents live near my house. I often _____ after school.",
+    "options": [
+      {
+        "id": "t2-34:opt0",
+        "text": "more exciting than"
+      },
+      {
+        "id": "t2-34:opt1",
+        "text": "visit them and help them"
+      },
+      {
+        "id": "t2-34:opt2",
+        "text": "a wooden house on stilts"
+      },
+      {
+        "id": "t2-34:opt3",
+        "text": "crowded with visitors"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-34:opt1"
+      ]
+    },
+    "explanationVi": "I often + verb phrase; them = grandparents.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q34",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-35",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 35,
+    "skill": "writing",
+    "kind": "mcq",
+    "unitIds": [
+      "u1",
+      "u2"
+    ],
+    "topicIds": [
+      "school"
+    ],
+    "grammarIds": [
+      "g7"
+    ],
+    "subtopicIds": [
+      "there-is-are",
+      "have-has"
+    ],
+    "difficulty": "unknown",
+    "prompt": "My school has a large computer room.",
+    "options": [
+      {
+        "id": "t2-35:opt0",
+        "text": "There are a computer room in my school."
+      },
+      {
+        "id": "t2-35:opt1",
+        "text": "My school is a computer room."
+      },
+      {
+        "id": "t2-35:opt2",
+        "text": "There is a large computer room in my school."
+      },
+      {
+        "id": "t2-35:opt3",
+        "text": "There has a computer room in my school."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-35:opt2"
+      ]
+    },
+    "explanationVi": "has → There is + singular noun.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q35",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-36",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 36,
+    "skill": "writing",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "places",
+      "signs"
+    ],
+    "grammarIds": [
+      "g8"
+    ],
+    "difficulty": "unknown",
+    "prompt": "Don’t pick flowers in the park.",
+    "options": [
+      {
+        "id": "t2-36:opt0",
+        "text": "You should pick flowers in the park."
+      },
+      {
+        "id": "t2-36:opt1",
+        "text": "You mustn’t pick flowers in the park."
+      },
+      {
+        "id": "t2-36:opt2",
+        "text": "You must pick flowers in the park."
+      },
+      {
+        "id": "t2-36:opt3",
+        "text": "You can pick flowers in the park."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-36:opt1"
+      ]
+    },
+    "explanationVi": "Don’t = mustn’t in this rule.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q36",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-37",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 37,
+    "skill": "writing",
+    "kind": "mcq",
+    "unitIds": [
+      "u1",
+      "u5"
+    ],
+    "topicIds": [
+      "school"
+    ],
+    "grammarIds": [
+      "g7"
+    ],
+    "subtopicIds": [
+      "there-is-are",
+      "have-has"
+    ],
+    "difficulty": "unknown",
+    "prompt": "How many books are there in your bag?",
+    "options": [
+      {
+        "id": "t2-37:opt0",
+        "text": "How much books does your bag have?"
+      },
+      {
+        "id": "t2-37:opt1",
+        "text": "How many book does your bag have?"
+      },
+      {
+        "id": "t2-37:opt2",
+        "text": "How many books do your bag have?"
+      },
+      {
+        "id": "t2-37:opt3",
+        "text": "How many books does your bag have?"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-37:opt3"
+      ]
+    },
+    "explanationVi": "How many + plural books; does + bag.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q37",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-38",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 38,
+    "skill": "writing",
+    "kind": "mcq",
+    "unitIds": [
+      "u3"
+    ],
+    "topicIds": [
+      "friends"
+    ],
+    "grammarIds": [],
+    "subtopicIds": [
+      "have-has",
+      "adjective-order"
+    ],
+    "difficulty": "unknown",
+    "prompt": "My friend / have / long black hair.",
+    "options": [
+      {
+        "id": "t2-38:opt0",
+        "text": "My friend has long black hair."
+      },
+      {
+        "id": "t2-38:opt1",
+        "text": "My friend is long black hair."
+      },
+      {
+        "id": "t2-38:opt2",
+        "text": "My friend have long black hair."
+      },
+      {
+        "id": "t2-38:opt3",
+        "text": "My friend has black long hair."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-38:opt0"
+      ]
+    },
+    "explanationVi": "has; length before colour.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q38",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-39",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 39,
+    "skill": "writing",
+    "kind": "mcq",
+    "unitIds": [
+      "u1",
+      "u6"
+    ],
+    "topicIds": [
+      "school"
+    ],
+    "grammarIds": [
+      "g7",
+      "g10"
+    ],
+    "subtopicIds": [
+      "there-is-are"
+    ],
+    "difficulty": "unknown",
+    "prompt": "There / be / some / students / classroom.",
+    "options": [
+      {
+        "id": "t2-39:opt0",
+        "text": "There is some students in the classroom."
+      },
+      {
+        "id": "t2-39:opt1",
+        "text": "There has some students in the classroom."
+      },
+      {
+        "id": "t2-39:opt2",
+        "text": "There are some students in the classroom."
+      },
+      {
+        "id": "t2-39:opt3",
+        "text": "There are any students in the classroom."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-39:opt2"
+      ]
+    },
+    "explanationVi": "There are + plural; some affirmative.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q39",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "t2-40",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test2",
+    "sourceNumber": 40,
+    "skill": "writing",
+    "kind": "mcq",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "tet"
+    ],
+    "grammarIds": [
+      "g9"
+    ],
+    "difficulty": "unknown",
+    "prompt": "Children / should / help / parents / Tet.",
+    "options": [
+      {
+        "id": "t2-40:opt0",
+        "text": "Children should to help their parents at Tet."
+      },
+      {
+        "id": "t2-40:opt1",
+        "text": "Children should helping their parents at Tet."
+      },
+      {
+        "id": "t2-40:opt2",
+        "text": "Children should helps their parents at Tet."
+      },
+      {
+        "id": "t2-40:opt3",
+        "text": "Children should help their parents at Tet."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t2-40:opt3"
+      ]
+    },
+    "explanationVi": "should + base verb; at Tet.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "mock-test-2",
+      "locator": "Practice Test 2 · Q40",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  }
+]

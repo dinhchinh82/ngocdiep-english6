@@ -1,0 +1,480 @@
+[
+  {
+    "id": "g1",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "extra",
+    "sourceNumber": 1,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "daily-routines"
+    ],
+    "grammarIds": [
+      "g1"
+    ],
+    "difficulty": "unknown",
+    "prompt": "My mother _____ breakfast at six every day.",
+    "options": [
+      {
+        "id": "g1:opt0",
+        "text": "have"
+      },
+      {
+        "id": "g1:opt1",
+        "text": "has"
+      },
+      {
+        "id": "g1:opt2",
+        "text": "having"
+      },
+      {
+        "id": "g1:opt3",
+        "text": "is have"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "g1:opt1"
+      ]
+    },
+    "explanationVi": "He/she/it + V-s/es. Have → has.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "grammar-supplement",
+      "locator": "Extra · g1",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "g2",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "extra",
+    "sourceNumber": 2,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "school",
+      "daily-routines"
+    ],
+    "grammarIds": [
+      "g1"
+    ],
+    "difficulty": "unknown",
+    "prompt": "_____ your brother walk to school?",
+    "options": [
+      {
+        "id": "g2:opt0",
+        "text": "Do"
+      },
+      {
+        "id": "g2:opt1",
+        "text": "Is"
+      },
+      {
+        "id": "g2:opt2",
+        "text": "Does"
+      },
+      {
+        "id": "g2:opt3",
+        "text": "Are"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "g2:opt2"
+      ]
+    },
+    "explanationVi": "Does + chủ ngữ số ít + động từ nguyên mẫu.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "grammar-supplement",
+      "locator": "Extra · g2",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "g3",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "extra",
+    "sourceNumber": 3,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [
+      "g3"
+    ],
+    "difficulty": "unknown",
+    "prompt": "These are the _____ toys.",
+    "options": [
+      {
+        "id": "g3:opt0",
+        "text": "childrens"
+      },
+      {
+        "id": "g3:opt1",
+        "text": "children’s"
+      },
+      {
+        "id": "g3:opt2",
+        "text": "childrens’"
+      },
+      {
+        "id": "g3:opt3",
+        "text": "children"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "g3:opt1"
+      ]
+    },
+    "explanationVi": "Children là số nhiều bất quy tắc, thêm ’s.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "grammar-supplement",
+      "locator": "Extra · g3",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "g4",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "extra",
+    "sourceNumber": 4,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [
+      "g3"
+    ],
+    "difficulty": "unknown",
+    "prompt": "This is _____ bag.",
+    "options": [
+      {
+        "id": "g4:opt0",
+        "text": "Nam"
+      },
+      {
+        "id": "g4:opt1",
+        "text": "Nams"
+      },
+      {
+        "id": "g4:opt2",
+        "text": "Nam’s"
+      },
+      {
+        "id": "g4:opt3",
+        "text": "Nams’"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "g4:opt2"
+      ]
+    },
+    "explanationVi": "Tên riêng số ít + ’s.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "grammar-supplement",
+      "locator": "Extra · g4",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "g5",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "extra",
+    "sourceNumber": 5,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "daily-routines"
+    ],
+    "grammarIds": [
+      "g8"
+    ],
+    "difficulty": "unknown",
+    "prompt": "You _____ wear a helmet when riding a motorbike.",
+    "options": [
+      {
+        "id": "g5:opt0",
+        "text": "must"
+      },
+      {
+        "id": "g5:opt1",
+        "text": "mustn’t"
+      },
+      {
+        "id": "g5:opt2",
+        "text": "must to"
+      },
+      {
+        "id": "g5:opt3",
+        "text": "must wearing"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "g5:opt0"
+      ]
+    },
+    "explanationVi": "Must + động từ nguyên mẫu: bắt buộc.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "grammar-supplement",
+      "locator": "Extra · g5",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "g6",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "extra",
+    "sourceNumber": 6,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [
+      "g8"
+    ],
+    "difficulty": "unknown",
+    "prompt": "You _____ touch the hot stove.",
+    "options": [
+      {
+        "id": "g6:opt0",
+        "text": "must"
+      },
+      {
+        "id": "g6:opt1",
+        "text": "mustn’t"
+      },
+      {
+        "id": "g6:opt2",
+        "text": "must to"
+      },
+      {
+        "id": "g6:opt3",
+        "text": "must touching"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "g6:opt1"
+      ]
+    },
+    "explanationVi": "Mustn’t = cấm làm việc gì.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "grammar-supplement",
+      "locator": "Extra · g6",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "g7",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "extra",
+    "sourceNumber": 7,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "school"
+    ],
+    "grammarIds": [
+      "g10"
+    ],
+    "difficulty": "unknown",
+    "prompt": "Are there _____ books on the desk?",
+    "options": [
+      {
+        "id": "g7:opt0",
+        "text": "some"
+      },
+      {
+        "id": "g7:opt1",
+        "text": "any"
+      },
+      {
+        "id": "g7:opt2",
+        "text": "much"
+      },
+      {
+        "id": "g7:opt3",
+        "text": "a little"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "g7:opt1"
+      ]
+    },
+    "explanationVi": "Any thường dùng trong câu hỏi.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "grammar-supplement",
+      "locator": "Extra · g7",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "g8",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "extra",
+    "sourceNumber": 8,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "daily-routines"
+    ],
+    "grammarIds": [
+      "g10"
+    ],
+    "difficulty": "unknown",
+    "prompt": "Can I have _____ water, please?",
+    "options": [
+      {
+        "id": "g8:opt0",
+        "text": "some"
+      },
+      {
+        "id": "g8:opt1",
+        "text": "many"
+      },
+      {
+        "id": "g8:opt2",
+        "text": "a few"
+      },
+      {
+        "id": "g8:opt3",
+        "text": "an"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "g8:opt0"
+      ]
+    },
+    "explanationVi": "Some dùng được trong lời yêu cầu lịch sự.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "grammar-supplement",
+      "locator": "Extra · g8",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "g9",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "extra",
+    "sourceNumber": 9,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "daily-routines"
+    ],
+    "grammarIds": [
+      "g9"
+    ],
+    "difficulty": "unknown",
+    "prompt": "You _____ stay up too late before an exam.",
+    "options": [
+      {
+        "id": "g9:opt0",
+        "text": "should"
+      },
+      {
+        "id": "g9:opt1",
+        "text": "shouldn’t"
+      },
+      {
+        "id": "g9:opt2",
+        "text": "should to"
+      },
+      {
+        "id": "g9:opt3",
+        "text": "shouldn’t to"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "g9:opt1"
+      ]
+    },
+    "explanationVi": "Shouldn’t + V: lời khuyên không nên làm.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "grammar-supplement",
+      "locator": "Extra · g9",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  }
+]

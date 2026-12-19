@@ -1,0 +1,206 @@
+{
+  "legacyNumericMap": {
+    "1": "g1",
+    "2": "g2",
+    "3": "g3",
+    "4": "g4",
+    "5": "g5",
+    "6": "g6",
+    "7": "g7",
+    "8": "g8",
+    "9": "g9",
+    "10": "g10",
+    "11": "vocab-dialogue"
+  },
+  "grammarTopics": [
+    {
+      "id": "g1",
+      "legacyTag": 1,
+      "title": "Present simple",
+      "titleVi": "Hiện tại đơn",
+      "unitIds": [
+        "u1"
+      ],
+      "isCoreGrammar": true
+    },
+    {
+      "id": "g2",
+      "legacyTag": 2,
+      "title": "Adverbs of frequency",
+      "titleVi": "Trạng từ tần suất",
+      "unitIds": [
+        "u1"
+      ],
+      "isCoreGrammar": true
+    },
+    {
+      "id": "g3",
+      "legacyTag": 3,
+      "title": "Possessive case",
+      "titleVi": "Sở hữu cách",
+      "unitIds": [
+        "u2"
+      ],
+      "isCoreGrammar": true
+    },
+    {
+      "id": "g4",
+      "legacyTag": 4,
+      "title": "Prepositions of place",
+      "titleVi": "Giới từ chỉ vị trí",
+      "unitIds": [
+        "u2"
+      ],
+      "isCoreGrammar": true
+    },
+    {
+      "id": "g5",
+      "legacyTag": 5,
+      "title": "Present continuous",
+      "titleVi": "Hiện tại tiếp diễn",
+      "unitIds": [
+        "u3"
+      ],
+      "isCoreGrammar": true
+    },
+    {
+      "id": "g6",
+      "legacyTag": 6,
+      "title": "Comparative adjectives",
+      "titleVi": "So sánh hơn",
+      "unitIds": [
+        "u4"
+      ],
+      "isCoreGrammar": true
+    },
+    {
+      "id": "g7",
+      "legacyTag": 7,
+      "title": "Countable & uncountable nouns",
+      "titleVi": "Danh từ đếm được & lượng từ",
+      "unitIds": [
+        "u5"
+      ],
+      "isCoreGrammar": true
+    },
+    {
+      "id": "g8",
+      "legacyTag": 8,
+      "title": "Must / Mustn’t",
+      "titleVi": "Bắt buộc / Cấm đoán",
+      "unitIds": [
+        "u5"
+      ],
+      "isCoreGrammar": true
+    },
+    {
+      "id": "g9",
+      "legacyTag": 9,
+      "title": "Should / Shouldn’t",
+      "titleVi": "Lời khuyên (nên / không nên)",
+      "unitIds": [
+        "u6"
+      ],
+      "isCoreGrammar": true
+    },
+    {
+      "id": "g10",
+      "legacyTag": 10,
+      "title": "Some / Any",
+      "titleVi": "Lượng từ some / any",
+      "unitIds": [
+        "u6",
+        "u5"
+      ],
+      "isCoreGrammar": true
+    },
+    {
+      "id": "vocab-dialogue",
+      "legacyTag": 11,
+      "title": "Vocabulary & Dialogue",
+      "titleVi": "Từ vựng & giao tiếp",
+      "unitIds": [
+        "u1",
+        "u3",
+        "u4",
+        "u5",
+        "u6"
+      ],
+      "isCoreGrammar": false
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "prepositions-of-time",
+      "title": "Prepositions of time",
+      "titleVi": "Giới từ thời gian (at/on/in/from...to)"
+    },
+    {
+      "id": "there-is-are",
+      "title": "There is / There are",
+      "titleVi": "Cấu trúc There is / There are"
+    },
+    {
+      "id": "have-has",
+      "title": "Have / Has",
+      "titleVi": "Động từ have / has"
+    },
+    {
+      "id": "collocations",
+      "title": "Verb collocations & phrases",
+      "titleVi": "Cụm động từ / tính từ cố định"
+    },
+    {
+      "id": "adjective-order",
+      "title": "Adjective order",
+      "titleVi": "Trật tự tính từ (dài/màu sắc)"
+    },
+    {
+      "id": "short-responses",
+      "title": "Short responses",
+      "titleVi": "Đáp lại lời chúc / giao tiếp"
+    }
+  ],
+  "themes": [
+    {
+      "id": "school",
+      "label": "Trường học",
+      "labelEn": "School"
+    },
+    {
+      "id": "house",
+      "label": "Nhà cửa",
+      "labelEn": "House & Rooms"
+    },
+    {
+      "id": "friends",
+      "label": "Bạn bè",
+      "labelEn": "Friends"
+    },
+    {
+      "id": "places",
+      "label": "Khu phố & nơi chốn",
+      "labelEn": "Places"
+    },
+    {
+      "id": "travel",
+      "label": "Thiên nhiên & du lịch",
+      "labelEn": "Travel & Wonders"
+    },
+    {
+      "id": "tet",
+      "label": "Tết & lễ hội",
+      "labelEn": "Tet Holiday"
+    },
+    {
+      "id": "signs",
+      "label": "Biển báo & thông báo",
+      "labelEn": "Signs & Notices"
+    },
+    {
+      "id": "daily-routines",
+      "label": "Sinh hoạt hằng ngày",
+      "labelEn": "Daily Routines"
+    }
+  ]
+}

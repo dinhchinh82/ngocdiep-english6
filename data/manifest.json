@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 2,
+  "contentVersion": "2.0.0",
+  "generatedFrom": "baseline/v1-index.html",
+  "baselineSha256": "0ba8128384a385f7d926b57fe4669f01ae53b2aebddde1ff07576f155d6776ae",
+  "counts": {
+    "v1BaselineQuestions": 275,
+    "bySource": {
+      "school": 123,
+      "test1": 40,
+      "test2": 40,
+      "vocab": 63,
+      "extra": 9
+    },
+    "supplementalV2Questions": 29,
+    "pendingExcludedQuestions": 10,
+    "groups": 22,
+    "words": 63,
+    "assets": 8
+  },
+  "files": {
+    "curriculum": "./data/curricula/english6-term1.json",
+    "topics": "./data/topics.json",
+    "groups": "./data/groups.json",
+    "words": "./data/words.json",
+    "lessons": "./data/lessons.json",
+    "blueprints": "./data/blueprints.json",
+    "exams": "./data/exams.json",
+    "pending": "./data/questions/pending.json",
+    "questions": [
+      "./data/questions/school.json",
+      "./data/questions/mock01.json",
+      "./data/questions/mock02.json",
+      "./data/questions/vocabulary.json",
+      "./data/questions/extra.json",
+      "./data/questions/supplemental-v2.json"
+    ]
+  },
+  "assets": [
+    {
+      "id": "sign1.png",
+      "type": "image",
+      "path": "./assets/signs/sign1.png",
+      "alt": "Biển báo rửa tay bằng xà phòng",
+      "origin": "school-outline-scan",
+      "mime": "image/png",
+      "bytes": 24218,
+      "sha256": "cf4b3d8472766ca23a8e11075cdd683defeda267dc79ef7bd8b2e2e6e6603de5"
+    },
+    {
+      "id": "sign2.png",
+      "type": "image",
+      "path": "./assets/signs/sign2.png",
+      "alt": "Biển báo cấm hái hoa",
+      "origin": "school-outline-scan",
+      "mime": "image/png",
+      "bytes": 28423,
+      "sha256": "2f0cf2591b1bcd6fa1b15e6fc13f1b45ac17075d5d4c33090e272cd4b320e46f"
+    },
+    {
+      "id": "sign4.png",
+      "type": "image",
+      "path": "./assets/signs/sign4.png",
+      "alt": "Biển báo lối thoát hiểm EXIT",
+      "origin": "school-outline-scan",
+      "mime": "image/png",
+      "bytes": 37012,
+      "sha256": "cef822479dc84c2453fc119a6d5ecf64c83d74e40922f79ae3b0ae8b199b9337"
+    },
+    {
+      "id": "hours.png",
+      "type": "image",
+      "path": "./assets/signs/hours.png",
+      "alt": "Thông báo giờ mở cửa 8:00 - 16:00",
+      "origin": "school-outline-scan",
+      "mime": "image/png",
+      "bytes": 34516,
+      "sha256": "4a80ae209c78adcbf18a85de72c6cfe4720e48fd7880b60f3a6b32840a9899a0"
+    },
+    {
+      "id": "t1-1.mp3",
+      "type": "audio",
+      "path": "./assets/audio/t1-1.mp3",
+      "title": "Test 1 · Listening 1 (Lan – Tet Holiday)",
+      "origin": "mock-test-1-synthetic-tts",
+      "synthetic": true,
+      "mime": "audio/mpeg",
+      "bytes": 139249,
+      "sha256": "f661dde879823b4dbe83a752e92a61a9c3730598d3aec53a87b7c764ca4a43a4"
+    },
+    {
+      "id": "t1-2.mp3",
+      "type": "audio",
+      "path": "./assets/audio/t1-2.mp3",
+      "title": "Test 1 · Listening 2 (Minh – New School)",
+      "origin": "mock-test-1-synthetic-tts",
+      "synthetic": true,
+      "mime": "audio/mpeg",
+      "bytes": 117150,
+      "sha256": "3b1711649d0543cdc72b2ff85aca6aafacc7361864ddfc2260292dfb0d07e9ee"
+    },
+    {
+      "id": "t2-1.mp3",
+      "type": "audio",
+      "path": "./assets/audio/t2-1.mp3",
+      "title": "Test 2 · Listening 1 (Nam – His House)",
+      "origin": "mock-test-2-synthetic-tts",
+      "synthetic": true,
+      "mime": "audio/mpeg",
+      "bytes": 109000,
+      "sha256": "c86045be4c9ef7b20560045e2cfe2cee8a255e16597742574bbdfec03ed1063a"
+    },
+    {
+      "id": "t2-2.mp3",
+      "type": "audio",
+      "path": "./assets/audio/t2-2.mp3",
+      "title": "Test 2 · Listening 2 (Mai – Neighbourhood)",
+      "origin": "mock-test-2-synthetic-tts",
+      "synthetic": true,
+      "mime": "audio/mpeg",
+      "bytes": 120128,
+      "sha256": "0c915a0b66fd31dfa28a41a845f685068442bbb5248b04e0e4a3c32f9e21d18e"
+    }
+  ]
+}
