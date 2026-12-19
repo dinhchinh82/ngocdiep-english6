@@ -19,7 +19,7 @@ export function getExpectedSummary(question) {
   const spec = question.answerSpec;
   if (spec.type === 'choice') {
     const parts = spec.acceptedOptionIds.map((id) => formatOptionText(question, id));
-    return parts.join(' (hoặc ');
+    return parts.length > 1 ? `${parts[0]} (hoặc ${parts.slice(1).join(' / ')})` : (parts[0] || '');
   }
   if (spec.type === 'text') {
     return spec.accepted.join(' / ');
