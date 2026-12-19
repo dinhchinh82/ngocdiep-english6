@@ -76,6 +76,10 @@ export function filterQuestions(questions, criteria = {}, state = null, clock = 
       if (expanded.has('mock')) {
         expanded.add('test1');
         expanded.add('test2');
+        expanded.add('test3');
+        expanded.add('test4');
+        expanded.add('test5');
+        expanded.add('test6');
       }
       if (expanded.has('supp')) {
         expanded.add('vocab');

@@ -51,11 +51,17 @@ export function renderExam(container, ctx) {
 
     ${renderActiveSessionBanner(state, bank)}
 
-    <h2>1. Hai đề thi thử cố định (V1)</h2>
+    <h2>1. Bộ ${bank.exams.length} đề thi thử theo lộ trình độ khó</h2>
     <div class="two mb-2">
       ${bank.exams.map((ex, i) => `
         <div class="card">
-          <div class="row between"><span class="tag">ĐỀ ${String(i + 1).padStart(2, '0')}</span><span class="muted">60 phút · 40 câu</span></div>
+          <div class="row between">
+            <div class="row">
+              <span class="tag">ĐỀ ${String(i + 1).padStart(2, '0')}</span>
+              ${ex.difficultyLabel ? `<span class="badge ${escapeHtml(ex.difficultyBadgeClass || '')}">${escapeHtml(ex.difficultyLabel)}</span>` : ''}
+            </div>
+            <span class="muted">60 phút · 40 câu</span>
+          </div>
           <h3 class="mt-2" style="font-size:20px">${escapeHtml(ex.title)}</h3>
           <p class="muted">${escapeHtml(ex.subtitle)}</p>
           <button type="button" class="primary mt-1" data-start-fixed="${escapeHtml(ex.id)}">Bắt đầu ${escapeHtml(ex.title)} →</button>
@@ -82,7 +88,7 @@ export function renderExam(container, ctx) {
         <label class="field">Nguồn câu hỏi
           <select id="gen-source">
             <option value="all" ${genConfig.sourceId === 'all' ? 'selected' : ''}>Tất cả nguồn đủ chuẩn thi</option>
-            <option value="mock" ${genConfig.sourceId === 'mock' ? 'selected' : ''}>Chỉ hai đề thi thử</option>
+            <option value="mock" ${genConfig.sourceId === 'mock' ? 'selected' : ''}>Chỉ bộ 6 đề thi thử (Test 1–6)</option>
             <option value="school" ${genConfig.sourceId === 'school' ? 'selected' : ''}>Chỉ đề cương trường (kiểm tra thiếu nguồn)</option>
           </select>
         </label>
