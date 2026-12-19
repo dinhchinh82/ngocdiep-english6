@@ -1505,5 +1505,155 @@
       "locator": "Practice Test 6 · Audio 2",
       "note": "Dictation dựa trên audio tổng hợp Practice Test 6 · Audio 2."
     }
+  },
+  {
+    "id": "v2-ld-13",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 38,
+    "skill": "listening",
+    "kind": "dictation",
+    "unitIds": [
+      "u1",
+      "u3"
+    ],
+    "topicIds": [
+      "school",
+      "friends"
+    ],
+    "difficulty": "standard",
+    "audioRef": "t7-1.mp3",
+    "transcript": "Hello, I’m Trang. I’m in Grade 6 at Hoa Sen Secondary School. My classmate Nam plays the guitar very well, and he is very friendly and patient. We both join the school music club. The club usually meets on Tuesday afternoons, but this week we are meeting on Wednesday at half past four. Remember to bring a music notebook to the practice room.",
+    "prompt": "Nghe đoạn ghi âm (Trang – Trường mới & CLB Âm nhạc) và chép lại câu bắt đầu bằng <b>My classmate Nam</b>:",
+    "answerSpec": {
+      "type": "text",
+      "normalization": "sentence-basic",
+      "accepted": [
+        "my classmate nam plays the guitar very well and he is very friendly and patient",
+        "my classmate nam plays the guitar very well, and he is very friendly and patient"
+      ]
+    },
+    "explanationVi": "Nguyên văn trong transcript Test 7 Audio 1: “My classmate Nam plays the guitar very well, and he is very friendly and patient.” (Giọng đọc tổng hợp).",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-mock-test-7-dictation",
+      "locator": "Practice Test 7 · Audio 1",
+      "note": "Dictation dựa trên audio tổng hợp Practice Test 7 · Audio 1."
+    }
+  },
+  {
+    "id": "v2-ld-14",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 39,
+    "skill": "listening",
+    "kind": "dictation",
+    "unitIds": [
+      "u5",
+      "u4"
+    ],
+    "topicIds": [
+      "travel",
+      "places"
+    ],
+    "difficulty": "standard",
+    "audioRef": "t7-2.mp3",
+    "transcript": "Hi, I’m Huy. This weekend, my family is going to Hoi An Old Town by bus. The trip takes about forty-five minutes from our house in Da Nang. In the evening, we want to see the colourful lanterns beside the Thu Bon River and eat some local noodles. The streets in the old town are quieter and narrower than the main roads in Da Nang. Remember, visitors must walk on the old streets at night and mustn’t ride motorbikes there.",
+    "prompt": "Nghe đoạn ghi âm (Huy – Chuyến đi Hội An cuối tuần) và chép lại câu bắt đầu bằng <b>The streets in</b>:",
+    "answerSpec": {
+      "type": "text",
+      "normalization": "sentence-basic",
+      "accepted": [
+        "the streets in the old town are quieter and narrower than the main roads in da nang"
+      ]
+    },
+    "explanationVi": "Nguyên văn trong transcript Test 7 Audio 2: “The streets in the old town are quieter and narrower than the main roads in Da Nang.” (Giọng đọc tổng hợp).",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-mock-test-7-dictation",
+      "locator": "Practice Test 7 · Audio 2",
+      "note": "Dictation dựa trên audio tổng hợp Practice Test 7 · Audio 2."
+    }
+  },
+  {
+    "id": "v2-ld-15",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 40,
+    "skill": "listening",
+    "kind": "dictation",
+    "unitIds": [
+      "u3",
+      "u1"
+    ],
+    "topicIds": [
+      "friends",
+      "daily-routines"
+    ],
+    "difficulty": "standard",
+    "audioRef": "t8-1.mp3",
+    "transcript": "Hi, I’m Khoa. My best friend is Bao. He is tall with short black hair, and he is very sporty and helpful. We live in the same neighbourhood, so we often cycle to school together. Our football club usually practises at four o’clock on Saturday afternoons. However, this weekend we are meeting at a quarter past eight in the morning for a friendly match. Our coach says everyone should bring trainers and a water bottle.",
+    "prompt": "Nghe đoạn ghi âm (Khoa – Bạn thân Bảo & CLB Bóng đá) và chép lại câu bắt đầu bằng <b>We live in</b>:",
+    "answerSpec": {
+      "type": "text",
+      "normalization": "sentence-basic",
+      "accepted": [
+        "we live in the same neighbourhood so we often cycle to school together",
+        "we live in the same neighbourhood, so we often cycle to school together",
+        "we live in the same neighborhood so we often cycle to school together",
+        "we live in the same neighborhood, so we often cycle to school together"
+      ]
+    },
+    "explanationVi": "Nguyên văn trong transcript Test 8 Audio 1: “We live in the same neighbourhood, so we often cycle to school together.” (Giọng đọc tổng hợp).",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-mock-test-8-dictation",
+      "locator": "Practice Test 8 · Audio 1",
+      "note": "Dictation dựa trên audio tổng hợp Practice Test 8 · Audio 1."
+    }
+  },
+  {
+    "id": "v2-ld-16",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 41,
+    "skill": "listening",
+    "kind": "dictation",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "tet"
+    ],
+    "difficulty": "standard",
+    "audioRef": "t8-2.mp3",
+    "transcript": "Hello, I’m Ngoc. Tet is my favourite holiday of the year. On the twenty-eighth day of the lunar month, I go to the flower market with my parents. We buy a small kumquat tree and some red envelopes there. At home, I help my mother clean the kitchen and make banh chung. My grandmother always reminds us that we should give kind wishes to our relatives, and we shouldn’t break bowls or plates at Tet.",
+    "prompt": "Nghe đoạn ghi âm (Ngọc – Chuẩn bị đón Tết) và chép lại câu bắt đầu bằng <b>We buy a</b>:",
+    "answerSpec": {
+      "type": "text",
+      "normalization": "sentence-basic",
+      "accepted": [
+        "we buy a small kumquat tree and some red envelopes there"
+      ]
+    },
+    "explanationVi": "Nguyên văn trong transcript Test 8 Audio 2: “We buy a small kumquat tree and some red envelopes there.” (Giọng đọc tổng hợp).",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-mock-test-8-dictation",
+      "locator": "Practice Test 8 · Audio 2",
+      "note": "Dictation dựa trên audio tổng hợp Practice Test 8 · Audio 2."
+    }
   }
 ]

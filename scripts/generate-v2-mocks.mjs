@@ -1,9 +1,10 @@
 /**
- * Deterministic generator for Chíp English 6 V2 Practice Tests 3, 4, 5, 6:
- * - Practice Test 3 & 4: Khá (+10% độ khó · 35% medium/advanced = 14/40 items)
+ * Deterministic generator for Chíp English 6 V2 Practice Tests 3, 4, 5, 6, 7, 8:
+ * - Practice Test 3, 4, 7, 8: Khá (+10% độ khó · 35% medium/advanced = 14/40 items)
  * - Practice Test 5 & 6: Nâng cao (+20% độ khó · 45% medium/advanced = 18/40 items)
- * - Synthesizes 8 clear English MP3 files (mono, 22.05 kHz, 56 kbps) via macOS `say` + `ffmpeg`
- * - Updates data/questions/mock03..06.json, data/groups.json, data/questions/supplemental-v2.json,
+ * - Synthesizes clear English MP3 files (mono, 22.05 kHz, 56 kbps) via macOS `say` + `ffmpeg`
+ *   (preserves existing t3..t6 MP3 binaries unless `--force-audio` is passed)
+ * - Updates data/questions/mock03..08.json, data/groups.json, data/questions/supplemental-v2.json,
  *   data/exams.json, and data/manifest.json idempotently while keeping V1 baseline 100% intact.
  */
 
@@ -81,7 +82,7 @@ function makeMcq({
 }
 
 // ============================================================================
-// 8 NEW AUDIO PASSAGES (2 per test × 4 tests) + 8 DICTATIONS
+// 12 NEW AUDIO PASSAGES (2 per test × 6 tests) + 12 DICTATIONS
 // ============================================================================
 const NEW_AUDIO_SPECS = [
   {
@@ -286,10 +287,114 @@ const NEW_AUDIO_SPECS = [
       locator: 'Practice Test 6 · Audio 2',
     },
   },
+  {
+    id: 't7-1.mp3',
+    groupId: 'grp-t7-l1',
+    title: 'Test 7 · Listening 1 (Trang – New School & Music Club)',
+    voice: 'Samantha',
+    rate: 145,
+    origin: 'v2-mock-test-7-synthetic-tts',
+    unitIds: ['u1', 'u3'],
+    topicIds: ['school', 'friends'],
+    questionIds: ['t7-1', 't7-2', 't7-3', 't7-4'],
+    transcript:
+      'Hello, I’m Trang. I’m in Grade 6 at Hoa Sen Secondary School. My classmate Nam plays the guitar very well, and he is very friendly and patient. We both join the school music club. The club usually meets on Tuesday afternoons, but this week we are meeting on Wednesday at half past four. Remember to bring a music notebook to the practice room.',
+    dictation: {
+      id: 'v2-ld-13',
+      sourceNumber: 38,
+      difficulty: 'standard',
+      prompt: 'Nghe đoạn ghi âm (Trang – Trường mới & CLB Âm nhạc) và chép lại câu bắt đầu bằng <b>My classmate Nam</b>:',
+      accepted: [
+        'my classmate nam plays the guitar very well and he is very friendly and patient',
+        'my classmate nam plays the guitar very well, and he is very friendly and patient',
+      ],
+      explanationVi: 'Nguyên văn trong transcript Test 7 Audio 1: “My classmate Nam plays the guitar very well, and he is very friendly and patient.”',
+      origin: 'v2-mock-test-7-dictation',
+      locator: 'Practice Test 7 · Audio 1',
+    },
+  },
+  {
+    id: 't7-2.mp3',
+    groupId: 'grp-t7-l2',
+    title: 'Test 7 · Listening 2 (Huy – Weekend Trip to Hoi An)',
+    voice: 'Daniel',
+    rate: 145,
+    origin: 'v2-mock-test-7-synthetic-tts',
+    unitIds: ['u5', 'u4'],
+    topicIds: ['travel', 'places'],
+    questionIds: ['t7-5', 't7-6', 't7-7', 't7-8'],
+    transcript:
+      'Hi, I’m Huy. This weekend, my family is going to Hoi An Old Town by bus. The trip takes about forty-five minutes from our house in Da Nang. In the evening, we want to see the colourful lanterns beside the Thu Bon River and eat some local noodles. The streets in the old town are quieter and narrower than the main roads in Da Nang. Remember, visitors must walk on the old streets at night and mustn’t ride motorbikes there.',
+    dictation: {
+      id: 'v2-ld-14',
+      sourceNumber: 39,
+      difficulty: 'standard',
+      prompt: 'Nghe đoạn ghi âm (Huy – Chuyến đi Hội An cuối tuần) và chép lại câu bắt đầu bằng <b>The streets in</b>:',
+      accepted: [
+        'the streets in the old town are quieter and narrower than the main roads in da nang',
+      ],
+      explanationVi: 'Nguyên văn trong transcript Test 7 Audio 2: “The streets in the old town are quieter and narrower than the main roads in Da Nang.”',
+      origin: 'v2-mock-test-7-dictation',
+      locator: 'Practice Test 7 · Audio 2',
+    },
+  },
+  {
+    id: 't8-1.mp3',
+    groupId: 'grp-t8-l1',
+    title: 'Test 8 · Listening 1 (Khoa – Best Friend & Football Club)',
+    voice: 'Daniel',
+    rate: 145,
+    origin: 'v2-mock-test-8-synthetic-tts',
+    unitIds: ['u3', 'u1'],
+    topicIds: ['friends', 'daily-routines'],
+    questionIds: ['t8-1', 't8-2', 't8-3', 't8-4'],
+    transcript:
+      'Hi, I’m Khoa. My best friend is Bao. He is tall with short black hair, and he is very sporty and helpful. We live in the same neighbourhood, so we often cycle to school together. Our football club usually practises at four o’clock on Saturday afternoons. However, this weekend we are meeting at a quarter past eight in the morning for a friendly match. Our coach says everyone should bring trainers and a water bottle.',
+    dictation: {
+      id: 'v2-ld-15',
+      sourceNumber: 40,
+      difficulty: 'standard',
+      prompt: 'Nghe đoạn ghi âm (Khoa – Bạn thân Bảo & CLB Bóng đá) và chép lại câu bắt đầu bằng <b>We live in</b>:',
+      accepted: [
+        'we live in the same neighbourhood so we often cycle to school together',
+        'we live in the same neighbourhood, so we often cycle to school together',
+        'we live in the same neighborhood so we often cycle to school together',
+        'we live in the same neighborhood, so we often cycle to school together',
+      ],
+      explanationVi: 'Nguyên văn trong transcript Test 8 Audio 1: “We live in the same neighbourhood, so we often cycle to school together.”',
+      origin: 'v2-mock-test-8-dictation',
+      locator: 'Practice Test 8 · Audio 1',
+    },
+  },
+  {
+    id: 't8-2.mp3',
+    groupId: 'grp-t8-l2',
+    title: 'Test 8 · Listening 2 (Ngoc – Getting Ready for Tet)',
+    voice: 'Samantha',
+    rate: 145,
+    origin: 'v2-mock-test-8-synthetic-tts',
+    unitIds: ['u6'],
+    topicIds: ['tet'],
+    questionIds: ['t8-5', 't8-6', 't8-7', 't8-8'],
+    transcript:
+      'Hello, I’m Ngoc. Tet is my favourite holiday of the year. On the twenty-eighth day of the lunar month, I go to the flower market with my parents. We buy a small kumquat tree and some red envelopes there. At home, I help my mother clean the kitchen and make banh chung. My grandmother always reminds us that we should give kind wishes to our relatives, and we shouldn’t break bowls or plates at Tet.',
+    dictation: {
+      id: 'v2-ld-16',
+      sourceNumber: 41,
+      difficulty: 'standard',
+      prompt: 'Nghe đoạn ghi âm (Ngọc – Chuẩn bị đón Tết) và chép lại câu bắt đầu bằng <b>We buy a</b>:',
+      accepted: [
+        'we buy a small kumquat tree and some red envelopes there',
+      ],
+      explanationVi: 'Nguyên văn trong transcript Test 8 Audio 2: “We buy a small kumquat tree and some red envelopes there.”',
+      origin: 'v2-mock-test-8-dictation',
+      locator: 'Practice Test 8 · Audio 2',
+    },
+  },
 ];
 
 // ============================================================================
-// 8 NEW READING GROUPS (2 per test × 4 tests)
+// 12 NEW READING GROUPS (2 per test × 6 tests)
 // ============================================================================
 const NEW_READING_GROUPS = [
   {
@@ -361,6 +466,42 @@ const NEW_READING_GROUPS = [
     title: 'Test 6 · Two Cousins, Two Homes',
     text: 'Minh and his cousin Ha live in very different places. Minh lives with his parents in an apartment on the twelfth floor in Ha Noi. From his balcony, he can see busy streets, shopping malls and tall buildings. Ha lives in a wooden stilt house in a peaceful valley in Mai Chau. Around her house, there are green rice fields and small streams. Although Ha’s village does not have a cinema or a supermarket, the air is much fresher and the neighbours are very close. Every Tet holiday, Minh’s family drives to Mai Chau so <u>they</u> can enjoy sticky rice, watch traditional dances and relax together.',
     questionIds: ['t6-29', 't6-30', 't6-31', 't6-32'],
+    atomic: true,
+    ordered: true,
+  },
+  {
+    id: 'grp-t7-r1',
+    kind: 'notice',
+    title: 'Test 7 · Book Club Notice',
+    text: 'SCHOOL BOOK CLUB<br/>Love reading stories? Come and join us!<br/>- Time: (27) _____ Friday afternoon, from 3:00 to 4:15 p.m.<br/>- Place: Room 105, next to the school library.<br/>- We have (28) _____ new comic books and short stories for all members to share.',
+    questionIds: ['t7-27', 't7-28'],
+    atomic: true,
+    ordered: true,
+  },
+  {
+    id: 'grp-t7-r2',
+    kind: 'passage',
+    title: 'Test 7 · Linh’s Cosy Flat in Hue',
+    text: 'My name is Linh, and my family lives in a cosy flat on the third floor in Hue. It is near the Perfume River, so we can walk along the riverbank every evening. Our flat has a bright living room, two bedrooms, a small kitchen and a sunny balcony. In my bedroom, there is a desk under the window and a wardrobe opposite my bed. The area around our building is much quieter and more <u>peaceful</u> than the busy city centre. At weekends, my parents often take me to visit old pagodas or try famous local dishes near our home.',
+    questionIds: ['t7-29', 't7-30', 't7-31', 't7-32'],
+    atomic: true,
+    ordered: true,
+  },
+  {
+    id: 'grp-t8-r1',
+    kind: 'notice',
+    title: 'Test 8 · History Museum Visit',
+    text: 'HISTORY MUSEUM TRIP<br/>Notice for all Grade 6 students:<br/>- The school bus leaves (27) _____ 8:00 a.m. sharp this Sunday.<br/>- Please wear your school uniform and bring a small bottle of water.<br/>- Inside the museum, students (28) _____ touch the old objects or take flash photos.',
+    questionIds: ['t8-27', 't8-28'],
+    atomic: true,
+    ordered: true,
+  },
+  {
+    id: 'grp-t8-r2',
+    kind: 'passage',
+    title: 'Test 8 · Discovering Phong Nha Cave',
+    text: 'Phong Nha Cave is a famous natural wonder in Quang Binh Province, central Viet Nam. To enter the cave, visitors take a short boat trip along the Son River. Inside the cave, the air is much cooler than outside, even on hot summer days. Tourists can admire <u>amazing</u> rock shapes and clear underground water under the soft lights. If you visit Phong Nha Cave, you should wear comfortable shoes and bring a light jacket. Remember not to drop rubbish into the river so we can keep the wonder clean.',
+    questionIds: ['t8-29', 't8-30', 't8-31', 't8-32'],
     atomic: true,
     ordered: true,
   },
@@ -2034,11 +2175,862 @@ function buildMock06() {
 }
 
 // ============================================================================
+// PRACTICE TEST 7 (Khá · +10% độ khó: 26 basic + 14 medium = 35% applied)
+// ============================================================================
+function buildMock07() {
+  const S = 'test7';
+  const T = 7;
+  return [
+    // Listening 1 (t7-1..4) — 3 basic, 1 medium
+    makeMcq({
+      id: 't7-1', sourceId: S, sourceNumber: 1, testNumber: T, skill: 'listening',
+      unitIds: ['u1'], topicIds: ['school'], difficulty: 'basic',
+      groupId: 'grp-t7-l1', audioRef: 't7-1.mp3',
+      prompt: 'Which musical instrument does Nam play very well?',
+      options: ['The piano', 'The violin', 'The guitar', 'The drums'],
+      correctIndex: 2,
+      explanationVi: 'Trong bài nghe: “My classmate Nam plays the guitar very well.”',
+    }),
+    makeMcq({
+      id: 't7-2', sourceId: S, sourceNumber: 2, testNumber: T, skill: 'listening',
+      unitIds: ['u3'], topicIds: ['friends'], difficulty: 'basic',
+      groupId: 'grp-t7-l1', audioRef: 't7-1.mp3',
+      prompt: 'What is Nam like?',
+      options: ['Shy and quiet', 'Friendly and patient', 'Funny and talkative', 'Clever and strict'],
+      correctIndex: 1,
+      explanationVi: 'Trong bài nghe: “he is very friendly and patient.”',
+    }),
+    makeMcq({
+      id: 't7-3', sourceId: S, sourceNumber: 3, testNumber: T, skill: 'listening',
+      unitIds: ['u1'], topicIds: ['school', 'daily-routines'], difficulty: 'medium',
+      groupId: 'grp-t7-l1', audioRef: 't7-1.mp3',
+      prompt: 'When is the music club meeting THIS week?',
+      options: ['Tuesday at 4:30 p.m.', 'Wednesday at 4:15 p.m.', 'Wednesday at 4:30 p.m.', 'Tuesday at 3:30 p.m.'],
+      correctIndex: 2,
+      explanationVi: 'Bẫy đổi lịch + đổi giờ chữ sang số: thường họp thứ Ba nhưng tuần này họp thứ Tư lúc “half past four” (4:30 p.m.).',
+    }),
+    makeMcq({
+      id: 't7-4', sourceId: S, sourceNumber: 4, testNumber: T, skill: 'listening',
+      unitIds: ['u1'], topicIds: ['school'], difficulty: 'basic',
+      groupId: 'grp-t7-l1', audioRef: 't7-1.mp3',
+      prompt: 'What should members bring to the practice room?',
+      options: ['A box of crayons', 'A music notebook', 'A calculator', 'A school dictionary'],
+      correctIndex: 1,
+      explanationVi: 'Trong bài nghe: “Remember to bring a music notebook to the practice room.”',
+    }),
+
+    // Listening 2 (t7-5..8) — 2 basic, 2 medium
+    makeMcq({
+      id: 't7-5', sourceId: S, sourceNumber: 5, testNumber: T, skill: 'listening',
+      unitIds: ['u5'], topicIds: ['travel'], difficulty: 'basic',
+      groupId: 'grp-t7-l2', audioRef: 't7-2.mp3',
+      prompt: 'How is Huy’s family going to Hoi An Old Town?',
+      options: ['By train', 'By car', 'By bus', 'By motorbike'],
+      correctIndex: 2,
+      explanationVi: 'Gia đình Huy đi phố cổ Hội An bằng xe buýt (“by bus”).',
+    }),
+    makeMcq({
+      id: 't7-6', sourceId: S, sourceNumber: 6, testNumber: T, skill: 'listening',
+      unitIds: ['u4'], topicIds: ['places', 'travel'], grammarIds: ['g6'], difficulty: 'medium',
+      groupId: 'grp-t7-l2', audioRef: 't7-2.mp3',
+      prompt: 'How do the streets in the old town compare with the main roads in Da Nang?',
+      options: [
+        'They are wider and busier.',
+        'They are quieter and narrower.',
+        'They are longer and noisier.',
+        'They are taller and cleaner.',
+      ],
+      correctIndex: 1,
+      explanationVi: 'Trong bài nghe: “The streets in the old town are quieter and narrower than the main roads in Da Nang.”',
+    }),
+    makeMcq({
+      id: 't7-7', sourceId: S, sourceNumber: 7, testNumber: T, skill: 'listening',
+      unitIds: ['u5'], topicIds: ['travel'], difficulty: 'basic',
+      groupId: 'grp-t7-l2', audioRef: 't7-2.mp3',
+      prompt: 'What does Huy’s family want to see by the Thu Bon River?',
+      options: ['Big mountains', 'White sand dunes', 'Colourful lanterns', 'Tall waterfalls'],
+      correctIndex: 2,
+      explanationVi: 'Trong bài nghe: “we want to see the colourful lanterns beside the Thu Bon River.”',
+    }),
+    makeMcq({
+      id: 't7-8', sourceId: S, sourceNumber: 8, testNumber: T, skill: 'listening',
+      unitIds: ['u5'], topicIds: ['travel', 'signs'], grammarIds: ['g8'], difficulty: 'medium',
+      groupId: 'grp-t7-l2', audioRef: 't7-2.mp3',
+      prompt: 'What rule must visitors follow on the old streets at night?',
+      options: [
+        'They mustn’t walk after dark.',
+        'They must ride motorbikes slowly.',
+        'They mustn’t ride motorbikes there.',
+        'They mustn’t buy local noodles.',
+      ],
+      correctIndex: 2,
+      explanationVi: 'Trong bài nghe: “visitors must walk on the old streets at night and mustn’t ride motorbikes there.”',
+    }),
+
+    // Phonetics (t7-9..14) — 4 basic, 2 medium
+    makeMcq({
+      id: 't7-9', sourceId: S, sourceNumber: 9, testNumber: T, skill: 'phonetics', phoneticsSubskill: 'sound',
+      unitIds: ['u1'], topicIds: ['school'], difficulty: 'basic',
+      prompt: 'Choose the word whose underlined part is pronounced differently.',
+      options: ['c<u>ar</u>d', 'sm<u>ar</u>t', 'st<u>ar</u>t', 'w<u>ar</u>m'],
+      correctIndex: 3,
+      explanationVi: 'warm có “ar” phát âm là /ɔː/; card, smart, start đều phát âm là /ɑː/.',
+    }),
+    makeMcq({
+      id: 't7-10', sourceId: S, sourceNumber: 10, testNumber: T, skill: 'phonetics', phoneticsSubskill: 'sound',
+      unitIds: ['u2'], topicIds: ['house'], difficulty: 'basic',
+      prompt: 'Choose the word whose underlined part is pronounced differently.',
+      options: ['hat<u>s</u>', 'clock<u>s</u>', 'cup<u>s</u>', 'bed<u>s</u>'],
+      correctIndex: 3,
+      explanationVi: 'beds kết thúc bằng âm hữu thanh /d/ nên -s đọc là /z/; hats, clocks, cups đọc là /s/.',
+    }),
+    makeMcq({
+      id: 't7-11', sourceId: S, sourceNumber: 11, testNumber: T, skill: 'phonetics', phoneticsSubskill: 'sound',
+      unitIds: ['u4'], topicIds: ['places'], difficulty: 'medium',
+      prompt: 'Choose the word whose underlined part is pronounced differently.',
+      options: ['s<u>i</u>nk', 'ch<u>i</u>cken', 'k<u>i</u>tchen', 'l<u>i</u>brary'],
+      correctIndex: 3,
+      explanationVi: 'library có “i” đầu phát âm là /aɪ/; sink, chicken, kitchen phát âm là /ɪ/.',
+    }),
+    makeMcq({
+      id: 't7-12', sourceId: S, sourceNumber: 12, testNumber: T, skill: 'phonetics', phoneticsSubskill: 'sound',
+      unitIds: ['u6'], topicIds: ['tet'], difficulty: 'basic',
+      prompt: 'Choose the word whose underlined part is pronounced differently.',
+      options: ['<u>sh</u>oe', '<u>sh</u>op', '<u>s</u>ugar', '<u>s</u>ummer'],
+      correctIndex: 3,
+      explanationVi: 'summer bắt đầu bằng âm /s/; shoe, shop, sugar đều bắt đầu bằng âm /ʃ/.',
+    }),
+    makeMcq({
+      id: 't7-13', sourceId: S, sourceNumber: 13, testNumber: T, skill: 'phonetics', phoneticsSubskill: 'stress',
+      unitIds: ['u1', 'u2'], topicIds: ['house'], difficulty: 'basic',
+      prompt: 'Choose the word with a different stress pattern.',
+      options: ['kitchen', 'sofa', 'behind', 'rubber'],
+      correctIndex: 2,
+      explanationVi: 'beˈhind nhấn âm 2; ˈkitchen, ˈsofa, ˈrubber nhấn âm 1.',
+    }),
+    makeMcq({
+      id: 't7-14', sourceId: S, sourceNumber: 14, testNumber: T, skill: 'phonetics', phoneticsSubskill: 'stress',
+      unitIds: ['u3', 'u4'], topicIds: ['friends', 'places'], difficulty: 'medium',
+      prompt: 'Choose the word with a different stress pattern.',
+      options: ['friendly', 'clever', 'quiet', 'between'],
+      correctIndex: 3,
+      explanationVi: 'beˈtween nhấn âm 2; ˈfriendly, ˈclever, ˈquiet nhấn âm 1.',
+    }),
+
+    // Vocabulary & Grammar (t7-15..26, 12 items) — 7 basic, 5 medium
+    makeMcq({
+      id: 't7-15', sourceId: S, sourceNumber: 15, testNumber: T, skill: 'grammar',
+      unitIds: ['u1'], topicIds: ['school', 'daily-routines'], grammarIds: ['g1'], subtopicIds: ['collocations'], difficulty: 'basic',
+      prompt: 'Lan _____ school lunch with her classmates in the canteen at 11:30 a.m.',
+      options: ['has', 'have', 'is having', 'do'],
+      correctIndex: 0,
+      explanationVi: 'Thói quen hằng ngày ngôi 3 số ít (Lan) + cụm “have school lunch” → has.',
+    }),
+    makeMcq({
+      id: 't7-16', sourceId: S, sourceNumber: 16, testNumber: T, skill: 'grammar',
+      unitIds: ['u1'], topicIds: ['daily-routines'], grammarIds: ['g2'], difficulty: 'medium',
+      prompt: 'How often _____ your cousin visit Ha Noi? — Twice a year.',
+      options: ['do', 'does', 'is', 'are'],
+      correctIndex: 1,
+      explanationVi: 'Câu hỏi tần suất với động từ thường “visit” và chủ ngữ số ít “your cousin” → dùng trợ động từ “does”.',
+    }),
+    makeMcq({
+      id: 't7-17', sourceId: S, sourceNumber: 17, testNumber: T, skill: 'grammar',
+      unitIds: ['u2'], topicIds: ['house', 'friends'], grammarIds: ['g3'], difficulty: 'medium',
+      prompt: 'That is my _____ bicycle. He rides it to the sports centre every morning.',
+      options: ['brothers’', 'brother’s', 'brother', 'brothers'],
+      correctIndex: 1,
+      explanationVi: 'Câu sau có đại từ “He” (1 người anh/em trai số ít) nên sở hữu cách là “brother’s”.',
+    }),
+    makeMcq({
+      id: 't7-18', sourceId: S, sourceNumber: 18, testNumber: T, skill: 'grammar',
+      unitIds: ['u2'], topicIds: ['house'], grammarIds: ['g4'], difficulty: 'basic',
+      prompt: 'There is a small lamp _____ to my bed in the bedroom.',
+      options: ['between', 'next', 'under', 'behind'],
+      correctIndex: 1,
+      explanationVi: 'Cụm giới từ “next to” = ngay bên cạnh.',
+    }),
+    makeMcq({
+      id: 't7-19', sourceId: S, sourceNumber: 19, testNumber: T, skill: 'grammar',
+      unitIds: ['u3'], topicIds: ['daily-routines'], grammarIds: ['g1', 'g5'], difficulty: 'medium',
+      prompt: 'Shh! Be quiet! The baby _____ in the next room.',
+      options: ['sleeps', 'sleep', 'is sleeping', 'are sleeping'],
+      correctIndex: 2,
+      explanationVi: '“Shh! Be quiet!” báo hiệu hành động đang diễn ra → Hiện tại tiếp diễn ngôi 3 số ít: is sleeping.',
+    }),
+    makeMcq({
+      id: 't7-20', sourceId: S, sourceNumber: 20, testNumber: T, skill: 'grammar',
+      unitIds: ['u3'], topicIds: ['friends'], grammarIds: ['vocab-dialogue'], difficulty: 'basic',
+      prompt: 'Duy always thinks of new ideas for our class posters. He is really _____.',
+      options: ['creative', 'lazy', 'shy', 'boring'],
+      correctIndex: 0,
+      explanationVi: 'Luôn nghĩ ra ý tưởng mới → creative (sáng tạo).',
+    }),
+    makeMcq({
+      id: 't7-21', sourceId: S, sourceNumber: 21, testNumber: T, skill: 'grammar',
+      unitIds: ['u4'], topicIds: ['places'], grammarIds: ['g6'], difficulty: 'medium',
+      prompt: 'A small hotel in my town is _____ than the big hotel near the beach.',
+      options: ['more cheap', 'cheaper', 'cheapest', 'cheap'],
+      correctIndex: 1,
+      explanationVi: 'Tính từ ngắn “cheap” thêm -er khi so sánh hơn (+ than): cheaper.',
+    }),
+    makeMcq({
+      id: 't7-22', sourceId: S, sourceNumber: 22, testNumber: T, skill: 'grammar',
+      unitIds: ['u5'], topicIds: ['travel'], grammarIds: ['g7'], difficulty: 'medium',
+      prompt: 'We need a _____ to find the right direction when we hike in the forest.',
+      options: ['scissors', 'compass', 'furniture', 'sugar'],
+      correctIndex: 1,
+      explanationVi: 'Sau mạo từ “a” cần danh từ đếm được số ít chỉ dụng cụ tìm đường → compass (la bàn).',
+    }),
+    makeMcq({
+      id: 't7-23', sourceId: S, sourceNumber: 23, testNumber: T, skill: 'grammar',
+      unitIds: ['u5'], topicIds: ['travel', 'signs'], grammarIds: ['g8'], difficulty: 'basic',
+      prompt: 'You _____ bring warm clothes when you visit Sa Pa in December. It’s very cold.',
+      options: ['mustn’t', 'should', 'shouldn’t', 'aren’t'],
+      correctIndex: 1,
+      explanationVi: 'Lời khuyên nên làm khi đi Sa Pa mùa đông lạnh: should.',
+    }),
+    makeMcq({
+      id: 't7-24', sourceId: S, sourceNumber: 24, testNumber: T, skill: 'grammar',
+      unitIds: ['u6'], topicIds: ['tet'], grammarIds: ['g9'], difficulty: 'basic',
+      prompt: 'Kids _____ eat too many sweets during the Tet holiday.',
+      options: ['should', 'shouldn’t', 'must', 'are'],
+      correctIndex: 1,
+      explanationVi: 'Không nên ăn quá nhiều kẹo ngọt dịp Tết → shouldn’t.',
+    }),
+    makeMcq({
+      id: 't7-25', sourceId: S, sourceNumber: 25, testNumber: T, skill: 'grammar',
+      unitIds: ['u5', 'u6'], topicIds: ['house'], grammarIds: ['g10'], subtopicIds: ['there-is-are'], difficulty: 'basic',
+      prompt: 'Is there _____ orange juice in the fridge? I’m thirsty.',
+      options: ['many', 'a', 'any', 'few'],
+      correctIndex: 2,
+      explanationVi: 'Câu hỏi Yes/No với danh từ không đếm được “orange juice” → dùng “any”.',
+    }),
+    makeMcq({
+      id: 't7-26', sourceId: S, sourceNumber: 26, testNumber: T, skill: 'grammar',
+      unitIds: ['u4'], topicIds: ['places'], grammarIds: ['vocab-dialogue'], subtopicIds: ['short-responses'], difficulty: 'basic',
+      prompt: '— “Let’s go to the cinema this afternoon!”<br/>— “_____”',
+      options: [
+        'Great idea! What time does it start?',
+        'Yes, the cinema is on my left.',
+        'I live near a quiet park.',
+        'No, I’m doing my homework yesterday.',
+      ],
+      correctIndex: 0,
+      explanationVi: 'Đáp lại lời rủ/đề nghị (“Let’s...”) bằng sự hưởng ứng tự nhiên: “Great idea! What time does it start?”.',
+    }),
+
+    // Reading (t7-27..34, 8 items) — 6 basic, 2 medium
+    makeMcq({
+      id: 't7-27', sourceId: S, sourceNumber: 27, testNumber: T, skill: 'reading',
+      unitIds: ['u1'], topicIds: ['school', 'signs'], subtopicIds: ['prepositions-of-time'], difficulty: 'basic',
+      groupId: 'grp-t7-r1',
+      prompt: 'Choose the best word for blank (27).',
+      options: ['in', 'on', 'at', 'to'],
+      correctIndex: 1,
+      explanationVi: 'Trước buổi của một thứ cụ thể trong tuần (“Friday afternoon”) dùng “on”.',
+    }),
+    makeMcq({
+      id: 't7-28', sourceId: S, sourceNumber: 28, testNumber: T, skill: 'reading',
+      unitIds: ['u5', 'u6'], topicIds: ['school'], grammarIds: ['g10'], difficulty: 'basic',
+      groupId: 'grp-t7-r1',
+      prompt: 'Choose the best word for blank (28).',
+      options: ['some', 'any', 'a', 'much'],
+      correctIndex: 0,
+      explanationVi: 'Câu khẳng định (“We have ...”) + danh từ đếm được số nhiều “new comic books” → dùng “some”.',
+    }),
+    makeMcq({
+      id: 't7-29', sourceId: S, sourceNumber: 29, testNumber: T, skill: 'reading',
+      unitIds: ['u2'], topicIds: ['house'], difficulty: 'basic',
+      groupId: 'grp-t7-r2',
+      prompt: 'Where is Linh’s flat?',
+      options: ['On the ground floor in Da Nang', 'On the third floor in Hue', 'Near the mountains in Sa Pa', 'In the busy city centre'],
+      correctIndex: 1,
+      explanationVi: 'Trong bài đọc: “my family lives in a cosy flat on the third floor in Hue.”',
+    }),
+    makeMcq({
+      id: 't7-30', sourceId: S, sourceNumber: 30, testNumber: T, skill: 'reading',
+      unitIds: ['u2'], topicIds: ['house'], grammarIds: ['g4'], difficulty: 'basic',
+      groupId: 'grp-t7-r2',
+      prompt: 'Where is the wardrobe in Linh’s bedroom?',
+      options: ['Under the window', 'Next to the balcony', 'Opposite her bed', 'In the living room'],
+      correctIndex: 2,
+      explanationVi: 'Trong bài đọc: “a wardrobe opposite my bed.”',
+    }),
+    makeMcq({
+      id: 't7-31', sourceId: S, sourceNumber: 31, testNumber: T, skill: 'reading',
+      unitIds: ['u4'], topicIds: ['places'], difficulty: 'medium',
+      groupId: 'grp-t7-r2',
+      prompt: 'The word “<u>peaceful</u>” in the passage is OPPOSITE in meaning to _____.',
+      options: ['quiet', 'noisy', 'sunny', 'friendly'],
+      correctIndex: 1,
+      explanationVi: 'peaceful (yên bình, yên tĩnh) >< noisy (ồn ào).',
+    }),
+    makeMcq({
+      id: 't7-32', sourceId: S, sourceNumber: 32, testNumber: T, skill: 'reading',
+      unitIds: ['u2', 'u4'], topicIds: ['house', 'places'], difficulty: 'medium',
+      groupId: 'grp-t7-r2',
+      prompt: 'Which statement is NOT true according to the passage?',
+      options: [
+        'Linh’s flat has two bedrooms and a sunny balcony.',
+        'The Perfume River is near Linh’s flat.',
+        'The busy city centre is quieter than Linh’s area.',
+        'Linh’s family sometimes visits old pagodas at weekends.',
+      ],
+      correctIndex: 2,
+      explanationVi: 'Bài viết nói khu của Linh yên tĩnh hơn trung tâm thành phố (“much quieter and more peaceful than the busy city centre”), nên câu C sai.',
+    }),
+    makeMcq({
+      id: 't7-33', sourceId: S, sourceNumber: 33, testNumber: T, skill: 'reading',
+      unitIds: ['u5'], topicIds: ['signs'], grammarIds: ['g8'], difficulty: 'basic',
+      prompt: 'What does this park sign mean? <b>PARK NOTICE: PLEASE KEEP OFF THE GRASS.</b>',
+      options: [
+        'You should sit on the grass.',
+        'You mustn’t walk on the grass.',
+        'You must water the grass every day.',
+        'There isn’t any grass in this park.',
+      ],
+      correctIndex: 1,
+      explanationVi: '“Keep off the grass” = không được giẫm/đi lên bãi cỏ (mustn’t walk on the grass).',
+    }),
+    makeMcq({
+      id: 't7-34', sourceId: S, sourceNumber: 34, testNumber: T, skill: 'reading',
+      unitIds: ['u1'], topicIds: ['daily-routines'], difficulty: 'basic',
+      prompt: 'Put the sentences in the correct order for a morning routine.<br/>a. Next, I have breakfast with my parents.<br/>b. First, I get up early and brush my teeth.<br/>c. Finally, I walk to school with my best friend.',
+      options: ['a–b–c', 'b–a–c', 'b–c–a', 'c–b–a'],
+      correctIndex: 1,
+      explanationVi: 'Trình tự hợp lý: First (b) → Next (a) → Finally (c).',
+    }),
+
+    // Writing (t7-35..40, 6 items) — 4 basic, 2 medium
+    makeMcq({
+      id: 't7-35', sourceId: S, sourceNumber: 35, testNumber: T, skill: 'writing',
+      unitIds: ['u2'], topicIds: ['house'], grammarIds: ['g1'], subtopicIds: ['there-is-are', 'have-has'], difficulty: 'basic',
+      prompt: 'Choose the sentence that is closest in meaning to: <b>My house has a big garden behind it.</b>',
+      options: [
+        'There is a big garden behind my house.',
+        'There are a big garden behind my house.',
+        'There is a big garden in front of my house.',
+        'Behind my house have a big garden.',
+      ],
+      correctIndex: 0,
+      explanationVi: 'S + has + N số ít ↔ There is + N số ít (+ giới từ nơi chốn).',
+    }),
+    makeMcq({
+      id: 't7-36', sourceId: S, sourceNumber: 36, testNumber: T, skill: 'writing',
+      unitIds: ['u4'], topicIds: ['places'], grammarIds: ['g6'], difficulty: 'medium',
+      prompt: 'Choose the sentence that is closest in meaning to: <b>A bike is cheaper than a motorbike.</b>',
+      options: [
+        'A motorbike is cheaper than a bike.',
+        'A motorbike is more expensive than a bike.',
+        'A bike is more expensive than a motorbike.',
+        'A motorbike is as cheap as a bike.',
+      ],
+      correctIndex: 1,
+      explanationVi: 'Đảo chiều so sánh hơn với cặp tính từ trái nghĩa: cheaper ↔ more expensive.',
+    }),
+    makeMcq({
+      id: 't7-37', sourceId: S, sourceNumber: 37, testNumber: T, skill: 'writing',
+      unitIds: ['u6'], topicIds: ['daily-routines'], grammarIds: ['g9'], difficulty: 'basic',
+      prompt: 'Choose the sentence that is closest in meaning to: <b>It’s good for you to go to bed before 10 p.m.</b>',
+      options: [
+        'You shouldn’t go to bed before 10 p.m.',
+        'You should go to bed before 10 p.m.',
+        'You mustn’t go to bed before 10 p.m.',
+        'You should to go to bed before 10 p.m.',
+      ],
+      correctIndex: 1,
+      explanationVi: '“It’s good for you to V” ↔ “You should + V nguyên mẫu”.',
+    }),
+    makeMcq({
+      id: 't7-38', sourceId: S, sourceNumber: 38, testNumber: T, skill: 'writing',
+      unitIds: ['u3'], topicIds: ['friends', 'daily-routines'], grammarIds: ['g5'], difficulty: 'medium',
+      prompt: 'Choose the best sentence built from the cues: <b>Phong / play / badminton / his brother / this Sunday.</b>',
+      options: [
+        'Phong plays badminton his brother this Sunday.',
+        'Phong is playing badminton with his brother this Sunday.',
+        'Phong are playing badminton with his brother this Sunday.',
+        'Phong playing badminton with his brother this Sunday.',
+      ],
+      correctIndex: 1,
+      explanationVi: 'Kế hoạch có mốc thời gian cụ thể “this Sunday” → Hiện tại tiếp diễn (is playing) + giới từ “with”.',
+    }),
+    makeMcq({
+      id: 't7-39', sourceId: S, sourceNumber: 39, testNumber: T, skill: 'writing',
+      unitIds: ['u5', 'u6'], topicIds: ['daily-routines'], grammarIds: ['g7', 'g10'], difficulty: 'basic',
+      prompt: 'Choose the best sentence built from the cues: <b>How / much / water / you / need / trip?</b>',
+      options: [
+        'How much water do you need for the trip?',
+        'How many water do you need for the trip?',
+        'How much water does you need for the trip?',
+        'How much water you need for the trip?',
+      ],
+      correctIndex: 0,
+      explanationVi: 'water không đếm được → “How much water” + trợ động từ “do you need”.',
+    }),
+    makeMcq({
+      id: 't7-40', sourceId: S, sourceNumber: 40, testNumber: T, skill: 'writing',
+      unitIds: ['u1'], topicIds: ['daily-routines'], grammarIds: ['g1', 'g2'], difficulty: 'basic',
+      prompt: 'Choose the best sentence built from the cues: <b>She / often / help / her mother / cook / dinner.</b>',
+      options: [
+        'She often helps her mother cook dinner.',
+        'She helps often her mother cook dinner.',
+        'She often help her mother cook dinner.',
+        'She is often helping her mother cook dinner.',
+      ],
+      correctIndex: 0,
+      explanationVi: 'Thói quen ở Hiện tại đơn: trạng từ “often” đứng trước động từ thường chia ngôi 3 số ít “helps”.',
+    }),
+  ];
+}
+
+// ============================================================================
+// PRACTICE TEST 8 (Khá · +10% độ khó: 26 basic + 14 medium = 35% applied)
+// ============================================================================
+function buildMock08() {
+  const S = 'test8';
+  const T = 8;
+  return [
+    // Listening 1 (t8-1..4) — 3 basic, 1 medium
+    makeMcq({
+      id: 't8-1', sourceId: S, sourceNumber: 1, testNumber: T, skill: 'listening',
+      unitIds: ['u3'], topicIds: ['friends'], difficulty: 'basic',
+      groupId: 'grp-t8-l1', audioRef: 't8-1.mp3',
+      prompt: 'What does Bao look like?',
+      options: ['Short with curly hair', 'Tall with short black hair', 'Tall with long blond hair', 'Short with brown glasses'],
+      correctIndex: 1,
+      explanationVi: 'Trong bài nghe: “He is tall with short black hair.”',
+    }),
+    makeMcq({
+      id: 't8-2', sourceId: S, sourceNumber: 2, testNumber: T, skill: 'listening',
+      unitIds: ['u1', 'u3'], topicIds: ['school', 'daily-routines'], difficulty: 'basic',
+      groupId: 'grp-t8-l1', audioRef: 't8-1.mp3',
+      prompt: 'How do Khoa and Bao often go to school?',
+      options: ['By bus', 'On foot', 'By bike', 'By car'],
+      correctIndex: 2,
+      explanationVi: 'Trong bài nghe: “we often cycle to school together” = đi xe đạp.',
+    }),
+    makeMcq({
+      id: 't8-3', sourceId: S, sourceNumber: 3, testNumber: T, skill: 'listening',
+      unitIds: ['u1', 'u3'], topicIds: ['daily-routines'], difficulty: 'medium',
+      groupId: 'grp-t8-l1', audioRef: 't8-1.mp3',
+      prompt: 'When is the football club meeting THIS weekend?',
+      options: ['Saturday at 4:00 p.m.', 'Morning at 8:15', 'Morning at 7:45', 'Afternoon at 8:15'],
+      correctIndex: 1,
+      explanationVi: 'Bẫy đổi lịch + đổi giờ chữ sang số: thường tập lúc 4:00 p.m. thứ Bảy, nhưng cuối tuần này họp lúc “a quarter past eight in the morning” (8:15 sáng).',
+    }),
+    makeMcq({
+      id: 't8-4', sourceId: S, sourceNumber: 4, testNumber: T, skill: 'listening',
+      unitIds: ['u3'], topicIds: ['friends'], grammarIds: ['g9'], difficulty: 'basic',
+      groupId: 'grp-t8-l1', audioRef: 't8-1.mp3',
+      prompt: 'What does the coach say everyone should bring?',
+      options: ['A hat and sun cream', 'Trainers and a water bottle', 'A compass and a snack', 'A towel and goggles'],
+      correctIndex: 1,
+      explanationVi: 'Trong bài nghe: “Our coach says everyone should bring trainers and a water bottle.”',
+    }),
+
+    // Listening 2 (t8-5..8) — 2 basic, 2 medium
+    makeMcq({
+      id: 't8-5', sourceId: S, sourceNumber: 5, testNumber: T, skill: 'listening',
+      unitIds: ['u6'], topicIds: ['tet'], difficulty: 'basic',
+      groupId: 'grp-t8-l2', audioRef: 't8-2.mp3',
+      prompt: 'When does Ngoc go to the flower market with her parents?',
+      options: ['On the 25th of the lunar month', 'On the 28th of the lunar month', 'On the 30th of the lunar month', 'On New Year’s morning'],
+      correctIndex: 1,
+      explanationVi: 'Trong bài nghe: “On the twenty-eighth day of the lunar month, I go to the flower market with my parents.”',
+    }),
+    makeMcq({
+      id: 't8-6', sourceId: S, sourceNumber: 6, testNumber: T, skill: 'listening',
+      unitIds: ['u6'], topicIds: ['tet'], difficulty: 'basic',
+      groupId: 'grp-t8-l2', audioRef: 't8-2.mp3',
+      prompt: 'What do they buy at the flower market?',
+      options: [
+        'Peach blossoms and new clothes',
+        'A small kumquat tree and red envelopes',
+        'Sticky rice and sweet biscuits',
+        'Lanterns and fireworks',
+      ],
+      correctIndex: 1,
+      explanationVi: 'Trong bài nghe: “We buy a small kumquat tree and some red envelopes there.”',
+    }),
+    makeMcq({
+      id: 't8-7', sourceId: S, sourceNumber: 7, testNumber: T, skill: 'listening',
+      unitIds: ['u6'], topicIds: ['tet'], difficulty: 'medium',
+      groupId: 'grp-t8-l2', audioRef: 't8-2.mp3',
+      prompt: 'Which two jobs does Ngoc help her mother do at home?',
+      options: [
+        'Sweep the garden and buy flowers',
+        'Clean the kitchen and make banh chung',
+        'Paint the living room and cook noodles',
+        'Wash the motorbike and wrap gifts',
+      ],
+      correctIndex: 1,
+      explanationVi: 'Trong bài nghe: “I help my mother clean the kitchen and make banh chung.”',
+    }),
+    makeMcq({
+      id: 't8-8', sourceId: S, sourceNumber: 8, testNumber: T, skill: 'listening',
+      unitIds: ['u6'], topicIds: ['tet'], grammarIds: ['g9'], difficulty: 'medium',
+      groupId: 'grp-t8-l2', audioRef: 't8-2.mp3',
+      prompt: 'What does Ngoc’s grandmother say they SHOULDN’T do at Tet?',
+      options: [
+        'Visit their relatives',
+        'Buy red envelopes',
+        'Break bowls or plates',
+        'Give kind wishes',
+      ],
+      correctIndex: 2,
+      explanationVi: 'Trong bài nghe: “we shouldn’t break bowls or plates at Tet.”',
+    }),
+
+    // Phonetics (t8-9..14) — 4 basic, 2 medium
+    makeMcq({
+      id: 't8-9', sourceId: S, sourceNumber: 9, testNumber: T, skill: 'phonetics', phoneticsSubskill: 'sound',
+      unitIds: ['u1'], topicIds: ['school'], difficulty: 'basic',
+      prompt: 'Choose the word whose underlined part is pronounced differently.',
+      options: ['M<u>o</u>nday', 'br<u>o</u>ther', 'c<u>o</u>me', 'h<u>o</u>mework'],
+      correctIndex: 3,
+      explanationVi: 'homework có “o” đọc là /əʊ/; Monday, brother, come đều đọc là /ʌ/.',
+    }),
+    makeMcq({
+      id: 't8-10', sourceId: S, sourceNumber: 10, testNumber: T, skill: 'phonetics', phoneticsSubskill: 'sound',
+      unitIds: ['u2'], topicIds: ['house'], difficulty: 'medium',
+      prompt: 'Choose the word whose underlined part is pronounced differently.',
+      options: ['watch<u>es</u>', 'box<u>es</u>', 'dish<u>es</u>', 'table<u>s</u>'],
+      correctIndex: 3,
+      explanationVi: 'tables kết thúc bằng âm /l/ nên -s đọc là /z/; watches, boxes, dishes đọc là /ɪz/.',
+    }),
+    makeMcq({
+      id: 't8-11', sourceId: S, sourceNumber: 11, testNumber: T, skill: 'phonetics', phoneticsSubskill: 'sound',
+      unitIds: ['u3'], topicIds: ['house', 'travel'], difficulty: 'medium',
+      prompt: 'Choose the word whose underlined part is pronounced differently.',
+      options: ['<u>b</u>athroom', '<u>b</u>each', '<u>b</u>ackpack', 'clim<u>b</u>'],
+      correctIndex: 3,
+      explanationVi: 'Trong “climb”, chữ “b” là âm câm; bathroom, beach, backpack đều phát âm /b/.',
+    }),
+    makeMcq({
+      id: 't8-12', sourceId: S, sourceNumber: 12, testNumber: T, skill: 'phonetics', phoneticsSubskill: 'sound',
+      unitIds: ['u4'], topicIds: ['places'], difficulty: 'basic',
+      prompt: 'Choose the word whose underlined part is pronounced differently.',
+      options: ['ch<u>ea</u>p', 't<u>ea</u>cher', 'b<u>ea</u>ch', 'br<u>ea</u>d'],
+      correctIndex: 3,
+      explanationVi: 'bread có “ea” đọc là /e/; cheap, teacher, beach đều đọc là /iː/.',
+    }),
+    makeMcq({
+      id: 't8-13', sourceId: S, sourceNumber: 13, testNumber: T, skill: 'phonetics', phoneticsSubskill: 'stress',
+      unitIds: ['u5', 'u6'], topicIds: ['travel', 'tet'], difficulty: 'basic',
+      prompt: 'Choose the word with a different stress pattern.',
+      options: ['island', 'desert', 'forest', 'receive'],
+      correctIndex: 3,
+      explanationVi: 'reˈceive nhấn âm 2; ˈisland, ˈdesert, ˈforest nhấn âm 1.',
+    }),
+    makeMcq({
+      id: 't8-14', sourceId: S, sourceNumber: 14, testNumber: T, skill: 'phonetics', phoneticsSubskill: 'stress',
+      unitIds: ['u1', 'u4'], topicIds: ['school', 'places'], difficulty: 'basic',
+      prompt: 'Choose the word with a different stress pattern.',
+      options: ['canteen', 'hotel', 'police', 'palace'],
+      correctIndex: 3,
+      explanationVi: 'ˈpalace nhấn âm 1; canˈteen, hoˈtel, poˈlice nhấn âm 2.',
+    }),
+
+    // Vocabulary & Grammar (t8-15..26, 12 items) — 7 basic, 5 medium
+    makeMcq({
+      id: 't8-15', sourceId: S, sourceNumber: 15, testNumber: T, skill: 'grammar',
+      unitIds: ['u1'], topicIds: ['daily-routines'], grammarIds: ['g1'], difficulty: 'basic',
+      prompt: 'My brother doesn’t _____ football on weekdays because he has extra English lessons.',
+      options: ['plays', 'play', 'playing', 'played'],
+      correctIndex: 1,
+      explanationVi: 'Sau trợ động từ phủ định “doesn’t” luôn dùng động từ nguyên mẫu: play.',
+    }),
+    makeMcq({
+      id: 't8-16', sourceId: S, sourceNumber: 16, testNumber: T, skill: 'grammar',
+      unitIds: ['u1'], topicIds: ['daily-routines'], grammarIds: ['g2'], difficulty: 'medium',
+      prompt: 'Linda is a careful student. She _____ forgets her homework.',
+      options: ['always', 'usually', 'never', 'often'],
+      correctIndex: 2,
+      explanationVi: 'Ngữ cảnh “careful student” (học sinh cẩn thận) → không bao giờ quên bài tập: never.',
+    }),
+    makeMcq({
+      id: 't8-17', sourceId: S, sourceNumber: 17, testNumber: T, skill: 'grammar',
+      unitIds: ['u2'], topicIds: ['house'], grammarIds: ['g3'], difficulty: 'medium',
+      prompt: 'This is my _____ bedroom. Both my mum and dad sleep here.',
+      options: ['parent’s', 'parents’', 'parents', 'parent'],
+      correctIndex: 1,
+      explanationVi: '“Both my mum and dad” là 2 người (số nhiều kết thúc bằng -s) → sở hữu cách chỉ thêm dấu nháy đơn: parents’.',
+    }),
+    makeMcq({
+      id: 't8-18', sourceId: S, sourceNumber: 18, testNumber: T, skill: 'grammar',
+      unitIds: ['u2'], topicIds: ['house'], grammarIds: ['g4'], difficulty: 'basic',
+      prompt: 'There is a colourful rug _____ the middle of the living room.',
+      options: ['at', 'on', 'in', 'behind'],
+      correctIndex: 2,
+      explanationVi: 'Cụm giới từ cố định: “in the middle of” (ở chính giữa).',
+    }),
+    makeMcq({
+      id: 't8-19', sourceId: S, sourceNumber: 19, testNumber: T, skill: 'grammar',
+      unitIds: ['u3'], topicIds: ['friends', 'daily-routines'], grammarIds: ['g1', 'g5'], difficulty: 'medium',
+      prompt: 'Look! The children _____ their bicycles around the park at the moment.',
+      options: ['ride', 'rides', 'are riding', 'is riding'],
+      correctIndex: 2,
+      explanationVi: '“Look!” + “at the moment” → Hiện tại tiếp diễn; chủ ngữ số nhiều “The children” → are riding.',
+    }),
+    makeMcq({
+      id: 't8-20', sourceId: S, sourceNumber: 20, testNumber: T, skill: 'grammar',
+      unitIds: ['u4'], topicIds: ['places'], grammarIds: ['vocab-dialogue'], difficulty: 'basic',
+      prompt: 'I want to buy some stamps and send a postcard. I should go to the _____.',
+      options: ['pharmacy', 'post office', 'bakery', 'museum'],
+      correctIndex: 1,
+      explanationVi: 'Mua tem và gửi bưu thiếp → post office (bưu điện).',
+    }),
+    makeMcq({
+      id: 't8-21', sourceId: S, sourceNumber: 21, testNumber: T, skill: 'grammar',
+      unitIds: ['u4'], topicIds: ['places'], grammarIds: ['g6'], difficulty: 'medium',
+      prompt: 'The city centre is _____ than my quiet village in the countryside.',
+      options: ['busyer', 'busier', 'more busy', 'busyest'],
+      correctIndex: 1,
+      explanationVi: 'Tính từ 2 âm tiết tận cùng bằng “-y” đổi y → i rồi thêm -er: busier.',
+    }),
+    makeMcq({
+      id: 't8-22', sourceId: S, sourceNumber: 22, testNumber: T, skill: 'grammar',
+      unitIds: ['u5'], topicIds: ['travel', 'tet'], grammarIds: ['g7', 'g10'], difficulty: 'medium',
+      prompt: 'Would you like _____ apple juice with your breakfast?',
+      options: ['any', 'some', 'a', 'many'],
+      correctIndex: 1,
+      explanationVi: 'Lời mời lịch sự (“Would you like...?”) dù là câu hỏi vẫn dùng “some” trước danh từ không đếm được.',
+    }),
+    makeMcq({
+      id: 't8-23', sourceId: S, sourceNumber: 23, testNumber: T, skill: 'grammar',
+      unitIds: ['u5'], topicIds: ['travel', 'signs'], grammarIds: ['g8'], difficulty: 'basic',
+      prompt: 'You _____ talk loudly in the exam room. Everyone needs to concentrate.',
+      options: ['should', 'mustn’t', 'can', 'must'],
+      correctIndex: 1,
+      explanationVi: 'Nghiêm cấm nói chuyện lớn tiếng trong phòng thi → mustn’t.',
+    }),
+    makeMcq({
+      id: 't8-24', sourceId: S, sourceNumber: 24, testNumber: T, skill: 'grammar',
+      unitIds: ['u6'], topicIds: ['tet'], grammarIds: ['g9'], difficulty: 'basic',
+      prompt: 'We _____ decorate our house with flowers before Tet to make it bright.',
+      options: ['should', 'shouldn’t', 'mustn’t', 'aren’t'],
+      correctIndex: 0,
+      explanationVi: 'Việc tốt nên làm trước Tết: should.',
+    }),
+    makeMcq({
+      id: 't8-25', sourceId: S, sourceNumber: 25, testNumber: T, skill: 'grammar',
+      unitIds: ['u6'], topicIds: ['tet'], grammarIds: ['g10'], subtopicIds: ['there-is-are'], difficulty: 'basic',
+      prompt: 'There aren’t _____ biscuits left on the plate.',
+      options: ['some', 'much', 'any', 'a'],
+      correctIndex: 2,
+      explanationVi: 'Câu phủ định (“aren’t”) + danh từ đếm được số nhiều “biscuits” → dùng “any”.',
+    }),
+    makeMcq({
+      id: 't8-26', sourceId: S, sourceNumber: 26, testNumber: T, skill: 'grammar',
+      unitIds: ['u6'], topicIds: ['tet'], grammarIds: ['vocab-dialogue'], subtopicIds: ['short-responses'], difficulty: 'basic',
+      prompt: '— “Happy New Year! I wish you good health and success.”<br/>— “_____”',
+      options: [
+        'Thank you! The same to you.',
+        'I’m watching TV right now.',
+        'Go straight ahead and turn left.',
+        'Yes, there is a bakery nearby.',
+      ],
+      correctIndex: 0,
+      explanationVi: 'Đáp lại lời chúc mừng năm mới lịch sự: “Thank you! The same to you.” (Cảm ơn! Chúc bạn cũng như vậy!).',
+    }),
+
+    // Reading (t8-27..34, 8 items) — 6 basic, 2 medium
+    makeMcq({
+      id: 't8-27', sourceId: S, sourceNumber: 27, testNumber: T, skill: 'reading',
+      unitIds: ['u1'], topicIds: ['school', 'signs'], subtopicIds: ['prepositions-of-time'], difficulty: 'basic',
+      groupId: 'grp-t8-r1',
+      prompt: 'Choose the best word for blank (27).',
+      options: ['in', 'on', 'at', 'for'],
+      correctIndex: 2,
+      explanationVi: 'Trước giờ cụ thể (“8:00 a.m.”) dùng giới từ “at”.',
+    }),
+    makeMcq({
+      id: 't8-28', sourceId: S, sourceNumber: 28, testNumber: T, skill: 'reading',
+      unitIds: ['u5'], topicIds: ['signs'], grammarIds: ['g8'], difficulty: 'basic',
+      groupId: 'grp-t8-r1',
+      prompt: 'Choose the best word for blank (28).',
+      options: ['should', 'mustn’t', 'can', 'are'],
+      correctIndex: 1,
+      explanationVi: 'Nội quy bảo tàng cấm chạm hiện vật và chụp flash → mustn’t.',
+    }),
+    makeMcq({
+      id: 't8-29', sourceId: S, sourceNumber: 29, testNumber: T, skill: 'reading',
+      unitIds: ['u5'], topicIds: ['travel'], difficulty: 'basic',
+      groupId: 'grp-t8-r2',
+      prompt: 'Where is Phong Nha Cave located?',
+      options: ['In Lao Cai Province', 'In Quang Binh Province', 'In Da Nang City', 'In Ninh Binh Province'],
+      correctIndex: 1,
+      explanationVi: 'Trong bài đọc: “a famous natural wonder in Quang Binh Province, central Viet Nam.”',
+    }),
+    makeMcq({
+      id: 't8-30', sourceId: S, sourceNumber: 30, testNumber: T, skill: 'reading',
+      unitIds: ['u5'], topicIds: ['travel'], difficulty: 'basic',
+      groupId: 'grp-t8-r2',
+      prompt: 'How do visitors enter Phong Nha Cave?',
+      options: ['By cable car', 'By boat along the Son River', 'By coach across the sand dunes', 'By bicycle'],
+      correctIndex: 1,
+      explanationVi: 'Trong bài đọc: “visitors take a short boat trip along the Son River.”',
+    }),
+    makeMcq({
+      id: 't8-31', sourceId: S, sourceNumber: 31, testNumber: T, skill: 'reading',
+      unitIds: ['u5'], topicIds: ['travel'], difficulty: 'medium',
+      groupId: 'grp-t8-r2',
+      prompt: 'The word “<u>amazing</u>” in the passage is CLOSEST in meaning to _____.',
+      options: ['boring', 'wonderful', 'tiny', 'dirty'],
+      correctIndex: 1,
+      explanationVi: 'amazing (tuyệt vời, đáng kinh ngạc) ≈ wonderful.',
+    }),
+    makeMcq({
+      id: 't8-32', sourceId: S, sourceNumber: 32, testNumber: T, skill: 'reading',
+      unitIds: ['u5'], topicIds: ['travel'], grammarIds: ['g6', 'g9'], difficulty: 'medium',
+      groupId: 'grp-t8-r2',
+      prompt: 'Which statement is NOT true according to the passage?',
+      options: [
+        'It is cooler inside the cave than outside in summer.',
+        'Visitors should bring a light jacket and wear comfortable shoes.',
+        'Visitors should drop rubbish into the river to feed the fish.',
+        'Tourists can see rock shapes under soft lights.',
+      ],
+      correctIndex: 2,
+      explanationVi: 'Bài đọc dặn “Remember not to drop rubbish into the river so we can keep the wonder clean”, nên câu C sai.',
+    }),
+    makeMcq({
+      id: 't8-33', sourceId: S, sourceNumber: 33, testNumber: T, skill: 'reading',
+      unitIds: ['u5'], topicIds: ['signs'], grammarIds: ['g8'], difficulty: 'basic',
+      prompt: 'What does this library sign mean? <b>SILENCE PLEASE: DO NOT TALK LOUDLY.</b>',
+      options: [
+        'You mustn’t make noise here.',
+        'You should sing with your friends.',
+        'You must leave your books outside.',
+        'The library is closed today.',
+      ],
+      correctIndex: 0,
+      explanationVi: '“Silence please / Do not talk loudly” = không được gây ồn ào (mustn’t make noise here).',
+    }),
+    makeMcq({
+      id: 't8-34', sourceId: S, sourceNumber: 34, testNumber: T, skill: 'reading',
+      unitIds: ['u4'], topicIds: ['places'], difficulty: 'basic',
+      prompt: 'Put the directions in the correct order.<br/>a. Then, turn left at the traffic lights.<br/>b. First, go straight along Nguyen Trai Street.<br/>c. Finally, you will see the bakery on your right.',
+      options: ['a–b–c', 'b–a–c', 'b–c–a', 'c–a–b'],
+      correctIndex: 1,
+      explanationVi: 'Trình tự chỉ đường hợp lý: First (b) → Then (a) → Finally (c).',
+    }),
+
+    // Writing (t8-35..40, 6 items) — 4 basic, 2 medium
+    makeMcq({
+      id: 't8-35', sourceId: S, sourceNumber: 35, testNumber: T, skill: 'writing',
+      unitIds: ['u2', 'u4'], topicIds: ['places'], grammarIds: ['g4'], difficulty: 'basic',
+      prompt: 'Choose the sentence that is closest in meaning to: <b>The park is in front of the school.</b>',
+      options: [
+        'The school is behind the park.',
+        'The school is in front of the park.',
+        'The school is between the park.',
+        'The park is behind the school.',
+      ],
+      correctIndex: 0,
+      explanationVi: 'A is in front of B (A ở phía trước B) ↔ B is behind A (B ở phía sau A).',
+    }),
+    makeMcq({
+      id: 't8-36', sourceId: S, sourceNumber: 36, testNumber: T, skill: 'writing',
+      unitIds: ['u4'], topicIds: ['places'], grammarIds: ['g6'], difficulty: 'medium',
+      prompt: 'Choose the sentence that is closest in meaning to: <b>The red sofa is more expensive than the blue sofa.</b>',
+      options: [
+        'The blue sofa is more expensive than the red sofa.',
+        'The blue sofa is cheaper than the red sofa.',
+        'The red sofa is cheaper than the blue sofa.',
+        'The blue sofa is as expensive as the red sofa.',
+      ],
+      correctIndex: 1,
+      explanationVi: 'Đảo chiều so sánh hơn với cặp tính từ trái nghĩa: more expensive ↔ cheaper.',
+    }),
+    makeMcq({
+      id: 't8-37', sourceId: S, sourceNumber: 37, testNumber: T, skill: 'writing',
+      unitIds: ['u5'], topicIds: ['signs'], grammarIds: ['g8'], difficulty: 'basic',
+      prompt: 'Choose the sentence that is closest in meaning to: <b>Don’t step on the wet floor!</b>',
+      options: [
+        'You should step on the wet floor.',
+        'You mustn’t step on the wet floor.',
+        'You must stepping on the wet floor.',
+        'You can step on the wet floor.',
+      ],
+      correctIndex: 1,
+      explanationVi: 'Câu mệnh lệnh cấm đoán “Don’t + V” ↔ “You mustn’t + V”.',
+    }),
+    makeMcq({
+      id: 't8-38', sourceId: S, sourceNumber: 38, testNumber: T, skill: 'writing',
+      unitIds: ['u3', 'u6'], topicIds: ['tet'], grammarIds: ['g5'], difficulty: 'medium',
+      prompt: 'Choose the best sentence built from the cues: <b>My parents / decorate / living room / right now.</b>',
+      options: [
+        'My parents decorate the living room right now.',
+        'My parents are decorating the living room right now.',
+        'My parents is decorating the living room right now.',
+        'My parents decorating living room right now.',
+      ],
+      correctIndex: 1,
+      explanationVi: '“right now” → Hiện tại tiếp diễn; chủ ngữ số nhiều “My parents” → are decorating + mạo từ “the”.',
+    }),
+    makeMcq({
+      id: 't8-39', sourceId: S, sourceNumber: 39, testNumber: T, skill: 'writing',
+      unitIds: ['u5', 'u6'], topicIds: ['house'], grammarIds: ['g10'], subtopicIds: ['there-is-are'], difficulty: 'basic',
+      prompt: 'Choose the best sentence built from the cues: <b>There / not / any / apples / basket.</b>',
+      options: [
+        'There aren’t any apples in the basket.',
+        'There isn’t any apples in the basket.',
+        'There aren’t some apples in the basket.',
+        'There not any apples on the basket.',
+      ],
+      correctIndex: 0,
+      explanationVi: 'Danh từ đếm được số nhiều “apples” + câu phủ định → There aren’t any apples in the basket.',
+    }),
+    makeMcq({
+      id: 't8-40', sourceId: S, sourceNumber: 40, testNumber: T, skill: 'writing',
+      unitIds: ['u1'], topicIds: ['daily-routines'], grammarIds: ['g1', 'g2'], difficulty: 'basic',
+      prompt: 'Choose the best sentence built from the cues: <b>How often / Minh / do / morning exercise?</b>',
+      options: [
+        'How often does Minh do morning exercise?',
+        'How often do Minh does morning exercise?',
+        'How often is Minh do morning exercise?',
+        'How often does Minh does morning exercise?',
+      ],
+      correctIndex: 0,
+      explanationVi: 'Câu hỏi tần suất Hiện tại đơn ngôi 3 số ít (Minh): How often does Minh do...? (động từ sau does ở nguyên mẫu).',
+    }),
+  ];
+}
+
+// ============================================================================
 // SYNTHESIZE MP3 FILES & WRITE JSON BUNDLES
 // ============================================================================
+const PRESERVED_AUDIO_IDS = new Set([
+  't3-1.mp3', 't3-2.mp3',
+  't4-1.mp3', 't4-2.mp3',
+  't5-1.mp3', 't5-2.mp3',
+  't6-1.mp3', 't6-2.mp3',
+]);
+
 function synthesizeMp3({ id, title, voice, rate, origin, transcript }) {
   fs.mkdirSync(AUDIO_DIR, { recursive: true });
   const outMp3 = path.join(AUDIO_DIR, id);
+  const forceAudio = process.argv.includes('--force-audio');
+
+  if (fs.existsSync(outMp3) && !forceAudio && PRESERVED_AUDIO_IDS.has(id)) {
+    const existingBuf = fs.readFileSync(outMp3);
+    const existingSha = crypto.createHash('sha256').update(existingBuf).digest('hex');
+    return {
+      id,
+      type: 'audio',
+      path: `./assets/audio/${id}`,
+      title,
+      origin,
+      synthetic: true,
+      mime: 'audio/mpeg',
+      bytes: existingBuf.length,
+      sha256: existingSha,
+      reused: true,
+    };
+  }
+
   const tmpAiff = path.join(os.tmpdir(), `chip-${id.replace('.mp3', '')}-${process.pid}.aiff`);
   try {
     execFileSync('/usr/bin/say', ['-v', voice, '-r', String(rate), '-o', tmpAiff, transcript], {
@@ -2093,20 +3085,24 @@ function main() {
   const mock04 = buildMock04();
   const mock05 = buildMock05();
   const mock06 = buildMock06();
+  const mock07 = buildMock07();
+  const mock08 = buildMock08();
 
   verifyExamDifficultyAndQuotas('mock03', mock03, 14); // 35% (+10% over 25% baseline)
   verifyExamDifficultyAndQuotas('mock04', mock04, 14); // 35%
   verifyExamDifficultyAndQuotas('mock05', mock05, 18); // 45% (+20% over 25% baseline)
   verifyExamDifficultyAndQuotas('mock06', mock06, 18); // 45%
+  verifyExamDifficultyAndQuotas('mock07', mock07, 14); // 35% (+10% matching Tests 3–4)
+  verifyExamDifficultyAndQuotas('mock08', mock08, 14); // 35% (+10% matching Tests 3–4)
 
-  console.log('Synthesizing 8 MP3 files for Practice Tests 3–6...');
+  console.log('Ensuring 12 MP3 files for Practice Tests 3–8...');
   const newAudioAssets = NEW_AUDIO_SPECS.map((spec) => {
-    const asset = synthesizeMp3(spec);
-    console.log(`  ✓ ${asset.id} (${(asset.bytes / 1024).toFixed(1)} KB, sha256=${asset.sha256.slice(0, 12)}…)`);
+    const { reused, ...asset } = synthesizeMp3(spec);
+    console.log(`  ${reused ? '↺ kept' : '✓ new '} ${asset.id} (${(asset.bytes / 1024).toFixed(1)} KB, sha256=${asset.sha256.slice(0, 12)}…)`);
     return asset;
   });
 
-  // 1. Write mock03..06.json
+  // 1. Write mock03..08.json
   const writeJson = (rel, obj) => {
     fs.writeFileSync(path.join(ROOT, rel), JSON.stringify(obj, null, 2) + '\n', 'utf8');
   };
@@ -2114,6 +3110,8 @@ function main() {
   writeJson('data/questions/mock04.json', mock04);
   writeJson('data/questions/mock05.json', mock05);
   writeJson('data/questions/mock06.json', mock06);
+  writeJson('data/questions/mock07.json', mock07);
+  writeJson('data/questions/mock08.json', mock08);
 
   // 2. Idempotently update data/groups.json (keep original 22 V1 groups + 16 new groups = 38)
   const newGroupIds = new Set([
@@ -2250,6 +3248,32 @@ function main() {
       audioPolicy: 'unlimited',
       origin: 'v2-mock-test-6',
     },
+    {
+      id: 'fixed-test-7',
+      title: 'Practice Test 7',
+      subtitle: 'Đề luyện tập số 7 · 40 câu · 60 phút · tương đương đề 3–4 (tăng nhẹ vận dụng & đổi lịch nghe)',
+      blueprintId: 'term1-40q-v1',
+      version: 1,
+      difficultyTier: 'plus10',
+      difficultyLabel: 'Khá · +10% độ khó',
+      difficultyBadgeClass: 'amber',
+      orderedQuestionIds: mock07.map((q) => q.id),
+      audioPolicy: 'unlimited',
+      origin: 'v2-mock-test-7',
+    },
+    {
+      id: 'fixed-test-8',
+      title: 'Practice Test 8',
+      subtitle: 'Đề luyện tập số 8 · 40 câu · 60 phút · tương đương đề 3–4 (bẫy sở hữu cách, từ vựng & đọc hiểu)',
+      blueprintId: 'term1-40q-v1',
+      version: 1,
+      difficultyTier: 'plus10',
+      difficultyLabel: 'Khá · +10% độ khó',
+      difficultyBadgeClass: 'amber',
+      orderedQuestionIds: mock08.map((q) => q.id),
+      audioPolicy: 'unlimited',
+      origin: 'v2-mock-test-8',
+    },
   ];
   writeJson('data/exams.json', allExams);
 
@@ -2261,7 +3285,7 @@ function main() {
     throw new Error(`Expected 8 baseline assets before appending, got ${baselineAssets.length}`);
   }
 
-  manifest.contentVersion = '2.1.0';
+  manifest.contentVersion = '2.2.0';
   manifest.counts = {
     v1BaselineQuestions: 275,
     bySource: {
@@ -2271,12 +3295,14 @@ function main() {
       vocab: 63,
       extra: 9,
     },
-    v2MockQuestions: 160,
+    v2MockQuestions: 240,
     v2MocksBySource: {
       test3: 40,
       test4: 40,
       test5: 40,
       test6: 40,
+      test7: 40,
+      test8: 40,
     },
     supplementalV2Questions: allSupp.length,
     pendingExcludedQuestions: 10,
@@ -2292,6 +3318,8 @@ function main() {
     './data/questions/mock04.json',
     './data/questions/mock05.json',
     './data/questions/mock06.json',
+    './data/questions/mock07.json',
+    './data/questions/mock08.json',
     './data/questions/vocabulary.json',
     './data/questions/extra.json',
     './data/questions/supplemental-v2.json',
@@ -2299,7 +3327,7 @@ function main() {
   manifest.assets = [...baselineAssets, ...newAudioAssets];
   writeJson('data/manifest.json', manifest);
 
-  console.log('Successfully generated Practice Tests 3–6 (160 MCQs, 8 MP3s, 16 groups, 8 dictations)!');
+  console.log('Successfully generated Practice Tests 3–8 (240 MCQs, 12 MP3s, 24 groups, 12 dictations)!');
 }
 
 main();

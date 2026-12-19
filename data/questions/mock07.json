@@ -1,0 +1,2151 @@
+[
+  {
+    "id": "t7-1",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 1,
+    "skill": "listening",
+    "kind": "mcq",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "school"
+    ],
+    "grammarIds": [],
+    "difficulty": "basic",
+    "prompt": "Which musical instrument does Nam play very well?",
+    "options": [
+      {
+        "id": "t7-1:opt0",
+        "text": "The piano"
+      },
+      {
+        "id": "t7-1:opt1",
+        "text": "The violin"
+      },
+      {
+        "id": "t7-1:opt2",
+        "text": "The guitar"
+      },
+      {
+        "id": "t7-1:opt3",
+        "text": "The drums"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-1:opt2"
+      ]
+    },
+    "explanationVi": "Trong bài nghe: “My classmate Nam plays the guitar very well.”",
+    "groupId": "grp-t7-l1",
+    "audioRef": "t7-1.mp3",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q1",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-2",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 2,
+    "skill": "listening",
+    "kind": "mcq",
+    "unitIds": [
+      "u3"
+    ],
+    "topicIds": [
+      "friends"
+    ],
+    "grammarIds": [],
+    "difficulty": "basic",
+    "prompt": "What is Nam like?",
+    "options": [
+      {
+        "id": "t7-2:opt0",
+        "text": "Shy and quiet"
+      },
+      {
+        "id": "t7-2:opt1",
+        "text": "Friendly and patient"
+      },
+      {
+        "id": "t7-2:opt2",
+        "text": "Funny and talkative"
+      },
+      {
+        "id": "t7-2:opt3",
+        "text": "Clever and strict"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-2:opt1"
+      ]
+    },
+    "explanationVi": "Trong bài nghe: “he is very friendly and patient.”",
+    "groupId": "grp-t7-l1",
+    "audioRef": "t7-1.mp3",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q2",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-3",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 3,
+    "skill": "listening",
+    "kind": "mcq",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "school",
+      "daily-routines"
+    ],
+    "grammarIds": [],
+    "difficulty": "medium",
+    "prompt": "When is the music club meeting THIS week?",
+    "options": [
+      {
+        "id": "t7-3:opt0",
+        "text": "Tuesday at 4:30 p.m."
+      },
+      {
+        "id": "t7-3:opt1",
+        "text": "Wednesday at 4:15 p.m."
+      },
+      {
+        "id": "t7-3:opt2",
+        "text": "Wednesday at 4:30 p.m."
+      },
+      {
+        "id": "t7-3:opt3",
+        "text": "Tuesday at 3:30 p.m."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-3:opt2"
+      ]
+    },
+    "explanationVi": "Bẫy đổi lịch + đổi giờ chữ sang số: thường họp thứ Ba nhưng tuần này họp thứ Tư lúc “half past four” (4:30 p.m.).",
+    "groupId": "grp-t7-l1",
+    "audioRef": "t7-1.mp3",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q3",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-4",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 4,
+    "skill": "listening",
+    "kind": "mcq",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "school"
+    ],
+    "grammarIds": [],
+    "difficulty": "basic",
+    "prompt": "What should members bring to the practice room?",
+    "options": [
+      {
+        "id": "t7-4:opt0",
+        "text": "A box of crayons"
+      },
+      {
+        "id": "t7-4:opt1",
+        "text": "A music notebook"
+      },
+      {
+        "id": "t7-4:opt2",
+        "text": "A calculator"
+      },
+      {
+        "id": "t7-4:opt3",
+        "text": "A school dictionary"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-4:opt1"
+      ]
+    },
+    "explanationVi": "Trong bài nghe: “Remember to bring a music notebook to the practice room.”",
+    "groupId": "grp-t7-l1",
+    "audioRef": "t7-1.mp3",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q4",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-5",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 5,
+    "skill": "listening",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel"
+    ],
+    "grammarIds": [],
+    "difficulty": "basic",
+    "prompt": "How is Huy’s family going to Hoi An Old Town?",
+    "options": [
+      {
+        "id": "t7-5:opt0",
+        "text": "By train"
+      },
+      {
+        "id": "t7-5:opt1",
+        "text": "By car"
+      },
+      {
+        "id": "t7-5:opt2",
+        "text": "By bus"
+      },
+      {
+        "id": "t7-5:opt3",
+        "text": "By motorbike"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-5:opt2"
+      ]
+    },
+    "explanationVi": "Gia đình Huy đi phố cổ Hội An bằng xe buýt (“by bus”).",
+    "groupId": "grp-t7-l2",
+    "audioRef": "t7-2.mp3",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q5",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-6",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 6,
+    "skill": "listening",
+    "kind": "mcq",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places",
+      "travel"
+    ],
+    "grammarIds": [
+      "g6"
+    ],
+    "difficulty": "medium",
+    "prompt": "How do the streets in the old town compare with the main roads in Da Nang?",
+    "options": [
+      {
+        "id": "t7-6:opt0",
+        "text": "They are wider and busier."
+      },
+      {
+        "id": "t7-6:opt1",
+        "text": "They are quieter and narrower."
+      },
+      {
+        "id": "t7-6:opt2",
+        "text": "They are longer and noisier."
+      },
+      {
+        "id": "t7-6:opt3",
+        "text": "They are taller and cleaner."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-6:opt1"
+      ]
+    },
+    "explanationVi": "Trong bài nghe: “The streets in the old town are quieter and narrower than the main roads in Da Nang.”",
+    "groupId": "grp-t7-l2",
+    "audioRef": "t7-2.mp3",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q6",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-7",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 7,
+    "skill": "listening",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel"
+    ],
+    "grammarIds": [],
+    "difficulty": "basic",
+    "prompt": "What does Huy’s family want to see by the Thu Bon River?",
+    "options": [
+      {
+        "id": "t7-7:opt0",
+        "text": "Big mountains"
+      },
+      {
+        "id": "t7-7:opt1",
+        "text": "White sand dunes"
+      },
+      {
+        "id": "t7-7:opt2",
+        "text": "Colourful lanterns"
+      },
+      {
+        "id": "t7-7:opt3",
+        "text": "Tall waterfalls"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-7:opt2"
+      ]
+    },
+    "explanationVi": "Trong bài nghe: “we want to see the colourful lanterns beside the Thu Bon River.”",
+    "groupId": "grp-t7-l2",
+    "audioRef": "t7-2.mp3",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q7",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-8",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 8,
+    "skill": "listening",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel",
+      "signs"
+    ],
+    "grammarIds": [
+      "g8"
+    ],
+    "difficulty": "medium",
+    "prompt": "What rule must visitors follow on the old streets at night?",
+    "options": [
+      {
+        "id": "t7-8:opt0",
+        "text": "They mustn’t walk after dark."
+      },
+      {
+        "id": "t7-8:opt1",
+        "text": "They must ride motorbikes slowly."
+      },
+      {
+        "id": "t7-8:opt2",
+        "text": "They mustn’t ride motorbikes there."
+      },
+      {
+        "id": "t7-8:opt3",
+        "text": "They mustn’t buy local noodles."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-8:opt2"
+      ]
+    },
+    "explanationVi": "Trong bài nghe: “visitors must walk on the old streets at night and mustn’t ride motorbikes there.”",
+    "groupId": "grp-t7-l2",
+    "audioRef": "t7-2.mp3",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q8",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-9",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 9,
+    "skill": "phonetics",
+    "phoneticsSubskill": "sound",
+    "kind": "mcq",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "school"
+    ],
+    "grammarIds": [],
+    "difficulty": "basic",
+    "prompt": "Choose the word whose underlined part is pronounced differently.",
+    "options": [
+      {
+        "id": "t7-9:opt0",
+        "text": "c<u>ar</u>d"
+      },
+      {
+        "id": "t7-9:opt1",
+        "text": "sm<u>ar</u>t"
+      },
+      {
+        "id": "t7-9:opt2",
+        "text": "st<u>ar</u>t"
+      },
+      {
+        "id": "t7-9:opt3",
+        "text": "w<u>ar</u>m"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-9:opt3"
+      ]
+    },
+    "explanationVi": "warm có “ar” phát âm là /ɔː/; card, smart, start đều phát âm là /ɑː/.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q9",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-10",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 10,
+    "skill": "phonetics",
+    "phoneticsSubskill": "sound",
+    "kind": "mcq",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [],
+    "difficulty": "basic",
+    "prompt": "Choose the word whose underlined part is pronounced differently.",
+    "options": [
+      {
+        "id": "t7-10:opt0",
+        "text": "hat<u>s</u>"
+      },
+      {
+        "id": "t7-10:opt1",
+        "text": "clock<u>s</u>"
+      },
+      {
+        "id": "t7-10:opt2",
+        "text": "cup<u>s</u>"
+      },
+      {
+        "id": "t7-10:opt3",
+        "text": "bed<u>s</u>"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-10:opt3"
+      ]
+    },
+    "explanationVi": "beds kết thúc bằng âm hữu thanh /d/ nên -s đọc là /z/; hats, clocks, cups đọc là /s/.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q10",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-11",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 11,
+    "skill": "phonetics",
+    "phoneticsSubskill": "sound",
+    "kind": "mcq",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ],
+    "grammarIds": [],
+    "difficulty": "medium",
+    "prompt": "Choose the word whose underlined part is pronounced differently.",
+    "options": [
+      {
+        "id": "t7-11:opt0",
+        "text": "s<u>i</u>nk"
+      },
+      {
+        "id": "t7-11:opt1",
+        "text": "ch<u>i</u>cken"
+      },
+      {
+        "id": "t7-11:opt2",
+        "text": "k<u>i</u>tchen"
+      },
+      {
+        "id": "t7-11:opt3",
+        "text": "l<u>i</u>brary"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-11:opt3"
+      ]
+    },
+    "explanationVi": "library có “i” đầu phát âm là /aɪ/; sink, chicken, kitchen phát âm là /ɪ/.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q11",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-12",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 12,
+    "skill": "phonetics",
+    "phoneticsSubskill": "sound",
+    "kind": "mcq",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "tet"
+    ],
+    "grammarIds": [],
+    "difficulty": "basic",
+    "prompt": "Choose the word whose underlined part is pronounced differently.",
+    "options": [
+      {
+        "id": "t7-12:opt0",
+        "text": "<u>sh</u>oe"
+      },
+      {
+        "id": "t7-12:opt1",
+        "text": "<u>sh</u>op"
+      },
+      {
+        "id": "t7-12:opt2",
+        "text": "<u>s</u>ugar"
+      },
+      {
+        "id": "t7-12:opt3",
+        "text": "<u>s</u>ummer"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-12:opt3"
+      ]
+    },
+    "explanationVi": "summer bắt đầu bằng âm /s/; shoe, shop, sugar đều bắt đầu bằng âm /ʃ/.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q12",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-13",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 13,
+    "skill": "phonetics",
+    "phoneticsSubskill": "stress",
+    "kind": "mcq",
+    "unitIds": [
+      "u1",
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [],
+    "difficulty": "basic",
+    "prompt": "Choose the word with a different stress pattern.",
+    "options": [
+      {
+        "id": "t7-13:opt0",
+        "text": "kitchen"
+      },
+      {
+        "id": "t7-13:opt1",
+        "text": "sofa"
+      },
+      {
+        "id": "t7-13:opt2",
+        "text": "behind"
+      },
+      {
+        "id": "t7-13:opt3",
+        "text": "rubber"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-13:opt2"
+      ]
+    },
+    "explanationVi": "beˈhind nhấn âm 2; ˈkitchen, ˈsofa, ˈrubber nhấn âm 1.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q13",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-14",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 14,
+    "skill": "phonetics",
+    "phoneticsSubskill": "stress",
+    "kind": "mcq",
+    "unitIds": [
+      "u3",
+      "u4"
+    ],
+    "topicIds": [
+      "friends",
+      "places"
+    ],
+    "grammarIds": [],
+    "difficulty": "medium",
+    "prompt": "Choose the word with a different stress pattern.",
+    "options": [
+      {
+        "id": "t7-14:opt0",
+        "text": "friendly"
+      },
+      {
+        "id": "t7-14:opt1",
+        "text": "clever"
+      },
+      {
+        "id": "t7-14:opt2",
+        "text": "quiet"
+      },
+      {
+        "id": "t7-14:opt3",
+        "text": "between"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-14:opt3"
+      ]
+    },
+    "explanationVi": "beˈtween nhấn âm 2; ˈfriendly, ˈclever, ˈquiet nhấn âm 1.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q14",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-15",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 15,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "school",
+      "daily-routines"
+    ],
+    "grammarIds": [
+      "g1"
+    ],
+    "subtopicIds": [
+      "collocations"
+    ],
+    "difficulty": "basic",
+    "prompt": "Lan _____ school lunch with her classmates in the canteen at 11:30 a.m.",
+    "options": [
+      {
+        "id": "t7-15:opt0",
+        "text": "has"
+      },
+      {
+        "id": "t7-15:opt1",
+        "text": "have"
+      },
+      {
+        "id": "t7-15:opt2",
+        "text": "is having"
+      },
+      {
+        "id": "t7-15:opt3",
+        "text": "do"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-15:opt0"
+      ]
+    },
+    "explanationVi": "Thói quen hằng ngày ngôi 3 số ít (Lan) + cụm “have school lunch” → has.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q15",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-16",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 16,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "daily-routines"
+    ],
+    "grammarIds": [
+      "g2"
+    ],
+    "difficulty": "medium",
+    "prompt": "How often _____ your cousin visit Ha Noi? — Twice a year.",
+    "options": [
+      {
+        "id": "t7-16:opt0",
+        "text": "do"
+      },
+      {
+        "id": "t7-16:opt1",
+        "text": "does"
+      },
+      {
+        "id": "t7-16:opt2",
+        "text": "is"
+      },
+      {
+        "id": "t7-16:opt3",
+        "text": "are"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-16:opt1"
+      ]
+    },
+    "explanationVi": "Câu hỏi tần suất với động từ thường “visit” và chủ ngữ số ít “your cousin” → dùng trợ động từ “does”.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q16",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-17",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 17,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house",
+      "friends"
+    ],
+    "grammarIds": [
+      "g3"
+    ],
+    "difficulty": "medium",
+    "prompt": "That is my _____ bicycle. He rides it to the sports centre every morning.",
+    "options": [
+      {
+        "id": "t7-17:opt0",
+        "text": "brothers’"
+      },
+      {
+        "id": "t7-17:opt1",
+        "text": "brother’s"
+      },
+      {
+        "id": "t7-17:opt2",
+        "text": "brother"
+      },
+      {
+        "id": "t7-17:opt3",
+        "text": "brothers"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-17:opt1"
+      ]
+    },
+    "explanationVi": "Câu sau có đại từ “He” (1 người anh/em trai số ít) nên sở hữu cách là “brother’s”.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q17",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-18",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 18,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [
+      "g4"
+    ],
+    "difficulty": "basic",
+    "prompt": "There is a small lamp _____ to my bed in the bedroom.",
+    "options": [
+      {
+        "id": "t7-18:opt0",
+        "text": "between"
+      },
+      {
+        "id": "t7-18:opt1",
+        "text": "next"
+      },
+      {
+        "id": "t7-18:opt2",
+        "text": "under"
+      },
+      {
+        "id": "t7-18:opt3",
+        "text": "behind"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-18:opt1"
+      ]
+    },
+    "explanationVi": "Cụm giới từ “next to” = ngay bên cạnh.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q18",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-19",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 19,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u3"
+    ],
+    "topicIds": [
+      "daily-routines"
+    ],
+    "grammarIds": [
+      "g1",
+      "g5"
+    ],
+    "difficulty": "medium",
+    "prompt": "Shh! Be quiet! The baby _____ in the next room.",
+    "options": [
+      {
+        "id": "t7-19:opt0",
+        "text": "sleeps"
+      },
+      {
+        "id": "t7-19:opt1",
+        "text": "sleep"
+      },
+      {
+        "id": "t7-19:opt2",
+        "text": "is sleeping"
+      },
+      {
+        "id": "t7-19:opt3",
+        "text": "are sleeping"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-19:opt2"
+      ]
+    },
+    "explanationVi": "“Shh! Be quiet!” báo hiệu hành động đang diễn ra → Hiện tại tiếp diễn ngôi 3 số ít: is sleeping.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q19",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-20",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 20,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u3"
+    ],
+    "topicIds": [
+      "friends"
+    ],
+    "grammarIds": [
+      "vocab-dialogue"
+    ],
+    "difficulty": "basic",
+    "prompt": "Duy always thinks of new ideas for our class posters. He is really _____.",
+    "options": [
+      {
+        "id": "t7-20:opt0",
+        "text": "creative"
+      },
+      {
+        "id": "t7-20:opt1",
+        "text": "lazy"
+      },
+      {
+        "id": "t7-20:opt2",
+        "text": "shy"
+      },
+      {
+        "id": "t7-20:opt3",
+        "text": "boring"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-20:opt0"
+      ]
+    },
+    "explanationVi": "Luôn nghĩ ra ý tưởng mới → creative (sáng tạo).",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q20",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-21",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 21,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ],
+    "grammarIds": [
+      "g6"
+    ],
+    "difficulty": "medium",
+    "prompt": "A small hotel in my town is _____ than the big hotel near the beach.",
+    "options": [
+      {
+        "id": "t7-21:opt0",
+        "text": "more cheap"
+      },
+      {
+        "id": "t7-21:opt1",
+        "text": "cheaper"
+      },
+      {
+        "id": "t7-21:opt2",
+        "text": "cheapest"
+      },
+      {
+        "id": "t7-21:opt3",
+        "text": "cheap"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-21:opt1"
+      ]
+    },
+    "explanationVi": "Tính từ ngắn “cheap” thêm -er khi so sánh hơn (+ than): cheaper.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q21",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-22",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 22,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel"
+    ],
+    "grammarIds": [
+      "g7"
+    ],
+    "difficulty": "medium",
+    "prompt": "We need a _____ to find the right direction when we hike in the forest.",
+    "options": [
+      {
+        "id": "t7-22:opt0",
+        "text": "scissors"
+      },
+      {
+        "id": "t7-22:opt1",
+        "text": "compass"
+      },
+      {
+        "id": "t7-22:opt2",
+        "text": "furniture"
+      },
+      {
+        "id": "t7-22:opt3",
+        "text": "sugar"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-22:opt1"
+      ]
+    },
+    "explanationVi": "Sau mạo từ “a” cần danh từ đếm được số ít chỉ dụng cụ tìm đường → compass (la bàn).",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q22",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-23",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 23,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel",
+      "signs"
+    ],
+    "grammarIds": [
+      "g8"
+    ],
+    "difficulty": "basic",
+    "prompt": "You _____ bring warm clothes when you visit Sa Pa in December. It’s very cold.",
+    "options": [
+      {
+        "id": "t7-23:opt0",
+        "text": "mustn’t"
+      },
+      {
+        "id": "t7-23:opt1",
+        "text": "should"
+      },
+      {
+        "id": "t7-23:opt2",
+        "text": "shouldn’t"
+      },
+      {
+        "id": "t7-23:opt3",
+        "text": "aren’t"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-23:opt1"
+      ]
+    },
+    "explanationVi": "Lời khuyên nên làm khi đi Sa Pa mùa đông lạnh: should.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q23",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-24",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 24,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "tet"
+    ],
+    "grammarIds": [
+      "g9"
+    ],
+    "difficulty": "basic",
+    "prompt": "Kids _____ eat too many sweets during the Tet holiday.",
+    "options": [
+      {
+        "id": "t7-24:opt0",
+        "text": "should"
+      },
+      {
+        "id": "t7-24:opt1",
+        "text": "shouldn’t"
+      },
+      {
+        "id": "t7-24:opt2",
+        "text": "must"
+      },
+      {
+        "id": "t7-24:opt3",
+        "text": "are"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-24:opt1"
+      ]
+    },
+    "explanationVi": "Không nên ăn quá nhiều kẹo ngọt dịp Tết → shouldn’t.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q24",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-25",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 25,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u5",
+      "u6"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [
+      "g10"
+    ],
+    "subtopicIds": [
+      "there-is-are"
+    ],
+    "difficulty": "basic",
+    "prompt": "Is there _____ orange juice in the fridge? I’m thirsty.",
+    "options": [
+      {
+        "id": "t7-25:opt0",
+        "text": "many"
+      },
+      {
+        "id": "t7-25:opt1",
+        "text": "a"
+      },
+      {
+        "id": "t7-25:opt2",
+        "text": "any"
+      },
+      {
+        "id": "t7-25:opt3",
+        "text": "few"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-25:opt2"
+      ]
+    },
+    "explanationVi": "Câu hỏi Yes/No với danh từ không đếm được “orange juice” → dùng “any”.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q25",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-26",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 26,
+    "skill": "grammar",
+    "kind": "mcq",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ],
+    "grammarIds": [
+      "vocab-dialogue"
+    ],
+    "subtopicIds": [
+      "short-responses"
+    ],
+    "difficulty": "basic",
+    "prompt": "— “Let’s go to the cinema this afternoon!”<br/>— “_____”",
+    "options": [
+      {
+        "id": "t7-26:opt0",
+        "text": "Great idea! What time does it start?"
+      },
+      {
+        "id": "t7-26:opt1",
+        "text": "Yes, the cinema is on my left."
+      },
+      {
+        "id": "t7-26:opt2",
+        "text": "I live near a quiet park."
+      },
+      {
+        "id": "t7-26:opt3",
+        "text": "No, I’m doing my homework yesterday."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-26:opt0"
+      ]
+    },
+    "explanationVi": "Đáp lại lời rủ/đề nghị (“Let’s...”) bằng sự hưởng ứng tự nhiên: “Great idea! What time does it start?”.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q26",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-27",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 27,
+    "skill": "reading",
+    "kind": "mcq",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "school",
+      "signs"
+    ],
+    "grammarIds": [],
+    "subtopicIds": [
+      "prepositions-of-time"
+    ],
+    "difficulty": "basic",
+    "prompt": "Choose the best word for blank (27).",
+    "options": [
+      {
+        "id": "t7-27:opt0",
+        "text": "in"
+      },
+      {
+        "id": "t7-27:opt1",
+        "text": "on"
+      },
+      {
+        "id": "t7-27:opt2",
+        "text": "at"
+      },
+      {
+        "id": "t7-27:opt3",
+        "text": "to"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-27:opt1"
+      ]
+    },
+    "explanationVi": "Trước buổi của một thứ cụ thể trong tuần (“Friday afternoon”) dùng “on”.",
+    "groupId": "grp-t7-r1",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q27",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-28",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 28,
+    "skill": "reading",
+    "kind": "mcq",
+    "unitIds": [
+      "u5",
+      "u6"
+    ],
+    "topicIds": [
+      "school"
+    ],
+    "grammarIds": [
+      "g10"
+    ],
+    "difficulty": "basic",
+    "prompt": "Choose the best word for blank (28).",
+    "options": [
+      {
+        "id": "t7-28:opt0",
+        "text": "some"
+      },
+      {
+        "id": "t7-28:opt1",
+        "text": "any"
+      },
+      {
+        "id": "t7-28:opt2",
+        "text": "a"
+      },
+      {
+        "id": "t7-28:opt3",
+        "text": "much"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-28:opt0"
+      ]
+    },
+    "explanationVi": "Câu khẳng định (“We have ...”) + danh từ đếm được số nhiều “new comic books” → dùng “some”.",
+    "groupId": "grp-t7-r1",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q28",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-29",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 29,
+    "skill": "reading",
+    "kind": "mcq",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [],
+    "difficulty": "basic",
+    "prompt": "Where is Linh’s flat?",
+    "options": [
+      {
+        "id": "t7-29:opt0",
+        "text": "On the ground floor in Da Nang"
+      },
+      {
+        "id": "t7-29:opt1",
+        "text": "On the third floor in Hue"
+      },
+      {
+        "id": "t7-29:opt2",
+        "text": "Near the mountains in Sa Pa"
+      },
+      {
+        "id": "t7-29:opt3",
+        "text": "In the busy city centre"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-29:opt1"
+      ]
+    },
+    "explanationVi": "Trong bài đọc: “my family lives in a cosy flat on the third floor in Hue.”",
+    "groupId": "grp-t7-r2",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q29",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-30",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 30,
+    "skill": "reading",
+    "kind": "mcq",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [
+      "g4"
+    ],
+    "difficulty": "basic",
+    "prompt": "Where is the wardrobe in Linh’s bedroom?",
+    "options": [
+      {
+        "id": "t7-30:opt0",
+        "text": "Under the window"
+      },
+      {
+        "id": "t7-30:opt1",
+        "text": "Next to the balcony"
+      },
+      {
+        "id": "t7-30:opt2",
+        "text": "Opposite her bed"
+      },
+      {
+        "id": "t7-30:opt3",
+        "text": "In the living room"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-30:opt2"
+      ]
+    },
+    "explanationVi": "Trong bài đọc: “a wardrobe opposite my bed.”",
+    "groupId": "grp-t7-r2",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q30",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-31",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 31,
+    "skill": "reading",
+    "kind": "mcq",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ],
+    "grammarIds": [],
+    "difficulty": "medium",
+    "prompt": "The word “<u>peaceful</u>” in the passage is OPPOSITE in meaning to _____.",
+    "options": [
+      {
+        "id": "t7-31:opt0",
+        "text": "quiet"
+      },
+      {
+        "id": "t7-31:opt1",
+        "text": "noisy"
+      },
+      {
+        "id": "t7-31:opt2",
+        "text": "sunny"
+      },
+      {
+        "id": "t7-31:opt3",
+        "text": "friendly"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-31:opt1"
+      ]
+    },
+    "explanationVi": "peaceful (yên bình, yên tĩnh) >< noisy (ồn ào).",
+    "groupId": "grp-t7-r2",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q31",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-32",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 32,
+    "skill": "reading",
+    "kind": "mcq",
+    "unitIds": [
+      "u2",
+      "u4"
+    ],
+    "topicIds": [
+      "house",
+      "places"
+    ],
+    "grammarIds": [],
+    "difficulty": "medium",
+    "prompt": "Which statement is NOT true according to the passage?",
+    "options": [
+      {
+        "id": "t7-32:opt0",
+        "text": "Linh’s flat has two bedrooms and a sunny balcony."
+      },
+      {
+        "id": "t7-32:opt1",
+        "text": "The Perfume River is near Linh’s flat."
+      },
+      {
+        "id": "t7-32:opt2",
+        "text": "The busy city centre is quieter than Linh’s area."
+      },
+      {
+        "id": "t7-32:opt3",
+        "text": "Linh’s family sometimes visits old pagodas at weekends."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-32:opt2"
+      ]
+    },
+    "explanationVi": "Bài viết nói khu của Linh yên tĩnh hơn trung tâm thành phố (“much quieter and more peaceful than the busy city centre”), nên câu C sai.",
+    "groupId": "grp-t7-r2",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q32",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-33",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 33,
+    "skill": "reading",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "signs"
+    ],
+    "grammarIds": [
+      "g8"
+    ],
+    "difficulty": "basic",
+    "prompt": "What does this park sign mean? <b>PARK NOTICE: PLEASE KEEP OFF THE GRASS.</b>",
+    "options": [
+      {
+        "id": "t7-33:opt0",
+        "text": "You should sit on the grass."
+      },
+      {
+        "id": "t7-33:opt1",
+        "text": "You mustn’t walk on the grass."
+      },
+      {
+        "id": "t7-33:opt2",
+        "text": "You must water the grass every day."
+      },
+      {
+        "id": "t7-33:opt3",
+        "text": "There isn’t any grass in this park."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-33:opt1"
+      ]
+    },
+    "explanationVi": "“Keep off the grass” = không được giẫm/đi lên bãi cỏ (mustn’t walk on the grass).",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q33",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-34",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 34,
+    "skill": "reading",
+    "kind": "mcq",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "daily-routines"
+    ],
+    "grammarIds": [],
+    "difficulty": "basic",
+    "prompt": "Put the sentences in the correct order for a morning routine.<br/>a. Next, I have breakfast with my parents.<br/>b. First, I get up early and brush my teeth.<br/>c. Finally, I walk to school with my best friend.",
+    "options": [
+      {
+        "id": "t7-34:opt0",
+        "text": "a–b–c"
+      },
+      {
+        "id": "t7-34:opt1",
+        "text": "b–a–c"
+      },
+      {
+        "id": "t7-34:opt2",
+        "text": "b–c–a"
+      },
+      {
+        "id": "t7-34:opt3",
+        "text": "c–b–a"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-34:opt1"
+      ]
+    },
+    "explanationVi": "Trình tự hợp lý: First (b) → Next (a) → Finally (c).",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q34",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-35",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 35,
+    "skill": "writing",
+    "kind": "mcq",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [
+      "g1"
+    ],
+    "subtopicIds": [
+      "there-is-are",
+      "have-has"
+    ],
+    "difficulty": "basic",
+    "prompt": "Choose the sentence that is closest in meaning to: <b>My house has a big garden behind it.</b>",
+    "options": [
+      {
+        "id": "t7-35:opt0",
+        "text": "There is a big garden behind my house."
+      },
+      {
+        "id": "t7-35:opt1",
+        "text": "There are a big garden behind my house."
+      },
+      {
+        "id": "t7-35:opt2",
+        "text": "There is a big garden in front of my house."
+      },
+      {
+        "id": "t7-35:opt3",
+        "text": "Behind my house have a big garden."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-35:opt0"
+      ]
+    },
+    "explanationVi": "S + has + N số ít ↔ There is + N số ít (+ giới từ nơi chốn).",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q35",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-36",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 36,
+    "skill": "writing",
+    "kind": "mcq",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ],
+    "grammarIds": [
+      "g6"
+    ],
+    "difficulty": "medium",
+    "prompt": "Choose the sentence that is closest in meaning to: <b>A bike is cheaper than a motorbike.</b>",
+    "options": [
+      {
+        "id": "t7-36:opt0",
+        "text": "A motorbike is cheaper than a bike."
+      },
+      {
+        "id": "t7-36:opt1",
+        "text": "A motorbike is more expensive than a bike."
+      },
+      {
+        "id": "t7-36:opt2",
+        "text": "A bike is more expensive than a motorbike."
+      },
+      {
+        "id": "t7-36:opt3",
+        "text": "A motorbike is as cheap as a bike."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-36:opt1"
+      ]
+    },
+    "explanationVi": "Đảo chiều so sánh hơn với cặp tính từ trái nghĩa: cheaper ↔ more expensive.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q36",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-37",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 37,
+    "skill": "writing",
+    "kind": "mcq",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "daily-routines"
+    ],
+    "grammarIds": [
+      "g9"
+    ],
+    "difficulty": "basic",
+    "prompt": "Choose the sentence that is closest in meaning to: <b>It’s good for you to go to bed before 10 p.m.</b>",
+    "options": [
+      {
+        "id": "t7-37:opt0",
+        "text": "You shouldn’t go to bed before 10 p.m."
+      },
+      {
+        "id": "t7-37:opt1",
+        "text": "You should go to bed before 10 p.m."
+      },
+      {
+        "id": "t7-37:opt2",
+        "text": "You mustn’t go to bed before 10 p.m."
+      },
+      {
+        "id": "t7-37:opt3",
+        "text": "You should to go to bed before 10 p.m."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-37:opt1"
+      ]
+    },
+    "explanationVi": "“It’s good for you to V” ↔ “You should + V nguyên mẫu”.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q37",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-38",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 38,
+    "skill": "writing",
+    "kind": "mcq",
+    "unitIds": [
+      "u3"
+    ],
+    "topicIds": [
+      "friends",
+      "daily-routines"
+    ],
+    "grammarIds": [
+      "g5"
+    ],
+    "difficulty": "medium",
+    "prompt": "Choose the best sentence built from the cues: <b>Phong / play / badminton / his brother / this Sunday.</b>",
+    "options": [
+      {
+        "id": "t7-38:opt0",
+        "text": "Phong plays badminton his brother this Sunday."
+      },
+      {
+        "id": "t7-38:opt1",
+        "text": "Phong is playing badminton with his brother this Sunday."
+      },
+      {
+        "id": "t7-38:opt2",
+        "text": "Phong are playing badminton with his brother this Sunday."
+      },
+      {
+        "id": "t7-38:opt3",
+        "text": "Phong playing badminton with his brother this Sunday."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-38:opt1"
+      ]
+    },
+    "explanationVi": "Kế hoạch có mốc thời gian cụ thể “this Sunday” → Hiện tại tiếp diễn (is playing) + giới từ “with”.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q38",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-39",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 39,
+    "skill": "writing",
+    "kind": "mcq",
+    "unitIds": [
+      "u5",
+      "u6"
+    ],
+    "topicIds": [
+      "daily-routines"
+    ],
+    "grammarIds": [
+      "g7",
+      "g10"
+    ],
+    "difficulty": "basic",
+    "prompt": "Choose the best sentence built from the cues: <b>How / much / water / you / need / trip?</b>",
+    "options": [
+      {
+        "id": "t7-39:opt0",
+        "text": "How much water do you need for the trip?"
+      },
+      {
+        "id": "t7-39:opt1",
+        "text": "How many water do you need for the trip?"
+      },
+      {
+        "id": "t7-39:opt2",
+        "text": "How much water does you need for the trip?"
+      },
+      {
+        "id": "t7-39:opt3",
+        "text": "How much water you need for the trip?"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-39:opt0"
+      ]
+    },
+    "explanationVi": "water không đếm được → “How much water” + trợ động từ “do you need”.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q39",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  },
+  {
+    "id": "t7-40",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "test7",
+    "sourceNumber": 40,
+    "skill": "writing",
+    "kind": "mcq",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "daily-routines"
+    ],
+    "grammarIds": [
+      "g1",
+      "g2"
+    ],
+    "difficulty": "basic",
+    "prompt": "Choose the best sentence built from the cues: <b>She / often / help / her mother / cook / dinner.</b>",
+    "options": [
+      {
+        "id": "t7-40:opt0",
+        "text": "She often helps her mother cook dinner."
+      },
+      {
+        "id": "t7-40:opt1",
+        "text": "She helps often her mother cook dinner."
+      },
+      {
+        "id": "t7-40:opt2",
+        "text": "She often help her mother cook dinner."
+      },
+      {
+        "id": "t7-40:opt3",
+        "text": "She is often helping her mother cook dinner."
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "t7-40:opt0"
+      ]
+    },
+    "explanationVi": "Thói quen ở Hiện tại đơn: trạng từ “often” đứng trước động từ thường chia ngôi 3 số ít “helps”.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "v2-mock-test-7",
+      "locator": "Practice Test 7 · Q40",
+      "note": "Đề luyện tập V2 biên soạn theo khung Tiếng Anh 6 HK1."
+    }
+  }
+]

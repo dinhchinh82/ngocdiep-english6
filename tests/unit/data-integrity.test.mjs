@@ -14,12 +14,12 @@ test('DATA-01: preserves exact 275 V1 baseline questions and source/category cou
   }
   assert.deepEqual(bySrc, { school: 123, test1: 40, test2: 40, vocab: 63, extra: 9 });
   assert.deepEqual(byCat, { phonetics: 42, grammar: 58, reading: 72, writing: 24, listening: 16, vocabulary: 63 });
-  assert.equal(bank.assets.length, 16);
+  assert.equal(bank.assets.length, 20);
   for (const id of ['sign1.png', 'sign2.png', 'sign4.png', 'hours.png', 't1-1.mp3', 't1-2.mp3', 't2-1.mp3', 't2-2.mp3']) {
     assert.ok(bank.assetsById[id], `Missing V1 baseline asset ${id}`);
   }
   assert.equal(bank.words.length, 63);
-  assert.equal(bank.groups.length, 38);
+  assert.equal(bank.groups.length, 46);
 });
 
 test('DATA-02: e10-6 accepts both is going (opt2) and are going (opt3); underlines preserved', () => {
@@ -32,14 +32,16 @@ test('DATA-02: e10-6 accepts both is going (opt2) and are going (opt3); underlin
   assert.equal(e11.answerSpec.acceptedOptionIds[0], 'e1-1:opt2');
 });
 
-test('DATA-03: all 6 fixed exams (Tests 1-6) match exact 40q blueprint 8/6/12/8/6 with progressive difficulty', () => {
+test('DATA-03: all 8 fixed exams (Tests 1-8) match exact 40q blueprint 8/6/12/8/6 with progressive difficulty', () => {
   const expectedApplied = {
     'fixed-test-3': 14, // 35% (+10% difficulty tier)
     'fixed-test-4': 14, // 35% (+10% difficulty tier)
     'fixed-test-5': 18, // 45% (+20% difficulty tier)
     'fixed-test-6': 18, // 45% (+20% difficulty tier)
+    'fixed-test-7': 14, // 35% (+10% difficulty tier matching Tests 3–4)
+    'fixed-test-8': 14, // 35% (+10% difficulty tier matching Tests 3–4)
   };
-  for (const examId of ['fixed-test-1', 'fixed-test-2', 'fixed-test-3', 'fixed-test-4', 'fixed-test-5', 'fixed-test-6']) {
+  for (const examId of ['fixed-test-1', 'fixed-test-2', 'fixed-test-3', 'fixed-test-4', 'fixed-test-5', 'fixed-test-6', 'fixed-test-7', 'fixed-test-8']) {
     const ex = bank.examsById[examId];
     assert.ok(ex, `Missing exam ${examId}`);
     assert.equal(ex.orderedQuestionIds.length, 40);

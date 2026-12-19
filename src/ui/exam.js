@@ -88,7 +88,7 @@ export function renderExam(container, ctx) {
         <label class="field">Nguồn câu hỏi
           <select id="gen-source">
             <option value="all" ${genConfig.sourceId === 'all' ? 'selected' : ''}>Tất cả nguồn đủ chuẩn thi</option>
-            <option value="mock" ${genConfig.sourceId === 'mock' ? 'selected' : ''}>Chỉ bộ 6 đề thi thử (Test 1–6)</option>
+            <option value="mock" ${genConfig.sourceId === 'mock' ? 'selected' : ''}>Chỉ bộ ${bank.exams.length} đề thi thử (Test 1–${bank.exams.length})</option>
             <option value="school" ${genConfig.sourceId === 'school' ? 'selected' : ''}>Chỉ đề cương trường (kiểm tra thiếu nguồn)</option>
           </select>
         </label>

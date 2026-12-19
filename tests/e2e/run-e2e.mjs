@@ -403,45 +403,48 @@ async function main() {
     assert.equal(histAfter, histBefore + 1);
     pass('EXAM-05', 'Cancel preserves session; double-click submit writes exactly 1 history entry');
 
-    // 6b. EXAM-06: All 6 fixed exams rendered with progressive difficulty badges + new audio loads cleanly
+    // 6b. EXAM-06: All 8 fixed exams rendered with progressive difficulty badges + new audio loads cleanly
     await goto(baseUrl + '#/exam');
-    await waitFor(`document.querySelectorAll('[data-start-fixed]').length === 6`);
+    await waitFor(`document.querySelectorAll('[data-start-fixed]').length === 8`);
     const examBadges = await evalJs(`({
       count: document.querySelectorAll('[data-start-fixed]').length,
       hasPlus10: document.body.textContent.includes('+10% độ khó'),
       hasPlus20: document.body.textContent.includes('+20% độ khó'),
     })`);
-    assert.equal(examBadges.count, 6);
+    assert.equal(examBadges.count, 8);
     assert.equal(examBadges.hasPlus10, true);
     assert.equal(examBadges.hasPlus20, true);
 
-    // Launch Practice Test 6 (+20% tier), verify 40q palette and new t6-1.mp3 audio loads with 0 404s
-    await evalJs(`document.querySelector('[data-start-fixed="fixed-test-6"]').click()`);
-    await waitFor(`document.getElementById('session-timer') && document.body.textContent.includes('Practice Test 6')`);
-    const t6AudioCheck = await evalJs(`(async () => {
+    // Launch Practice Test 8 (+10% tier), verify 40q palette and new t8-1.mp3 audio loads with 0 404s
+    await evalJs(`document.querySelector('[data-start-fixed="fixed-test-8"]').click()`);
+    await waitFor(`document.getElementById('session-timer') && document.body.textContent.includes('Practice Test 8')`);
+    const t8AudioCheck = await evalJs(`(async () => {
       const a = document.querySelector('#audio-mount audio');
       if (!a) return { ok: false, reason: 'no audio element' };
       const res = await fetch(a.getAttribute('src'));
+      const res7 = await fetch('./assets/audio/t7-1.mp3');
       return {
-        ok: res.ok,
+        ok: res.ok && res7.ok,
         status: res.status,
+        status7: res7.status,
         paletteCount: document.querySelectorAll('[data-jump]').length,
       };
     })()`);
-    assert.equal(t6AudioCheck.ok, true);
-    assert.equal(t6AudioCheck.status, 200);
-    assert.equal(t6AudioCheck.paletteCount, 40);
+    assert.equal(t8AudioCheck.ok, true);
+    assert.equal(t8AudioCheck.status, 200);
+    assert.equal(t8AudioCheck.status7, 200);
+    assert.equal(t8AudioCheck.paletteCount, 40);
 
-    // Discard active Practice Test 6 cleanly so subsequent tests start without modal prompt
+    // Discard active Practice Test 8 cleanly so subsequent tests start without modal prompt
     await goto(baseUrl + '#/listening');
-    await waitFor(`document.querySelectorAll('[data-listen-group]').length === 12`);
+    await waitFor(`document.querySelectorAll('[data-listen-group]').length === 16`);
     await goto(baseUrl + '#/exam');
     await waitFor(`document.querySelector('[data-discard-session]')`);
     await evalJs(`document.querySelector('[data-discard-session]').click()`);
     await waitFor(`document.querySelector('[data-modal-ok]')`);
     await evalJs(`document.querySelector('[data-modal-ok]').click()`);
     await waitFor(`!document.querySelector('[data-active-session-banner]')`);
-    pass('EXAM-06', 'All 6 fixed exams (+10%/+20% tiers), 12 listening groups, and new MP3 assets verified');
+    pass('EXAM-06', 'All 8 fixed exams (+10%/+20% tiers), 16 listening groups, and new MP3 assets verified');
 
     // 7. READ-01: Verify sign image loads on Ex.15
     await goto(baseUrl + '#/practice');

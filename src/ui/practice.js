@@ -95,7 +95,7 @@ export function renderPractice(container, ctx) {
           <select id="f-source">
             <option value="all" ${filterState.sourceId === 'all' ? 'selected' : ''}>Mọi nguồn</option>
             <option value="school" ${filterState.sourceId === 'school' ? 'selected' : ''}>Đề cương trường</option>
-            <option value="mock" ${filterState.sourceId === 'mock' ? 'selected' : ''}>Bộ 6 đề thi thử (Test 1–6)</option>
+            <option value="mock" ${filterState.sourceId === 'mock' ? 'selected' : ''}>Bộ ${bank.exams.length} đề thi thử (Test 1–${bank.exams.length})</option>
             <option value="supp" ${filterState.sourceId === 'supp' ? 'selected' : ''}>Từ vựng &amp; ngữ pháp bổ trợ</option>
             <option value="v2-practice" ${filterState.sourceId === 'v2-practice' ? 'selected' : ''}>Bài luyện V2 bổ sung</option>
           </select>

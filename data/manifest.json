@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "contentVersion": "2.1.0",
+  "contentVersion": "2.2.0",
   "generatedFrom": "baseline/v1-index.html",
   "baselineSha256": "0ba8128384a385f7d926b57fe4669f01ae53b2aebddde1ff07576f155d6776ae",
   "counts": {
@@ -12,18 +12,20 @@
       "vocab": 63,
       "extra": 9
     },
-    "v2MockQuestions": 160,
+    "v2MockQuestions": 240,
     "v2MocksBySource": {
       "test3": 40,
       "test4": 40,
       "test5": 40,
-      "test6": 40
+      "test6": 40,
+      "test7": 40,
+      "test8": 40
     },
-    "supplementalV2Questions": 37,
+    "supplementalV2Questions": 41,
     "pendingExcludedQuestions": 10,
-    "groups": 38,
+    "groups": 46,
     "words": 63,
-    "assets": 16
+    "assets": 20
   },
   "files": {
     "curriculum": "./data/curricula/english6-term1.json",
@@ -42,6 +44,8 @@
       "./data/questions/mock04.json",
       "./data/questions/mock05.json",
       "./data/questions/mock06.json",
+      "./data/questions/mock07.json",
+      "./data/questions/mock08.json",
       "./data/questions/vocabulary.json",
       "./data/questions/extra.json",
       "./data/questions/supplemental-v2.json"
@@ -219,6 +223,50 @@
       "mime": "audio/mpeg",
       "bytes": 181620,
       "sha256": "98684fceca4dc5bf7a367a047fff9fe09779d3c5be15caba617b79d746f42005"
+    },
+    {
+      "id": "t7-1.mp3",
+      "type": "audio",
+      "path": "./assets/audio/t7-1.mp3",
+      "title": "Test 7 · Listening 1 (Trang – New School & Music Club)",
+      "origin": "v2-mock-test-7-synthetic-tts",
+      "synthetic": true,
+      "mime": "audio/mpeg",
+      "bytes": 156568,
+      "sha256": "c2b19f46c696c80e9c5d70135e7408a6f1dfeba411ab33e7838d6496bfde8876"
+    },
+    {
+      "id": "t7-2.mp3",
+      "type": "audio",
+      "path": "./assets/audio/t7-2.mp3",
+      "title": "Test 7 · Listening 2 (Huy – Weekend Trip to Hoi An)",
+      "origin": "v2-mock-test-7-synthetic-tts",
+      "synthetic": true,
+      "mime": "audio/mpeg",
+      "bytes": 198077,
+      "sha256": "5309648bc517117f202637c91c27be9cc4be9f8c4ba1f3b319a20629c4a5a41b"
+    },
+    {
+      "id": "t8-1.mp3",
+      "type": "audio",
+      "path": "./assets/audio/t8-1.mp3",
+      "title": "Test 8 · Listening 1 (Khoa – Best Friend & Football Club)",
+      "origin": "v2-mock-test-8-synthetic-tts",
+      "synthetic": true,
+      "mime": "audio/mpeg",
+      "bytes": 195151,
+      "sha256": "d209ff98ae69220234efbd75925ea039188a37dcb4d014ae1c62d3e3fb88d0f7"
+    },
+    {
+      "id": "t8-2.mp3",
+      "type": "audio",
+      "path": "./assets/audio/t8-2.mp3",
+      "title": "Test 8 · Listening 2 (Ngoc – Getting Ready for Tet)",
+      "origin": "v2-mock-test-8-synthetic-tts",
+      "synthetic": true,
+      "mime": "audio/mpeg",
+      "bytes": 172843,
+      "sha256": "8a19516776d557dcd1850a3e8a2a1f7265cdfe30bd66b97c66da17876f46ae50"
     }
   ]
 }

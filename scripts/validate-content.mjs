@@ -69,7 +69,7 @@ for (const asset of manifest.assets) {
 for (const baseAssetId of Object.keys(baselineManifest.assets_embedded_in_index_html)) {
   if (!assetById.has(baseAssetId)) fail(`Missing V1 baseline asset: ${baseAssetId}`);
 }
-if (manifest.assets.length !== 16) fail(`Expected 16 assets (8 V1 baseline + 8 V2 exam audio), got ${manifest.assets.length}`);
+if (manifest.assets.length !== 20) fail(`Expected 20 assets (8 V1 baseline + 12 V2 exam audio), got ${manifest.assets.length}`);
 
 // 2. Verify ID uniqueness & baseline counts
 const qById = new Map();
@@ -167,11 +167,11 @@ for (const q of allQuestions) {
 
 // 4. Exact V1 baseline counts & V2 mock exam counts
 const V1_BASELINE_SOURCES = new Set(['school', 'test1', 'test2', 'vocab', 'extra']);
-const V2_MOCK_SOURCES = new Set(['test3', 'test4', 'test5', 'test6']);
+const V2_MOCK_SOURCES = new Set(['test3', 'test4', 'test5', 'test6', 'test7', 'test8']);
 const v1 = allQuestions.filter((q) => V1_BASELINE_SOURCES.has(q.sourceId));
 if (v1.length !== 275) fail(`Expected 275 V1 baseline questions, got ${v1.length}`);
 const v2Mocks = allQuestions.filter((q) => V2_MOCK_SOURCES.has(q.sourceId));
-if (v2Mocks.length !== 160) fail(`Expected 160 V2 mock exam questions (Tests 3-6), got ${v2Mocks.length}`);
+if (v2Mocks.length !== 240) fail(`Expected 240 V2 mock exam questions (Tests 3-8), got ${v2Mocks.length}`);
 
 const bySrc = {};
 const byCat = {};
@@ -223,7 +223,7 @@ if (words.length !== 63) fail(`Expected 63 words, got ${words.length}`);
 // 8. Verify fixed exams & blueprint
 const bp = blueprints.find((b) => b.id === 'term1-40q-v1');
 if (!bp) fail('Missing blueprint term1-40q-v1');
-if (exams.length !== 6) fail(`Expected 6 fixed exams (Tests 1-6), got ${exams.length}`);
+if (exams.length !== 8) fail(`Expected 8 fixed exams (Tests 1-8), got ${exams.length}`);
 for (const exam of exams) {
   if (exam.orderedQuestionIds.length !== 40) fail(`Exam ${exam.id} expected 40 questions, got ${exam.orderedQuestionIds.length}`);
   const uniq = new Set(exam.orderedQuestionIds);
@@ -257,7 +257,7 @@ if (errors.length) {
 const suppCount = allQuestions.filter((q) => q.sourceId === 'v2-practice').length;
 console.log('Validation PASSED!');
 console.log(`  V1 Baseline questions : ${v1.length} (${Object.entries(bySrc).map(([k, v]) => `${k}:${v}`).join(', ')})`);
-console.log(`  V2 Mock Tests 3-6     : ${v2Mocks.length} (4 exams × 40q, examEligible:true)`);
+console.log(`  V2 Mock Tests 3-8     : ${v2Mocks.length} (6 exams × 40q, examEligible:true)`);
 console.log(`  V2 Supplemental       : ${suppCount} (reviewed, examEligible:false)`);
 console.log(`  Pending excluded      : ${pending.length} (Ex.15-3, Ex.17, Ex.18)`);
 console.log(`  Content groups        : ${groups.length}`);

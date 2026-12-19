@@ -42,6 +42,8 @@ export const SOURCE_LABELS = {
   test4: 'Đề thử 4',
   test5: 'Đề thử 5',
   test6: 'Đề thử 6',
+  test7: 'Đề thử 7',
+  test8: 'Đề thử 8',
   vocab: 'Từ vựng bổ trợ',
   extra: 'Ngữ pháp bổ trợ',
   'v2-practice': 'Bài luyện V2 bổ sung',
