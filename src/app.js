@@ -144,13 +144,37 @@ async function bootstrap() {
     },
     async confirmReplaceActiveSession() {
       if (!currentState.activeSession) return true;
-      return openConfirmModal({
+      const choice = await openConfirmModal({
         title: 'Bỏ bài đang làm?',
         message: `Bạn đang làm dở “<strong>${escapeHtml(currentState.activeSession.title)}</strong>”. Bắt đầu bài mới sẽ hủy bài hiện tại.`,
         confirmText: 'Bỏ bài cũ & Bắt đầu mới',
         cancelText: 'Quay lại bài cũ',
         danger: true,
+        detailed: true,
       });
+      if (choice === 'confirm') return true;
+      if (choice === 'cancel') {
+        ctx.resumeSession();
+      }
+      return false;
+    },
+    async discardActiveSession() {
+      if (!currentState.activeSession) return false;
+      const s = currentState.activeSession;
+      const ok = await openConfirmModal({
+        title: 'Hủy bài đang làm?',
+        message: `Bạn có chắc muốn hủy bài “<strong>${escapeHtml(s.title)}</strong>” không?${s.mode === 'exam' ? ' Bài thi này sẽ không được chấm điểm.' : ' Các câu đã kiểm tra trong chế độ luyện tập vẫn được giữ trong thống kê.'}`,
+        confirmText: 'Hủy bài đang làm',
+        cancelText: 'Giữ lại',
+        danger: true,
+      });
+      if (!ok) return false;
+      audioController.resetGroup();
+      setSessionAudioError(null);
+      ctx.updateState((st) => ({ ...st, activeSession: null }));
+      showToast('Đã hủy bài đang làm dở.');
+      renderCurrentRoute();
+      return true;
     },
     async startBuiltSession(built) {
       if (!built?.ok) {
