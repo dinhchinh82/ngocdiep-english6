@@ -1,0 +1,8 @@
+# Local teaching references and learner data: keep outside public publishing.
+references/
+chip-english-progress*.json
+dist-pages/
+.env
+.env.*
+node_modules/
+.DS_Store

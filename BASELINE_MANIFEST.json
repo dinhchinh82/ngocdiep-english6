@@ -1,0 +1,116 @@
+{
+  "product": "Chip English 6",
+  "purpose": "Antigravity V2 development handoff; original V1 HTML unchanged",
+  "baseline_source_archive": "Chip_English6_GitHub_Pages.zip",
+  "baseline_source_archive_sha256": "4e5f443cce835333b54b66924e0044e94eaadc692785f5cc4dbfc64157f9db51",
+  "question_total": 275,
+  "questions_by_source": {
+    "school": 123,
+    "test1": 40,
+    "test2": 40,
+    "vocab": 63,
+    "extra": 9
+  },
+  "questions_by_category": {
+    "phonetics": 42,
+    "grammar": 58,
+    "reading": 72,
+    "writing": 24,
+    "listening": 16,
+    "vocabulary": 63
+  },
+  "assets_embedded_in_index_html": {
+    "sign1.png": {
+      "mime": "image/png",
+      "bytes": 24218,
+      "sha256": "cf4b3d8472766ca23a8e11075cdd683defeda267dc79ef7bd8b2e2e6e6603de5"
+    },
+    "sign2.png": {
+      "mime": "image/png",
+      "bytes": 28423,
+      "sha256": "2f0cf2591b1bcd6fa1b15e6fc13f1b45ac17075d5d4c33090e272cd4b320e46f"
+    },
+    "sign4.png": {
+      "mime": "image/png",
+      "bytes": 37012,
+      "sha256": "cef822479dc84c2453fc119a6d5ecf64c83d74e40922f79ae3b0ae8b199b9337"
+    },
+    "hours.png": {
+      "mime": "image/png",
+      "bytes": 34516,
+      "sha256": "4a80ae209c78adcbf18a85de72c6cfe4720e48fd7880b60f3a6b32840a9899a0"
+    },
+    "t1-1.mp3": {
+      "mime": "audio/mpeg",
+      "bytes": 139249,
+      "sha256": "f661dde879823b4dbe83a752e92a61a9c3730598d3aec53a87b7c764ca4a43a4"
+    },
+    "t1-2.mp3": {
+      "mime": "audio/mpeg",
+      "bytes": 117150,
+      "sha256": "3b1711649d0543cdc72b2ff85aca6aafacc7361864ddfc2260292dfb0d07e9ee"
+    },
+    "t2-1.mp3": {
+      "mime": "audio/mpeg",
+      "bytes": 109000,
+      "sha256": "c86045be4c9ef7b20560045e2cfe2cee8a255e16597742574bbdfec03ed1063a"
+    },
+    "t2-2.mp3": {
+      "mime": "audio/mpeg",
+      "bytes": 120128,
+      "sha256": "0c915a0b66fd31dfa28a41a845f685068442bbb5248b04e0e4a3c32f9e21d18e"
+    }
+  },
+  "files": {
+    ".nojekyll": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "CHIP_ENGLISH6_ANTIGRAVITY_GOAL.md": {
+      "bytes": 7918,
+      "sha256": "b9fe4dcce3895acff24c7465ab84b70b58c213792480c6486626638dcf44ec67"
+    },
+    "CHIP_ENGLISH6_PRODUCT_TECH_SPEC_V2.md": {
+      "bytes": 51013,
+      "sha256": "052e1fd04640e49fadcd1c29a83ed6130d09c89f71ee33294a3ec804e69b161b"
+    },
+    "README.md": {
+      "bytes": 5121,
+      "sha256": "4f9484428c58f19314bc851548bf0f847f72e066954e62f0a221361bf05355bc"
+    },
+    "index.html": {
+      "bytes": 972821,
+      "sha256": "0ba8128384a385f7d926b57fe4669f01ae53b2aebddde1ff07576f155d6776ae"
+    },
+    "references/01_So_tay_on_tap_Anh_6_Chip.pdf": {
+      "bytes": 65983,
+      "sha256": "62d0991ae697844ce8c19790a9772e79f20eb95488402fe1206b0cd7b0da82e5"
+    },
+    "references/02_Dap_an_giai_thich_de_cuong_Chip.pdf": {
+      "bytes": 62027,
+      "sha256": "dfd1643c2062a7bb38ba738309c36a48558c45e8593b30534fcb1f293122dc93"
+    },
+    "references/03_Hai_de_thi_thu_Anh_6_Chip.pdf": {
+      "bytes": 62952,
+      "sha256": "da836db435e5b46826ddd7abb7b87d270d6c33c73a523eebdda1ea6e41abb231"
+    },
+    "references/04_Dap_an_va_bai_nghe_de_thu_Chip.pdf": {
+      "bytes": 57658,
+      "sha256": "0adfce0d3e1a7b5e5565599e16aba7e5d9114d46f1cd487ba358e88c2f977e46"
+    },
+    "references/De_cuong_on_tap_Tieng_Anh_6_Chip.docx": {
+      "bytes": 197077,
+      "sha256": "7d609f9c787d49f08c079c95ad58e62df7db1fbe8dedd29eda3a4c3a0284bfb4"
+    },
+    "references/De_cuong_on_tap_Tieng_Anh_6_Chip.pdf": {
+      "bytes": 247948,
+      "sha256": "b3bf0fc3832d08ea7e0d7576c830a9362bf1b94efcda0d7b030248cd6fafa02d"
+    }
+  },
+  "notes": [
+    "Original normalized outline is included as PDF and DOCX.",
+    "Four supplemental PDFs are included unchanged.",
+    "Unprocessed source scan is intentionally not included.",
+    "V2 features are specifications, not implemented in this kit."
+  ]
+}
