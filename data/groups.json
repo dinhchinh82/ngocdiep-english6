@@ -1,0 +1,331 @@
+[
+  {
+    "id": "grp-e4",
+    "kind": "notice",
+    "title": "Ex.4 · School announcement (Ha Long Bay trip)",
+    "text": "SCHOOL ANNOUNCEMENT<br>Dear students,<br>Our school is organising a trip to Ha Long Bay (1) ________ Saturday, December 19th. The bus leaves (2) ________ 7:00 a.m. from the school gate.<br>- Please bring (3) ________ water, a hat and sun cream.<br>- You (4) ________ swim in the sea without a teacher.<br>We hope you enjoy the trip!",
+    "questionIds": [
+      "e4-1",
+      "e4-2",
+      "e4-3",
+      "e4-4"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-e5",
+    "kind": "notice",
+    "title": "Ex.5 · English Club announcement",
+    "text": "ENGLISH CLUB<br>Do you love English? Join our English Club!<br>- When: every Wednesday afternoon, from 3:00 (1) ________ 4:30 p.m.<br>- Where: Room 204, (2) ________ to the school library.<br>- Activities: We sing English songs, (3) ________ games and watch cartoons in English.<br>- What to bring: a notebook and (4) ________ coloured pencils.<br>Sign up with Ms Lan before Friday!",
+    "questionIds": [
+      "e5-1",
+      "e5-2",
+      "e5-3",
+      "e5-4"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-e6",
+    "kind": "passage",
+    "title": "Ex.6 · Phong Nha – Ke Bang National Park",
+    "text": "Phong Nha – Ke Bang National Park is a famous natural wonder in central Viet Nam. The park has hundreds of caves and underground rivers. Son Doong Cave is very large. It is bigger than many buildings in big cities, and it even has its own forest and river inside! Every year, thousands of tourists visit the park. They can go by boat along the river to see Phong Nha Cave, walk through the forest or climb the mountains. Visitors must follow some rules. They mustn’t leave rubbish in the caves, and they must stay with the tour guide. If you want to explore the caves, you should bring a torch, walking shoes and some water. Phong Nha – Ke Bang is a really <u>amazing</u> place. It is also very <u>peaceful</u>, so it is a great place to relax.",
+    "questionIds": [
+      "e6-1",
+      "e6-2",
+      "e6-3",
+      "e6-4",
+      "e6-5",
+      "e6-6"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-e7",
+    "kind": "passage",
+    "title": "Ex.7 · Linh’s school",
+    "text": "Hi, I'm Linh. I'm in grade 6 at Hoa Binh Secondary School. My school is in the centre of the city. It is a big school with three buildings, a large library and a beautiful garden. There are about 900 students and 60 teachers. Students wear uniforms from Monday to Friday. I have lessons in the morning from 7 a.m. to 11:30 a.m. My favourite subject is English because my teacher is very friendly and her lessons are always <u>interesting</u>. In the afternoon, I often join after-school activities. On Tuesdays, I play badminton, and on Thursdays, I go to the art club. I like my school very much because I can learn many new things and make lots of new friends.",
+    "questionIds": [
+      "e7-1",
+      "e7-2",
+      "e7-3",
+      "e7-4",
+      "e7-5",
+      "e7-6"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-e8",
+    "kind": "passage",
+    "title": "Ex.8 · Nick’s house (email)",
+    "text": "Hi Phong,<br>Thanks for your email. Now let me tell you about my house. I live with my parents and my younger sister in a town house in London. It has three floors. On the ground floor, there is a living room and a kitchen. My bedroom is on the second floor, next to my sister's bedroom. There is a big bed, a desk and a bookshelf in my room. My favourite room is the kitchen because my mum often cooks delicious food there. Behind the house, there is a small garden with lots of flowers. Do you live in a town house or an apartment? Write to me soon.<br>Best wishes,<br>Nick",
+    "questionIds": [
+      "e8-1",
+      "e8-2",
+      "e8-3",
+      "e8-4",
+      "e8-5"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-e9",
+    "kind": "cloze",
+    "title": "Ex.9 · My best friend (cloze)",
+    "text": "Dear Diary,<br>Today I want to write about my best friend, Mai. She is twelve years old and she is in my class. Mai is tall and slim. She has (1) ________ and a round face. She is very (2) ________. She always makes everyone laugh with her stories. Mai is also good (3) ________ drawing. Her pictures are beautiful. We (4) ________ do our homework together after school. This Sunday, we (5) ________ to the Science Museum with her parents. I'm so excited! I think Mai is (6) ________ than me at Maths, but I'm better at English.",
+    "questionIds": [
+      "e9-1",
+      "e9-2",
+      "e9-3",
+      "e9-4",
+      "e9-5",
+      "e9-6"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-e10",
+    "kind": "cloze",
+    "title": "Ex.10 · Tet holiday (cloze)",
+    "text": "Tet is a very important festival in Viet Nam. It usually comes (1) ________ late January or February. Before Tet, people clean and (2) ________ their houses. They buy peach blossoms, kumquat trees and cook (3) ________ special food like banh chung. On the first day of Tet, children wear new clothes and wish their grandparents a long and happy life. They often get lucky money (4) ________ red envelopes. At Tet, people (5) ________ say bad words or break things. Tet is a time for family. This year, my family (6) ________ to my hometown to celebrate Tet with my grandparents.",
+    "questionIds": [
+      "e10-1",
+      "e10-2",
+      "e10-3",
+      "e10-4",
+      "e10-5",
+      "e10-6"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-e11",
+    "kind": "sequence",
+    "title": "Ex.11 · Camping trip (sắp xếp đoạn)",
+    "text": "Nam is getting ready for a camping trip with his class. ________<br>a- Then he puts a sleeping bag, a torch and some plasters in it.<br>b- First, he finds a big backpack in his room.<br>c- Finally, he checks the weather forecast for the weekend.",
+    "questionIds": [
+      "e11-1",
+      "e11-2"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-e12",
+    "kind": "sequence",
+    "title": "Ex.12 · Busy morning before school (sắp xếp đoạn)",
+    "text": "Phong has a busy morning before school. ________<br>a- After breakfast, he puts his books and his lunch box into his school bag.<br>b- He gets up at 6 o'clock and brushes his teeth.<br>c- Then he has breakfast with his parents.",
+    "questionIds": [
+      "e12-1",
+      "e12-2"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-e13",
+    "kind": "cloze",
+    "title": "Ex.13 · My neighbourhood (điền cụm/câu)",
+    "text": "My name is Lan. I live in a small town near Hoi An. (1) ________. There are many old houses and narrow streets. In my neighbourhood, there is a market, a temple and a park. Every morning, my grandparents (2) ________. The town is quieter than the city, and the air is fresher.<br>However, there are some bad things. There isn't a big cinema, and the streets are often (3) ________ at weekends because lots of tourists come here. In the future, I want (4) ________. But now, I really love my neighbourhood.",
+    "questionIds": [
+      "e13-1",
+      "e13-2",
+      "e13-3",
+      "e13-4"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-e14",
+    "kind": "cloze",
+    "title": "Ex.14 · Stilt house (điền cụm/câu)",
+    "text": "My name is Hoa. I live with my family in a stilt house in Lao Cai. (1) ________. Under the house, we keep our animals and some tools. There are three rooms in my house: a big living room, a kitchen and a bedroom. The living room has a big window, so it is very bright. My favourite place is (2) ________ because I can see the mountains from there.<br>My grandparents' house is next to ours. I often (3) ________ after school. My house isn't big or modern, (4) ________.",
+    "questionIds": [
+      "e14-1",
+      "e14-2",
+      "e14-3",
+      "e14-4"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-e16-2",
+    "kind": "notice",
+    "title": "Ex.16 · Flower sign notice",
+    "text": "PLEASE DO NOT<br>PICK THE FLOWERS",
+    "questionIds": [
+      "e16-2"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-e16-3",
+    "kind": "notice",
+    "title": "Ex.16 · Tet holiday shop notice",
+    "text": "TET HOLIDAY<br>Our shop is closed<br>from 15th to 20th February.<br>See you again on 21st February!",
+    "questionIds": [
+      "e16-3"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-e16-4",
+    "kind": "notice",
+    "title": "Ex.16 · Message from Mum",
+    "text": "Nam, I'm at the cinema with Dad.<br>Your dinner is in the fridge.<br>Please feed the cat. – Mum",
+    "questionIds": [
+      "e16-4"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-t1-l1",
+    "kind": "listening",
+    "title": "Test 1 · Listening 1 (Lan – Tet holiday)",
+    "audioRef": "t1-1.mp3",
+    "transcript": "Hi, I’m Lan. Tet is my favourite holiday. Before Tet, my father usually buys a peach blossom tree. My grandmother helps my mother make banh chung. On the first day of Tet, my family goes to the pagoda. This year, we are watching fireworks near our home on New Year’s Eve. I’m very excited!",
+    "questionIds": [
+      "t1-1",
+      "t1-2",
+      "t1-3",
+      "t1-4"
+    ],
+    "atomic": true,
+    "ordered": true,
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "tet"
+    ]
+  },
+  {
+    "id": "grp-t1-l2",
+    "kind": "listening",
+    "title": "Test 1 · Listening 2 (Minh – New school)",
+    "audioRef": "t1-2.mp3",
+    "transcript": "Hello, I’m Minh. My new school is very big. It has a big library and a beautiful garden. I ride my bike to school every day. My classes start at seven and finish at eleven thirty. I like English best because my teacher is very friendly.",
+    "questionIds": [
+      "t1-5",
+      "t1-6",
+      "t1-7",
+      "t1-8"
+    ],
+    "atomic": true,
+    "ordered": true,
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "school",
+      "daily-routines"
+    ]
+  },
+  {
+    "id": "grp-t1-r1",
+    "kind": "notice",
+    "title": "Test 1 · English Club announcement",
+    "text": "ENGLISH CLUB<br/>Come to our English Club this week!<br/>When: (27) _____ Friday afternoon, from 3:00 to 4:30.<br/>Where: Room 205, next to the library.<br/>Please bring (28) _____ coloured pencils and a notebook.",
+    "questionIds": [
+      "t1-27",
+      "t1-28"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-t1-r2",
+    "kind": "passage",
+    "title": "Test 1 · Hoa’s new neighbourhood",
+    "text": "My name is Hoa. My family has a new house in a small neighbourhood. There is a market near our house and a park next to the school. The new street is wider than my old street. On Saturday mornings, I often go to the park with my father. It is a quiet place with many trees. Sometimes the market is crowded, but I really like living here.",
+    "questionIds": [
+      "t1-29",
+      "t1-30",
+      "t1-31",
+      "t1-32"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-t2-l1",
+    "kind": "listening",
+    "title": "Test 2 · Listening 1 (Nam – His house)",
+    "audioRef": "t2-1.mp3",
+    "transcript": "Hi, I’m Nam. Let me tell you about my house. My favourite room is my bedroom. There is a bookshelf next to my desk. I share this room with my older brother. I often read books there after school. It is a small room, but I love it.",
+    "questionIds": [
+      "t2-1",
+      "t2-2",
+      "t2-3",
+      "t2-4"
+    ],
+    "atomic": true,
+    "ordered": true,
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ]
+  },
+  {
+    "id": "grp-t2-l2",
+    "kind": "listening",
+    "title": "Test 2 · Listening 2 (Mai – Neighbourhood)",
+    "audioRef": "t2-2.mp3",
+    "transcript": "My name is Mai. I live in a small town. There is a park next to my house and a market near my school. There isn’t a cinema in my neighbourhood. At weekends, my street is crowded and noisy. I like walking in the park with my mum because the park is very peaceful.",
+    "questionIds": [
+      "t2-5",
+      "t2-6",
+      "t2-7",
+      "t2-8"
+    ],
+    "atomic": true,
+    "ordered": true,
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ]
+  },
+  {
+    "id": "grp-t2-r1",
+    "kind": "notice",
+    "title": "Test 2 · School trip announcement (Ha Long Bay)",
+    "text": "SCHOOL TRIP<br/>We are visiting Ha Long Bay next Sunday. Our trip starts (27) _____ 7:30 a.m. at the school gate. Please bring a hat and (28) _____ sun cream. Do not leave rubbish anywhere.",
+    "questionIds": [
+      "t2-27",
+      "t2-28"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-t2-r2",
+    "kind": "passage",
+    "title": "Test 2 · Visit to Ha Long Bay",
+    "text": "My family is going to Ha Long Bay next Sunday. It is a famous natural wonder in Viet Nam. There are many beautiful islands. Visitors can take a boat trip to see the islands. We are bringing a camera, a hat and some water. We must follow the tour guide and we mustn’t leave rubbish on the islands. I think it is an amazing place to visit.",
+    "questionIds": [
+      "t2-29",
+      "t2-30",
+      "t2-31",
+      "t2-32"
+    ],
+    "atomic": true,
+    "ordered": true
+  }
+]

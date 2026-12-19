@@ -1,0 +1,231 @@
+/**
+ * Session state machine: create, answer, mark, navigate, timer expiry, and idempotent submit.
+ */
+
+import { defaultClock } from '../utils/time.js';
+import { gradeQuestion, gradeSession, isResponseEmpty } from './grading.js';
+import { applyQuestionOutcome, updateQuestionStatsFromSession } from './mastery.js';
+
+export const MAX_HISTORY_ITEMS = 200;
+
+export function generateSessionId() {
+  const rand = Math.floor(Math.random() * 0xffffff).toString(36).padStart(5, '0');
+  return `sess-${Date.now().toString(36)}-${rand}`;
+}
+
+export function createSession(params, clock = defaultClock) {
+  const now = clock.now();
+  const {
+    sessionId = generateSessionId(),
+    mode = 'practice',
+    title = 'Phiên học',
+    curriculumId = 'english6-term1',
+    isFullExam = mode === 'exam',
+    blueprintId = null,
+    config = {},
+    items = [],
+    durationSeconds = null,
+    seed = null,
+    audioPolicy = 'unlimited',
+  } = params;
+
+  const deadlineAt = durationSeconds && durationSeconds > 0
+    ? now + durationSeconds * 1000
+    : null;
+
+  return {
+    sessionId,
+    mode, // 'practice' | 'mini_test' | 'exam'
+    isFullExam,
+    blueprintId,
+    title,
+    curriculumId,
+    config: { ...config, audioPolicy },
+    items: items.map((it) => ({
+      questionId: it.questionId,
+      revision: it.revision || 1,
+      optionOrder: it.optionOrder || null,
+      sectionSkill: it.sectionSkill || null,
+    })),
+    responses: {},
+    marks: [],
+    cursor: 0,
+    startedAt: now,
+    deadlineAt,
+    status: 'in_progress', // 'in_progress' | 'submitted' | 'interrupted'
+    mediaState: {},
+    seed,
+  };
+}
+
+export function isSessionExpired(session, clock = defaultClock) {
+  if (!session || session.status !== 'in_progress') return false;
+  if (!session.deadlineAt) return false;
+  return clock.now() >= session.deadlineAt;
+}
+
+export function getRemainingSeconds(session, clock = defaultClock) {
+  if (!session?.deadlineAt) return null;
+  return Math.max(0, Math.ceil((session.deadlineAt - clock.now()) / 1000));
+}
+
+export function isItemAnswered(session, question) {
+  if (!session || !question) return false;
+  return !isResponseEmpty(question, session.responses?.[question.id]);
+}
+
+/**
+ * Records an answer in a session. Returns { state, locked, expired, outcome? }.
+ * In `practice` mode, once a question is answered (non-self_assess), it locks immediately and updates stats once.
+ */
+export function recordAnswer(state, questionId, response, bank, clock = defaultClock) {
+  const session = state.activeSession;
+  if (!session || session.status !== 'in_progress') {
+    return { state, changed: false, expired: false, locked: false };
+  }
+  if (isSessionExpired(session, clock)) {
+    return { state, changed: false, expired: true, locked: true };
+  }
+  const q = bank.byId[questionId];
+  if (!q) return { state, changed: false, expired: false, locked: false };
+
+  if (session.mode === 'practice' && q.kind !== 'self_assess' && !isResponseEmpty(q, session.responses[questionId])) {
+    return { state, changed: false, expired: false, locked: true };
+  }
+
+  const nextSession = {
+    ...session,
+    responses: {
+      ...session.responses,
+      [questionId]: response,
+    },
+  };
+
+  let nextStats = state.questionStats || {};
+  let outcome = null;
+
+  if (session.mode === 'practice' && q.kind !== 'self_assess') {
+    outcome = gradeQuestion(q, response);
+    nextStats = applyQuestionOutcome(nextStats, questionId, outcome, session.sessionId, 'practice', clock);
+  }
+
+  return {
+    state: {
+      ...state,
+      activeSession: nextSession,
+      questionStats: nextStats,
+    },
+    changed: true,
+    expired: false,
+    locked: false,
+    outcome,
+  };
+}
+
+export function toggleMark(session, questionId) {
+  if (!session) return session;
+  const marks = new Set(session.marks || []);
+  if (marks.has(questionId)) marks.delete(questionId);
+  else marks.add(questionId);
+  return { ...session, marks: [...marks] };
+}
+
+export function setCursor(session, index) {
+  if (!session || !session.items.length) return session;
+  const bounded = Math.max(0, Math.min(session.items.length - 1, Math.floor(index)));
+  return { ...session, cursor: bounded };
+}
+
+export function updateMediaState(session, audioRef, patch) {
+  if (!session || !audioRef) return session;
+  const prev = session.mediaState?.[audioRef] || { positionSeconds: 0, starts: 0 };
+  return {
+    ...session,
+    mediaState: {
+      ...session.mediaState,
+      [audioRef]: {
+        positionSeconds: patch.positionSeconds ?? prev.positionSeconds,
+        starts: patch.starts ?? prev.starts,
+      },
+    },
+  };
+}
+
+/**
+ * Idempotent session submission.
+ * Guaranteed NOT to create duplicate history entries or double-update stats on double click or timer race.
+ */
+export function submitSession(state, bank, opts = {}, clock = defaultClock) {
+  const { auto = false, interrupted = false } = opts;
+  const session = state.activeSession;
+
+  if (!session) {
+    return { state, result: null, alreadySubmitted: true };
+  }
+
+  const submittedIds = new Set(state.submittedSessionIds || []);
+  if (session.status === 'submitted' || submittedIds.has(session.sessionId)) {
+    const existing = (state.history || []).find((h) => h.sessionId === session.sessionId) || null;
+    return {
+      state: { ...state, activeSession: null },
+      result: existing,
+      alreadySubmitted: true,
+    };
+  }
+
+  const now = clock.now();
+  const submittedAt = session.deadlineAt && auto ? Math.min(now, Math.max(session.startedAt, session.deadlineAt)) : now;
+  const seconds = Math.max(0, Math.floor((submittedAt - session.startedAt) / 1000));
+
+  const graded = gradeSession(session, bank);
+  const nextStats = interrupted
+    ? state.questionStats || {}
+    : updateQuestionStatsFromSession(state.questionStats || {}, session, graded, clock);
+
+  const result = {
+    sessionId: session.sessionId,
+    mode: session.mode,
+    isFullExam: session.isFullExam !== false && session.mode === 'exam',
+    blueprintId: session.blueprintId || null,
+    title: session.title,
+    curriculumId: session.curriculumId,
+    config: session.config,
+    seed: session.seed || null,
+    items: session.items,
+    responses: { ...session.responses },
+    marks: [...(session.marks || [])],
+    startedAt: session.startedAt,
+    deadlineAt: session.deadlineAt,
+    date: now,
+    seconds,
+    autoSubmitted: Boolean(auto),
+    interrupted: Boolean(interrupted),
+    status: interrupted ? 'interrupted' : 'submitted',
+    correct: graded.correct,
+    incorrect: graded.incorrect,
+    missing: graded.unanswered,
+    selfAssessed: graded.selfAssessed,
+    gradedTotal: graded.gradedTotal,
+    pointsEarned: graded.pointsEarned,
+    maxPoints: graded.maxPoints,
+    score: graded.score,
+    accuracy: graded.accuracy,
+    completion: graded.completion,
+    breakdown: graded.breakdown,
+  };
+
+  const nextHistory = [result, ...(state.history || [])].slice(0, MAX_HISTORY_ITEMS);
+  const nextSubmittedIds = [session.sessionId, ...(state.submittedSessionIds || [])].slice(0, 500);
+
+  return {
+    state: {
+      ...state,
+      activeSession: null,
+      history: nextHistory,
+      questionStats: nextStats,
+      submittedSessionIds: nextSubmittedIds,
+    },
+    result,
+    alreadySubmitted: false,
+  };
+}

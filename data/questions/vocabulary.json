@@ -1,0 +1,3414 @@
+[
+  {
+    "id": "v1-1",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 1,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "school",
+      "daily-routines"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u1-1"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “subject” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v1-1:opt0",
+        "text": "sân trường"
+      },
+      {
+        "id": "v1-1:opt1",
+        "text": "môn học"
+      },
+      {
+        "id": "v1-1:opt2",
+        "text": "tiết học"
+      },
+      {
+        "id": "v1-1:opt3",
+        "text": "đồng phục"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v1-1:opt1"
+      ]
+    },
+    "explanationVi": "subject = môn học",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 1 · #1",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v1-2",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 2,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "school",
+      "daily-routines"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u1-2"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “uniform” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v1-2:opt0",
+        "text": "hoạt động sau giờ học"
+      },
+      {
+        "id": "v1-2:opt1",
+        "text": "tiết học"
+      },
+      {
+        "id": "v1-2:opt2",
+        "text": "đồng phục"
+      },
+      {
+        "id": "v1-2:opt3",
+        "text": "máy tính cầm tay"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v1-2:opt2"
+      ]
+    },
+    "explanationVi": "uniform = đồng phục",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 1 · #2",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v1-3",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 3,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "school",
+      "daily-routines"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u1-3"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “lesson” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v1-3:opt0",
+        "text": "thư viện"
+      },
+      {
+        "id": "v1-3:opt1",
+        "text": "sân trường"
+      },
+      {
+        "id": "v1-3:opt2",
+        "text": "môn học"
+      },
+      {
+        "id": "v1-3:opt3",
+        "text": "tiết học"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v1-3:opt3"
+      ]
+    },
+    "explanationVi": "lesson = tiết học",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 1 · #3",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v1-4",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 4,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "school",
+      "daily-routines"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u1-4"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “canteen” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v1-4:opt0",
+        "text": "căng tin"
+      },
+      {
+        "id": "v1-4:opt1",
+        "text": "chơi cầu lông"
+      },
+      {
+        "id": "v1-4:opt2",
+        "text": "thư viện"
+      },
+      {
+        "id": "v1-4:opt3",
+        "text": "đồng phục"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v1-4:opt0"
+      ]
+    },
+    "explanationVi": "canteen = căng tin",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 1 · #4",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v1-5",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 5,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "school",
+      "daily-routines"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u1-5"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “library” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v1-5:opt0",
+        "text": "thư viện"
+      },
+      {
+        "id": "v1-5:opt1",
+        "text": "môn học"
+      },
+      {
+        "id": "v1-5:opt2",
+        "text": "đồng phục"
+      },
+      {
+        "id": "v1-5:opt3",
+        "text": "máy tính cầm tay"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v1-5:opt0"
+      ]
+    },
+    "explanationVi": "library = thư viện",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 1 · #5",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v1-6",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 6,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "school",
+      "daily-routines"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u1-6"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “schoolyard” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v1-6:opt0",
+        "text": "tiết học"
+      },
+      {
+        "id": "v1-6:opt1",
+        "text": "căng tin"
+      },
+      {
+        "id": "v1-6:opt2",
+        "text": "sân trường"
+      },
+      {
+        "id": "v1-6:opt3",
+        "text": "máy tính cầm tay"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v1-6:opt2"
+      ]
+    },
+    "explanationVi": "schoolyard = sân trường",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 1 · #6",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v1-7",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 7,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "school",
+      "daily-routines"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u1-7"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “calculator” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v1-7:opt0",
+        "text": "hoạt động sau giờ học"
+      },
+      {
+        "id": "v1-7:opt1",
+        "text": "máy tính cầm tay"
+      },
+      {
+        "id": "v1-7:opt2",
+        "text": "sân trường"
+      },
+      {
+        "id": "v1-7:opt3",
+        "text": "thư viện"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v1-7:opt1"
+      ]
+    },
+    "explanationVi": "calculator = máy tính cầm tay",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 1 · #7",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v1-8",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 8,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "school",
+      "daily-routines"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u1-8"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “do judo” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v1-8:opt0",
+        "text": "tập judo"
+      },
+      {
+        "id": "v1-8:opt1",
+        "text": "sân trường"
+      },
+      {
+        "id": "v1-8:opt2",
+        "text": "chơi cầu lông"
+      },
+      {
+        "id": "v1-8:opt3",
+        "text": "hoạt động sau giờ học"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v1-8:opt0"
+      ]
+    },
+    "explanationVi": "do judo = tập judo",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 1 · #8",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v1-9",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 9,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "school",
+      "daily-routines"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u1-9"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “play badminton” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v1-9:opt0",
+        "text": "chơi cầu lông"
+      },
+      {
+        "id": "v1-9:opt1",
+        "text": "hoạt động sau giờ học"
+      },
+      {
+        "id": "v1-9:opt2",
+        "text": "tập judo"
+      },
+      {
+        "id": "v1-9:opt3",
+        "text": "sân trường"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v1-9:opt0"
+      ]
+    },
+    "explanationVi": "play badminton = chơi cầu lông",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 1 · #9",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v1-10",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 10,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "school",
+      "daily-routines"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u1-10"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “after-school activities” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v1-10:opt0",
+        "text": "hoạt động sau giờ học"
+      },
+      {
+        "id": "v1-10:opt1",
+        "text": "chơi cầu lông"
+      },
+      {
+        "id": "v1-10:opt2",
+        "text": "căng tin"
+      },
+      {
+        "id": "v1-10:opt3",
+        "text": "đồng phục"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v1-10:opt0"
+      ]
+    },
+    "explanationVi": "after-school activities = hoạt động sau giờ học",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 1 · #10",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v2-1",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 1,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u2-1"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “town house” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v2-1:opt0",
+        "text": "tủ đựng đồ"
+      },
+      {
+        "id": "v2-1:opt1",
+        "text": "nhà phố"
+      },
+      {
+        "id": "v2-1:opt2",
+        "text": "giá sách"
+      },
+      {
+        "id": "v2-1:opt3",
+        "text": "biệt thự"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v2-1:opt1"
+      ]
+    },
+    "explanationVi": "town house = nhà phố",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 2 · #1",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v2-2",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 2,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u2-2"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “villa” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v2-2:opt0",
+        "text": "biệt thự"
+      },
+      {
+        "id": "v2-2:opt1",
+        "text": "nhà sàn"
+      },
+      {
+        "id": "v2-2:opt2",
+        "text": "ban công"
+      },
+      {
+        "id": "v2-2:opt3",
+        "text": "phòng ngủ"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v2-2:opt0"
+      ]
+    },
+    "explanationVi": "villa = biệt thự",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 2 · #2",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v2-3",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 3,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u2-3"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “apartment” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v2-3:opt0",
+        "text": "căn hộ"
+      },
+      {
+        "id": "v2-3:opt1",
+        "text": "ban công"
+      },
+      {
+        "id": "v2-3:opt2",
+        "text": "nhà sàn"
+      },
+      {
+        "id": "v2-3:opt3",
+        "text": "phòng ngủ"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v2-3:opt0"
+      ]
+    },
+    "explanationVi": "apartment = căn hộ",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 2 · #3",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v2-4",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 4,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u2-4"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “stilt house” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v2-4:opt0",
+        "text": "phòng ngủ"
+      },
+      {
+        "id": "v2-4:opt1",
+        "text": "căn hộ"
+      },
+      {
+        "id": "v2-4:opt2",
+        "text": "nhà sàn"
+      },
+      {
+        "id": "v2-4:opt3",
+        "text": "tủ quần áo"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v2-4:opt2"
+      ]
+    },
+    "explanationVi": "stilt house = nhà sàn",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 2 · #4",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v2-5",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 5,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u2-5"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “bedroom” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v2-5:opt0",
+        "text": "phòng ngủ"
+      },
+      {
+        "id": "v2-5:opt1",
+        "text": "tủ quần áo"
+      },
+      {
+        "id": "v2-5:opt2",
+        "text": "biệt thự"
+      },
+      {
+        "id": "v2-5:opt3",
+        "text": "nhà phố"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v2-5:opt0"
+      ]
+    },
+    "explanationVi": "bedroom = phòng ngủ",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 2 · #5",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v2-6",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 6,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u2-6"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “cupboard” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v2-6:opt0",
+        "text": "nhà phố"
+      },
+      {
+        "id": "v2-6:opt1",
+        "text": "nhà sàn"
+      },
+      {
+        "id": "v2-6:opt2",
+        "text": "phòng ngủ"
+      },
+      {
+        "id": "v2-6:opt3",
+        "text": "tủ đựng đồ"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v2-6:opt3"
+      ]
+    },
+    "explanationVi": "cupboard = tủ đựng đồ",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 2 · #6",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v2-7",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 7,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u2-7"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “bookshelf” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v2-7:opt0",
+        "text": "tủ quần áo"
+      },
+      {
+        "id": "v2-7:opt1",
+        "text": "tủ đựng đồ"
+      },
+      {
+        "id": "v2-7:opt2",
+        "text": "nhà phố"
+      },
+      {
+        "id": "v2-7:opt3",
+        "text": "giá sách"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v2-7:opt3"
+      ]
+    },
+    "explanationVi": "bookshelf = giá sách",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 2 · #7",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v2-8",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 8,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u2-8"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “wardrobe” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v2-8:opt0",
+        "text": "biệt thự"
+      },
+      {
+        "id": "v2-8:opt1",
+        "text": "nhà phố"
+      },
+      {
+        "id": "v2-8:opt2",
+        "text": "căn hộ"
+      },
+      {
+        "id": "v2-8:opt3",
+        "text": "tủ quần áo"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v2-8:opt3"
+      ]
+    },
+    "explanationVi": "wardrobe = tủ quần áo",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 2 · #8",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v2-9",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 9,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u2-9"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “balcony” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v2-9:opt0",
+        "text": "phòng ngủ"
+      },
+      {
+        "id": "v2-9:opt1",
+        "text": "biệt thự"
+      },
+      {
+        "id": "v2-9:opt2",
+        "text": "ban công"
+      },
+      {
+        "id": "v2-9:opt3",
+        "text": "tủ quần áo"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v2-9:opt2"
+      ]
+    },
+    "explanationVi": "balcony = ban công",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 2 · #9",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v2-10",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 10,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u2-10"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “ground floor” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v2-10:opt0",
+        "text": "căn hộ"
+      },
+      {
+        "id": "v2-10:opt1",
+        "text": "tầng trệt"
+      },
+      {
+        "id": "v2-10:opt2",
+        "text": "nhà sàn"
+      },
+      {
+        "id": "v2-10:opt3",
+        "text": "ban công"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v2-10:opt1"
+      ]
+    },
+    "explanationVi": "ground floor = tầng trệt",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 2 · #10",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v3-1",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 1,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u3"
+    ],
+    "topicIds": [
+      "friends"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u3-1"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “helpful” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v3-1:opt0",
+        "text": "thông minh"
+      },
+      {
+        "id": "v3-1:opt1",
+        "text": "sáng tạo"
+      },
+      {
+        "id": "v3-1:opt2",
+        "text": "hay giúp đỡ"
+      },
+      {
+        "id": "v3-1:opt3",
+        "text": "hài hước"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v3-1:opt2"
+      ]
+    },
+    "explanationVi": "helpful = hay giúp đỡ",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 3 · #1",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v3-2",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 2,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u3"
+    ],
+    "topicIds": [
+      "friends"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u3-2"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “clever” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v3-2:opt0",
+        "text": "lịch sự"
+      },
+      {
+        "id": "v3-2:opt1",
+        "text": "thông minh"
+      },
+      {
+        "id": "v3-2:opt2",
+        "text": "hay giúp đỡ"
+      },
+      {
+        "id": "v3-2:opt3",
+        "text": "hài hước"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v3-2:opt1"
+      ]
+    },
+    "explanationVi": "clever = thông minh",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 3 · #2",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v3-3",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 3,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u3"
+    ],
+    "topicIds": [
+      "friends"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u3-3"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “patient” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v3-3:opt0",
+        "text": "lịch sự"
+      },
+      {
+        "id": "v3-3:opt1",
+        "text": "kiên nhẫn"
+      },
+      {
+        "id": "v3-3:opt2",
+        "text": "tóc đen dài"
+      },
+      {
+        "id": "v3-3:opt3",
+        "text": "hài hước"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v3-3:opt1"
+      ]
+    },
+    "explanationVi": "patient = kiên nhẫn",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 3 · #3",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v3-4",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 4,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u3"
+    ],
+    "topicIds": [
+      "friends"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u3-4"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “polite” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v3-4:opt0",
+        "text": "kiên nhẫn"
+      },
+      {
+        "id": "v3-4:opt1",
+        "text": "sáng tạo"
+      },
+      {
+        "id": "v3-4:opt2",
+        "text": "hay giúp đỡ"
+      },
+      {
+        "id": "v3-4:opt3",
+        "text": "lịch sự"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v3-4:opt3"
+      ]
+    },
+    "explanationVi": "polite = lịch sự",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 3 · #4",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v3-5",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 5,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u3"
+    ],
+    "topicIds": [
+      "friends"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u3-5"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “confident” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v3-5:opt0",
+        "text": "hay nói"
+      },
+      {
+        "id": "v3-5:opt1",
+        "text": "nhút nhát"
+      },
+      {
+        "id": "v3-5:opt2",
+        "text": "tự tin"
+      },
+      {
+        "id": "v3-5:opt3",
+        "text": "thông minh"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v3-5:opt2"
+      ]
+    },
+    "explanationVi": "confident = tự tin",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 3 · #5",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v3-6",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 6,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u3"
+    ],
+    "topicIds": [
+      "friends"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u3-6"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “talkative” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v3-6:opt0",
+        "text": "hay nói"
+      },
+      {
+        "id": "v3-6:opt1",
+        "text": "sáng tạo"
+      },
+      {
+        "id": "v3-6:opt2",
+        "text": "tự tin"
+      },
+      {
+        "id": "v3-6:opt3",
+        "text": "hay giúp đỡ"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v3-6:opt0"
+      ]
+    },
+    "explanationVi": "talkative = hay nói",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 3 · #6",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v3-7",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 7,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u3"
+    ],
+    "topicIds": [
+      "friends"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u3-7"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “shy” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v3-7:opt0",
+        "text": "thông minh"
+      },
+      {
+        "id": "v3-7:opt1",
+        "text": "hài hước"
+      },
+      {
+        "id": "v3-7:opt2",
+        "text": "nhút nhát"
+      },
+      {
+        "id": "v3-7:opt3",
+        "text": "kiên nhẫn"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v3-7:opt2"
+      ]
+    },
+    "explanationVi": "shy = nhút nhát",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 3 · #7",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v3-8",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 8,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u3"
+    ],
+    "topicIds": [
+      "friends"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u3-8"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “funny” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v3-8:opt0",
+        "text": "hài hước"
+      },
+      {
+        "id": "v3-8:opt1",
+        "text": "nhút nhát"
+      },
+      {
+        "id": "v3-8:opt2",
+        "text": "thông minh"
+      },
+      {
+        "id": "v3-8:opt3",
+        "text": "lịch sự"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v3-8:opt0"
+      ]
+    },
+    "explanationVi": "funny = hài hước",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 3 · #8",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v3-9",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 9,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u3"
+    ],
+    "topicIds": [
+      "friends"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u3-9"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “creative” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v3-9:opt0",
+        "text": "tự tin"
+      },
+      {
+        "id": "v3-9:opt1",
+        "text": "kiên nhẫn"
+      },
+      {
+        "id": "v3-9:opt2",
+        "text": "sáng tạo"
+      },
+      {
+        "id": "v3-9:opt3",
+        "text": "tóc đen dài"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v3-9:opt2"
+      ]
+    },
+    "explanationVi": "creative = sáng tạo",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 3 · #9",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v3-10",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 10,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u3"
+    ],
+    "topicIds": [
+      "friends"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u3-10"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “long black hair” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v3-10:opt0",
+        "text": "tóc đen dài"
+      },
+      {
+        "id": "v3-10:opt1",
+        "text": "nhút nhát"
+      },
+      {
+        "id": "v3-10:opt2",
+        "text": "sáng tạo"
+      },
+      {
+        "id": "v3-10:opt3",
+        "text": "hài hước"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v3-10:opt0"
+      ]
+    },
+    "explanationVi": "long black hair = tóc đen dài",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 3 · #10",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v4-1",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 1,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u4-1"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “neighbourhood” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v4-1:opt0",
+        "text": "chợ"
+      },
+      {
+        "id": "v4-1:opt1",
+        "text": "khu phố"
+      },
+      {
+        "id": "v4-1:opt2",
+        "text": "đông đúc"
+      },
+      {
+        "id": "v4-1:opt3",
+        "text": "đền"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v4-1:opt1"
+      ]
+    },
+    "explanationVi": "neighbourhood = khu phố",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 4 · #1",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v4-2",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 2,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u4-2"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “historic” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v4-2:opt0",
+        "text": "ồn ào"
+      },
+      {
+        "id": "v4-2:opt1",
+        "text": "đông đúc"
+      },
+      {
+        "id": "v4-2:opt2",
+        "text": "có tính lịch sử"
+      },
+      {
+        "id": "v4-2:opt3",
+        "text": "đi dạo"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v4-2:opt2"
+      ]
+    },
+    "explanationVi": "historic = có tính lịch sử",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 4 · #2",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v4-3",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 3,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u4-3"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “narrow” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v4-3:opt0",
+        "text": "chợ"
+      },
+      {
+        "id": "v4-3:opt1",
+        "text": "trung tâm thành phố"
+      },
+      {
+        "id": "v4-3:opt2",
+        "text": "hẹp"
+      },
+      {
+        "id": "v4-3:opt3",
+        "text": "đi dạo"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v4-3:opt2"
+      ]
+    },
+    "explanationVi": "narrow = hẹp",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 4 · #3",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v4-4",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 4,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u4-4"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “noisy” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v4-4:opt0",
+        "text": "ồn ào"
+      },
+      {
+        "id": "v4-4:opt1",
+        "text": "chợ"
+      },
+      {
+        "id": "v4-4:opt2",
+        "text": "có tính lịch sử"
+      },
+      {
+        "id": "v4-4:opt3",
+        "text": "đi dạo"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v4-4:opt0"
+      ]
+    },
+    "explanationVi": "noisy = ồn ào",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 4 · #4",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v4-5",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 5,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u4-5"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “peaceful” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v4-5:opt0",
+        "text": "có tính lịch sử"
+      },
+      {
+        "id": "v4-5:opt1",
+        "text": "trung tâm thành phố"
+      },
+      {
+        "id": "v4-5:opt2",
+        "text": "yên bình"
+      },
+      {
+        "id": "v4-5:opt3",
+        "text": "khu phố"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v4-5:opt2"
+      ]
+    },
+    "explanationVi": "peaceful = yên bình",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 4 · #5",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v4-6",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 6,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u4-6"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “crowded” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v4-6:opt0",
+        "text": "hẹp"
+      },
+      {
+        "id": "v4-6:opt1",
+        "text": "đi dạo"
+      },
+      {
+        "id": "v4-6:opt2",
+        "text": "đông đúc"
+      },
+      {
+        "id": "v4-6:opt3",
+        "text": "khu phố"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v4-6:opt2"
+      ]
+    },
+    "explanationVi": "crowded = đông đúc",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 4 · #6",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v4-7",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 7,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u4-7"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “temple” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v4-7:opt0",
+        "text": "trung tâm thành phố"
+      },
+      {
+        "id": "v4-7:opt1",
+        "text": "đền"
+      },
+      {
+        "id": "v4-7:opt2",
+        "text": "chợ"
+      },
+      {
+        "id": "v4-7:opt3",
+        "text": "khu phố"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v4-7:opt1"
+      ]
+    },
+    "explanationVi": "temple = đền",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 4 · #7",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v4-8",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 8,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u4-8"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “market” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v4-8:opt0",
+        "text": "yên bình"
+      },
+      {
+        "id": "v4-8:opt1",
+        "text": "hẹp"
+      },
+      {
+        "id": "v4-8:opt2",
+        "text": "chợ"
+      },
+      {
+        "id": "v4-8:opt3",
+        "text": "đông đúc"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v4-8:opt2"
+      ]
+    },
+    "explanationVi": "market = chợ",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 4 · #8",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v4-9",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 9,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u4-9"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “city centre” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v4-9:opt0",
+        "text": "trung tâm thành phố"
+      },
+      {
+        "id": "v4-9:opt1",
+        "text": "khu phố"
+      },
+      {
+        "id": "v4-9:opt2",
+        "text": "đông đúc"
+      },
+      {
+        "id": "v4-9:opt3",
+        "text": "yên bình"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v4-9:opt0"
+      ]
+    },
+    "explanationVi": "city centre = trung tâm thành phố",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 4 · #9",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v4-10",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 10,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u4-10"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “go for a walk” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v4-10:opt0",
+        "text": "hẹp"
+      },
+      {
+        "id": "v4-10:opt1",
+        "text": "đi dạo"
+      },
+      {
+        "id": "v4-10:opt2",
+        "text": "có tính lịch sử"
+      },
+      {
+        "id": "v4-10:opt3",
+        "text": "khu phố"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v4-10:opt1"
+      ]
+    },
+    "explanationVi": "go for a walk = đi dạo",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 4 · #10",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v5-1",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 1,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u5-1"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “natural wonder” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v5-1:opt0",
+        "text": "sa mạc"
+      },
+      {
+        "id": "v5-1:opt1",
+        "text": "kỳ quan thiên nhiên"
+      },
+      {
+        "id": "v5-1:opt2",
+        "text": "hang động"
+      },
+      {
+        "id": "v5-1:opt3",
+        "text": "đèn pin"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v5-1:opt1"
+      ]
+    },
+    "explanationVi": "natural wonder = kỳ quan thiên nhiên",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 5 · #1",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v5-2",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 2,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u5-2"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “cave” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v5-2:opt0",
+        "text": "kỳ quan thiên nhiên"
+      },
+      {
+        "id": "v5-2:opt1",
+        "text": "hang động"
+      },
+      {
+        "id": "v5-2:opt2",
+        "text": "la bàn"
+      },
+      {
+        "id": "v5-2:opt3",
+        "text": "hòn đảo"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v5-2:opt1"
+      ]
+    },
+    "explanationVi": "cave = hang động",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 5 · #2",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v5-3",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 3,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u5-3"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “waterfall” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v5-3:opt0",
+        "text": "hướng dẫn viên"
+      },
+      {
+        "id": "v5-3:opt1",
+        "text": "rừng"
+      },
+      {
+        "id": "v5-3:opt2",
+        "text": "thác nước"
+      },
+      {
+        "id": "v5-3:opt3",
+        "text": "băng cá nhân"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v5-3:opt2"
+      ]
+    },
+    "explanationVi": "waterfall = thác nước",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 5 · #3",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v5-4",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 4,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u5-4"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “island” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v5-4:opt0",
+        "text": "túi ngủ"
+      },
+      {
+        "id": "v5-4:opt1",
+        "text": "kem chống nắng"
+      },
+      {
+        "id": "v5-4:opt2",
+        "text": "hòn đảo"
+      },
+      {
+        "id": "v5-4:opt3",
+        "text": "băng cá nhân"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v5-4:opt2"
+      ]
+    },
+    "explanationVi": "island = hòn đảo",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 5 · #4",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v5-5",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 5,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u5-5"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “forest” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v5-5:opt0",
+        "text": "kem chống nắng"
+      },
+      {
+        "id": "v5-5:opt1",
+        "text": "đèn pin"
+      },
+      {
+        "id": "v5-5:opt2",
+        "text": "rừng"
+      },
+      {
+        "id": "v5-5:opt3",
+        "text": "sa mạc"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v5-5:opt2"
+      ]
+    },
+    "explanationVi": "forest = rừng",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 5 · #5",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v5-6",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 6,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u5-6"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “desert” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v5-6:opt0",
+        "text": "đèn pin"
+      },
+      {
+        "id": "v5-6:opt1",
+        "text": "rừng"
+      },
+      {
+        "id": "v5-6:opt2",
+        "text": "kỳ quan thiên nhiên"
+      },
+      {
+        "id": "v5-6:opt3",
+        "text": "sa mạc"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v5-6:opt3"
+      ]
+    },
+    "explanationVi": "desert = sa mạc",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 5 · #6",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v5-7",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 7,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u5-7"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “compass” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v5-7:opt0",
+        "text": "hướng dẫn viên"
+      },
+      {
+        "id": "v5-7:opt1",
+        "text": "thác nước"
+      },
+      {
+        "id": "v5-7:opt2",
+        "text": "la bàn"
+      },
+      {
+        "id": "v5-7:opt3",
+        "text": "kem chống nắng"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v5-7:opt2"
+      ]
+    },
+    "explanationVi": "compass = la bàn",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 5 · #7",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v5-8",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 8,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u5-8"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “plaster” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v5-8:opt0",
+        "text": "la bàn"
+      },
+      {
+        "id": "v5-8:opt1",
+        "text": "kỳ quan thiên nhiên"
+      },
+      {
+        "id": "v5-8:opt2",
+        "text": "băng cá nhân"
+      },
+      {
+        "id": "v5-8:opt3",
+        "text": "túi ngủ"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v5-8:opt2"
+      ]
+    },
+    "explanationVi": "plaster = băng cá nhân",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 5 · #8",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v5-9",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 9,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u5-9"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “torch” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v5-9:opt0",
+        "text": "đèn pin"
+      },
+      {
+        "id": "v5-9:opt1",
+        "text": "thác nước"
+      },
+      {
+        "id": "v5-9:opt2",
+        "text": "băng cá nhân"
+      },
+      {
+        "id": "v5-9:opt3",
+        "text": "la bàn"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v5-9:opt0"
+      ]
+    },
+    "explanationVi": "torch = đèn pin",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 5 · #9",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v5-10",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 10,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u5-10"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “sun cream” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v5-10:opt0",
+        "text": "kỳ quan thiên nhiên"
+      },
+      {
+        "id": "v5-10:opt1",
+        "text": "băng cá nhân"
+      },
+      {
+        "id": "v5-10:opt2",
+        "text": "kem chống nắng"
+      },
+      {
+        "id": "v5-10:opt3",
+        "text": "rừng"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v5-10:opt2"
+      ]
+    },
+    "explanationVi": "sun cream = kem chống nắng",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 5 · #10",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v5-11",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 11,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u5-11"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “sleeping bag” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v5-11:opt0",
+        "text": "băng cá nhân"
+      },
+      {
+        "id": "v5-11:opt1",
+        "text": "kem chống nắng"
+      },
+      {
+        "id": "v5-11:opt2",
+        "text": "kỳ quan thiên nhiên"
+      },
+      {
+        "id": "v5-11:opt3",
+        "text": "túi ngủ"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v5-11:opt3"
+      ]
+    },
+    "explanationVi": "sleeping bag = túi ngủ",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 5 · #11",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v5-12",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 12,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u5-12"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “tour guide” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v5-12:opt0",
+        "text": "la bàn"
+      },
+      {
+        "id": "v5-12:opt1",
+        "text": "hướng dẫn viên"
+      },
+      {
+        "id": "v5-12:opt2",
+        "text": "hòn đảo"
+      },
+      {
+        "id": "v5-12:opt3",
+        "text": "băng cá nhân"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v5-12:opt1"
+      ]
+    },
+    "explanationVi": "tour guide = hướng dẫn viên",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 5 · #12",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v6-1",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 1,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "tet"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u6-1"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “peach blossom” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v6-1:opt0",
+        "text": "may mắn"
+      },
+      {
+        "id": "v6-1:opt1",
+        "text": "hoa đào"
+      },
+      {
+        "id": "v6-1:opt2",
+        "text": "trang trí"
+      },
+      {
+        "id": "v6-1:opt3",
+        "text": "ông bà"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v6-1:opt1"
+      ]
+    },
+    "explanationVi": "peach blossom = hoa đào",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 6 · #1",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v6-2",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 2,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "tet"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u6-2"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “kumquat tree” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v6-2:opt0",
+        "text": "may mắn"
+      },
+      {
+        "id": "v6-2:opt1",
+        "text": "ông bà"
+      },
+      {
+        "id": "v6-2:opt2",
+        "text": "cây quất"
+      },
+      {
+        "id": "v6-2:opt3",
+        "text": "họ hàng"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v6-2:opt2"
+      ]
+    },
+    "explanationVi": "kumquat tree = cây quất",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 6 · #2",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v6-3",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 3,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "tet"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u6-3"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “lucky money” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v6-3:opt0",
+        "text": "chùa"
+      },
+      {
+        "id": "v6-3:opt1",
+        "text": "cây quất"
+      },
+      {
+        "id": "v6-3:opt2",
+        "text": "tiền lì xì"
+      },
+      {
+        "id": "v6-3:opt3",
+        "text": "phong bao đỏ"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v6-3:opt2"
+      ]
+    },
+    "explanationVi": "lucky money = tiền lì xì",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 6 · #3",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v6-4",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 4,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "tet"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u6-4"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “red envelope” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v6-4:opt0",
+        "text": "tiền lì xì"
+      },
+      {
+        "id": "v6-4:opt1",
+        "text": "phong bao đỏ"
+      },
+      {
+        "id": "v6-4:opt2",
+        "text": "trang trí"
+      },
+      {
+        "id": "v6-4:opt3",
+        "text": "chùa"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v6-4:opt1"
+      ]
+    },
+    "explanationVi": "red envelope = phong bao đỏ",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 6 · #4",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v6-5",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 5,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "tet"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u6-5"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “fireworks” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v6-5:opt0",
+        "text": "đêm giao thừa"
+      },
+      {
+        "id": "v6-5:opt1",
+        "text": "pháo hoa"
+      },
+      {
+        "id": "v6-5:opt2",
+        "text": "phong bao đỏ"
+      },
+      {
+        "id": "v6-5:opt3",
+        "text": "may mắn"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v6-5:opt1"
+      ]
+    },
+    "explanationVi": "fireworks = pháo hoa",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 6 · #5",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v6-6",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 6,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "tet"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u6-6"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “decorate” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v6-6:opt0",
+        "text": "trang trí"
+      },
+      {
+        "id": "v6-6:opt1",
+        "text": "pháo hoa"
+      },
+      {
+        "id": "v6-6:opt2",
+        "text": "ông bà"
+      },
+      {
+        "id": "v6-6:opt3",
+        "text": "chùa"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v6-6:opt0"
+      ]
+    },
+    "explanationVi": "decorate = trang trí",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 6 · #6",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v6-7",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 7,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "tet"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u6-7"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “relatives” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v6-7:opt0",
+        "text": "đêm giao thừa"
+      },
+      {
+        "id": "v6-7:opt1",
+        "text": "họ hàng"
+      },
+      {
+        "id": "v6-7:opt2",
+        "text": "tiền lì xì"
+      },
+      {
+        "id": "v6-7:opt3",
+        "text": "phong bao đỏ"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v6-7:opt1"
+      ]
+    },
+    "explanationVi": "relatives = họ hàng",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 6 · #7",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v6-8",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 8,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "tet"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u6-8"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “grandparents” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v6-8:opt0",
+        "text": "pháo hoa"
+      },
+      {
+        "id": "v6-8:opt1",
+        "text": "ông bà"
+      },
+      {
+        "id": "v6-8:opt2",
+        "text": "đêm giao thừa"
+      },
+      {
+        "id": "v6-8:opt3",
+        "text": "cây quất"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v6-8:opt1"
+      ]
+    },
+    "explanationVi": "grandparents = ông bà",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 6 · #8",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v6-9",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 9,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "tet"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u6-9"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “pagoda” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v6-9:opt0",
+        "text": "chùa"
+      },
+      {
+        "id": "v6-9:opt1",
+        "text": "hoa đào"
+      },
+      {
+        "id": "v6-9:opt2",
+        "text": "ông bà"
+      },
+      {
+        "id": "v6-9:opt3",
+        "text": "cây quất"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v6-9:opt0"
+      ]
+    },
+    "explanationVi": "pagoda = chùa",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 6 · #9",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v6-10",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 10,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "tet"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u6-10"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “New Year’s Eve” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v6-10:opt0",
+        "text": "chùa"
+      },
+      {
+        "id": "v6-10:opt1",
+        "text": "họ hàng"
+      },
+      {
+        "id": "v6-10:opt2",
+        "text": "đêm giao thừa"
+      },
+      {
+        "id": "v6-10:opt3",
+        "text": "pháo hoa"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v6-10:opt2"
+      ]
+    },
+    "explanationVi": "New Year’s Eve = đêm giao thừa",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 6 · #10",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  },
+  {
+    "id": "v6-11",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "vocab",
+    "sourceNumber": 11,
+    "skill": "vocabulary",
+    "kind": "mcq",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "tet"
+    ],
+    "grammarIds": [],
+    "wordIds": [
+      "w-u6-11"
+    ],
+    "difficulty": "unknown",
+    "prompt": "What does “good luck” mean in Vietnamese?",
+    "options": [
+      {
+        "id": "v6-11:opt0",
+        "text": "đêm giao thừa"
+      },
+      {
+        "id": "v6-11:opt1",
+        "text": "phong bao đỏ"
+      },
+      {
+        "id": "v6-11:opt2",
+        "text": "tiền lì xì"
+      },
+      {
+        "id": "v6-11:opt3",
+        "text": "may mắn"
+      }
+    ],
+    "answerSpec": {
+      "type": "choice",
+      "acceptedOptionIds": [
+        "v6-11:opt3"
+      ]
+    },
+    "explanationVi": "good luck = may mắn",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": true,
+    "provenance": {
+      "origin": "vocab-supplement",
+      "locator": "Unit 6 · #11",
+      "note": "Đáp án tham khảo (không phải đáp án chính thức của nhà trường)."
+    }
+  }
+]

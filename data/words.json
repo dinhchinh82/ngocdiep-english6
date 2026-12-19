@@ -1,0 +1,947 @@
+[
+  {
+    "id": "w-u1-1",
+    "unitIds": [
+      "u1"
+    ],
+    "en": "subject",
+    "vi": "môn học",
+    "pos": "n",
+    "ipa": "/ˈsʌbdʒɪkt/",
+    "exampleEn": "My favourite subject is English.",
+    "exampleVi": "Môn học yêu thích của em là Tiếng Anh.",
+    "linkedQuestionId": "v1-1",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u1-2",
+    "unitIds": [
+      "u1"
+    ],
+    "en": "uniform",
+    "vi": "đồng phục",
+    "pos": "n",
+    "ipa": "/ˈjuːnɪfɔːm/",
+    "exampleEn": "Students wear uniforms from Monday to Friday.",
+    "exampleVi": "Học sinh mặc đồng phục từ thứ Hai đến thứ Sáu.",
+    "linkedQuestionId": "v1-2",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u1-3",
+    "unitIds": [
+      "u1"
+    ],
+    "en": "lesson",
+    "vi": "tiết học",
+    "pos": "n",
+    "ipa": "/ˈlesn/",
+    "exampleEn": "Her lessons are always interesting.",
+    "exampleVi": "Các tiết học của cô ấy luôn thú vị.",
+    "linkedQuestionId": "v1-3",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u1-4",
+    "unitIds": [
+      "u1"
+    ],
+    "en": "canteen",
+    "vi": "căng tin",
+    "pos": "n",
+    "ipa": "/kænˈtiːn/",
+    "exampleEn": "We have lunch in the school canteen.",
+    "exampleVi": "Chúng em ăn trưa ở căng tin trường.",
+    "linkedQuestionId": "v1-4",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u1-5",
+    "unitIds": [
+      "u1"
+    ],
+    "en": "library",
+    "vi": "thư viện",
+    "pos": "n",
+    "ipa": "/ˈlaɪbrəri/",
+    "exampleEn": "My school has a big library.",
+    "exampleVi": "Trường em có một thư viện lớn.",
+    "linkedQuestionId": "v1-5",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u1-6",
+    "unitIds": [
+      "u1"
+    ],
+    "en": "schoolyard",
+    "vi": "sân trường",
+    "pos": "n",
+    "ipa": "/ˈskuːljɑːd/",
+    "exampleEn": "Look! Mai is riding her bike in the schoolyard.",
+    "exampleVi": "Nhìn kìa! Mai đang đạp xe trong sân trường.",
+    "linkedQuestionId": "v1-6",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u1-7",
+    "unitIds": [
+      "u1"
+    ],
+    "en": "calculator",
+    "vi": "máy tính cầm tay",
+    "pos": "n",
+    "ipa": "/ˈkælkjuleɪtə(r)/",
+    "exampleEn": "I bring a calculator to Maths class.",
+    "exampleVi": "Em mang máy tính cầm tay đến tiết Toán.",
+    "linkedQuestionId": "v1-7",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u1-8",
+    "unitIds": [
+      "u1"
+    ],
+    "en": "do judo",
+    "vi": "tập judo",
+    "pos": "phr",
+    "ipa": "/duː ˈdʒuːdəʊ/",
+    "exampleEn": "How often does your brother do judo?",
+    "exampleVi": "Anh trai bạn tập judo bao lâu một lần?",
+    "linkedQuestionId": "v1-8",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u1-9",
+    "unitIds": [
+      "u1"
+    ],
+    "en": "play badminton",
+    "vi": "chơi cầu lông",
+    "pos": "phr",
+    "ipa": "/pleɪ ˈbædmɪntən/",
+    "exampleEn": "My sister often plays badminton after school.",
+    "exampleVi": "Chị gái em thường chơi cầu lông sau giờ học.",
+    "linkedQuestionId": "v1-9",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u1-10",
+    "unitIds": [
+      "u1"
+    ],
+    "en": "after-school activities",
+    "vi": "hoạt động sau giờ học",
+    "pos": "phr",
+    "ipa": "/ˈɑːftə skuːl ækˈtɪvətiz/",
+    "exampleEn": "In the afternoon, I join after-school activities.",
+    "exampleVi": "Buổi chiều, em tham gia các hoạt động sau giờ học.",
+    "linkedQuestionId": "v1-10",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u2-1",
+    "unitIds": [
+      "u2"
+    ],
+    "en": "town house",
+    "vi": "nhà phố",
+    "pos": "n",
+    "ipa": "/ˈtaʊn haʊs/",
+    "exampleEn": "A town house is often smaller than a villa.",
+    "exampleVi": "Một ngôi nhà phố thường nhỏ hơn biệt thự.",
+    "linkedQuestionId": "v2-1",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u2-2",
+    "unitIds": [
+      "u2"
+    ],
+    "en": "villa",
+    "vi": "biệt thự",
+    "pos": "n",
+    "ipa": "/ˈvɪlə/",
+    "exampleEn": "They live in a big villa with a garden.",
+    "exampleVi": "Họ sống trong một biệt thự lớn có vườn.",
+    "linkedQuestionId": "v2-2",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u2-3",
+    "unitIds": [
+      "u2"
+    ],
+    "en": "apartment",
+    "vi": "căn hộ",
+    "pos": "n",
+    "ipa": "/əˈpɑːtmənt/",
+    "exampleEn": "Do you live in a town house or an apartment?",
+    "exampleVi": "Bạn sống ở nhà phố hay căn hộ?",
+    "linkedQuestionId": "v2-3",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u2-4",
+    "unitIds": [
+      "u2"
+    ],
+    "en": "stilt house",
+    "vi": "nhà sàn",
+    "pos": "n",
+    "ipa": "/stɪlt haʊs/",
+    "exampleEn": "Hoa lives with her family in a stilt house in Lao Cai.",
+    "exampleVi": "Hoa sống cùng gia đình trong một ngôi nhà sàn ở Lào Cai.",
+    "linkedQuestionId": "v2-4",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u2-5",
+    "unitIds": [
+      "u2"
+    ],
+    "en": "bedroom",
+    "vi": "phòng ngủ",
+    "pos": "n",
+    "ipa": "/ˈbedruːm/",
+    "exampleEn": "My favourite room is my bedroom.",
+    "exampleVi": "Căn phòng yêu thích của em là phòng ngủ.",
+    "linkedQuestionId": "v2-5",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u2-6",
+    "unitIds": [
+      "u2"
+    ],
+    "en": "cupboard",
+    "vi": "tủ đựng đồ",
+    "pos": "n",
+    "ipa": "/ˈkʌbəd/",
+    "exampleEn": "There are dishes in the cupboard.",
+    "exampleVi": "Có bát đĩa trong tủ đựng đồ.",
+    "linkedQuestionId": "v2-6",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u2-7",
+    "unitIds": [
+      "u2"
+    ],
+    "en": "bookshelf",
+    "vi": "giá sách",
+    "pos": "n",
+    "ipa": "/ˈbʊkʃelf/",
+    "exampleEn": "There is a bookshelf next to my desk.",
+    "exampleVi": "Có một giá sách cạnh bàn học của em.",
+    "linkedQuestionId": "v2-7",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u2-8",
+    "unitIds": [
+      "u2"
+    ],
+    "en": "wardrobe",
+    "vi": "tủ quần áo",
+    "pos": "n",
+    "ipa": "/ˈwɔːdrəʊb/",
+    "exampleEn": "My clothes are in the wardrobe.",
+    "exampleVi": "Quần áo của em ở trong tủ quần áo.",
+    "linkedQuestionId": "v2-8",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u2-9",
+    "unitIds": [
+      "u2"
+    ],
+    "en": "balcony",
+    "vi": "ban công",
+    "pos": "n",
+    "ipa": "/ˈbælkəni/",
+    "exampleEn": "I can see the mountains from the balcony.",
+    "exampleVi": "Em có thể ngắm núi từ ban công.",
+    "linkedQuestionId": "v2-9",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u2-10",
+    "unitIds": [
+      "u2"
+    ],
+    "en": "ground floor",
+    "vi": "tầng trệt",
+    "pos": "n",
+    "ipa": "/ˌɡraʊnd ˈflɔː(r)/",
+    "exampleEn": "The kitchen is on the ground floor.",
+    "exampleVi": "Nhà bếp ở tầng trệt.",
+    "linkedQuestionId": "v2-10",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u3-1",
+    "unitIds": [
+      "u3"
+    ],
+    "en": "helpful",
+    "vi": "hay giúp đỡ",
+    "pos": "adj",
+    "ipa": "/ˈhelpfl/",
+    "exampleEn": "My best friend is very helpful.",
+    "exampleVi": "Bạn thân của em rất hay giúp đỡ.",
+    "linkedQuestionId": "v3-1",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u3-2",
+    "unitIds": [
+      "u3"
+    ],
+    "en": "clever",
+    "vi": "thông minh",
+    "pos": "adj",
+    "ipa": "/ˈklevə(r)/",
+    "exampleEn": "She is clever and good at Maths.",
+    "exampleVi": "Bạn ấy thông minh và giỏi Toán.",
+    "linkedQuestionId": "v3-2",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u3-3",
+    "unitIds": [
+      "u3"
+    ],
+    "en": "patient",
+    "vi": "kiên nhẫn",
+    "pos": "adj",
+    "ipa": "/ˈpeɪʃnt/",
+    "exampleEn": "Our English teacher is very patient.",
+    "exampleVi": "Cô giáo tiếng Anh của chúng em rất kiên nhẫn.",
+    "linkedQuestionId": "v3-3",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u3-4",
+    "unitIds": [
+      "u3"
+    ],
+    "en": "polite",
+    "vi": "lịch sự",
+    "pos": "adj",
+    "ipa": "/pəˈlaɪt/",
+    "exampleEn": "Nam is polite to everyone.",
+    "exampleVi": "Nam lịch sự với mọi người.",
+    "linkedQuestionId": "v3-4",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u3-5",
+    "unitIds": [
+      "u3"
+    ],
+    "en": "confident",
+    "vi": "tự tin",
+    "pos": "adj",
+    "ipa": "/ˈkɒnfɪdənt/",
+    "exampleEn": "She is confident when speaking English.",
+    "exampleVi": "Bạn ấy tự tin khi nói tiếng Anh.",
+    "linkedQuestionId": "v3-5",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u3-6",
+    "unitIds": [
+      "u3"
+    ],
+    "en": "talkative",
+    "vi": "hay nói",
+    "pos": "adj",
+    "ipa": "/ˈtɔːkətɪv/",
+    "exampleEn": "My classmate is funny and talkative.",
+    "exampleVi": "Bạn cùng lớp em vui tính và hay nói.",
+    "linkedQuestionId": "v3-6",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u3-7",
+    "unitIds": [
+      "u3"
+    ],
+    "en": "shy",
+    "vi": "nhút nhát",
+    "pos": "adj",
+    "ipa": "/ʃaɪ/",
+    "exampleEn": "He is a little shy with new friends.",
+    "exampleVi": "Bạn ấy hơi nhút nhát với bạn mới.",
+    "linkedQuestionId": "v3-7",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u3-8",
+    "unitIds": [
+      "u3"
+    ],
+    "en": "funny",
+    "vi": "hài hước",
+    "pos": "adj",
+    "ipa": "/ˈfʌni/",
+    "exampleEn": "Mai is funny; she always makes everyone laugh.",
+    "exampleVi": "Mai hài hước; bạn ấy luôn làm mọi người cười.",
+    "linkedQuestionId": "v3-8",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u3-9",
+    "unitIds": [
+      "u3"
+    ],
+    "en": "creative",
+    "vi": "sáng tạo",
+    "pos": "adj",
+    "ipa": "/kriˈeɪtɪv/",
+    "exampleEn": "She is creative and loves drawing.",
+    "exampleVi": "Bạn ấy sáng tạo và thích vẽ.",
+    "linkedQuestionId": "v3-9",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u3-10",
+    "unitIds": [
+      "u3"
+    ],
+    "en": "long black hair",
+    "vi": "tóc đen dài",
+    "pos": "phr",
+    "ipa": "/lɒŋ blæk heə(r)/",
+    "exampleEn": "My friend has long black hair.",
+    "exampleVi": "Bạn của em có mái tóc đen dài.",
+    "linkedQuestionId": "v3-10",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u4-1",
+    "unitIds": [
+      "u4"
+    ],
+    "en": "neighbourhood",
+    "vi": "khu phố",
+    "pos": "n",
+    "ipa": "/ˈneɪbəhʊd/",
+    "exampleEn": "I live in a peaceful neighbourhood.",
+    "exampleVi": "Em sống ở một khu phố yên bình.",
+    "linkedQuestionId": "v4-1",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u4-2",
+    "unitIds": [
+      "u4"
+    ],
+    "en": "historic",
+    "vi": "có tính lịch sử",
+    "pos": "adj",
+    "ipa": "/hɪˈstɒrɪk/",
+    "exampleEn": "My neighbourhood is very historic with old houses.",
+    "exampleVi": "Khu phố của em rất có tính lịch sử với những ngôi nhà cổ.",
+    "linkedQuestionId": "v4-2",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u4-3",
+    "unitIds": [
+      "u4"
+    ],
+    "en": "narrow",
+    "vi": "hẹp",
+    "pos": "adj",
+    "ipa": "/ˈnærəʊ/",
+    "exampleEn": "This street is narrower than that street.",
+    "exampleVi": "Con phố này hẹp hơn con phố kia.",
+    "linkedQuestionId": "v4-3",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u4-4",
+    "unitIds": [
+      "u4"
+    ],
+    "en": "noisy",
+    "vi": "ồn ào",
+    "pos": "adj",
+    "ipa": "/ˈnɔɪzi/",
+    "exampleEn": "My street is noisy because there are lots of cars.",
+    "exampleVi": "Đường nhà em ồn ào vì có nhiều xe.",
+    "linkedQuestionId": "v4-4",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u4-5",
+    "unitIds": [
+      "u4"
+    ],
+    "en": "peaceful",
+    "vi": "yên bình",
+    "pos": "adj",
+    "ipa": "/ˈpiːsfl/",
+    "exampleEn": "I like the park because it is peaceful.",
+    "exampleVi": "Em thích công viên vì nơi đó yên bình.",
+    "linkedQuestionId": "v4-5",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u4-6",
+    "unitIds": [
+      "u4"
+    ],
+    "en": "crowded",
+    "vi": "đông đúc",
+    "pos": "adj",
+    "ipa": "/ˈkraʊdɪd/",
+    "exampleEn": "The market is often crowded at weekends.",
+    "exampleVi": "Chợ thường đông đúc vào cuối tuần.",
+    "linkedQuestionId": "v4-6",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u4-7",
+    "unitIds": [
+      "u4"
+    ],
+    "en": "temple",
+    "vi": "đền",
+    "pos": "n",
+    "ipa": "/ˈtempl/",
+    "exampleEn": "There is a temple near the park.",
+    "exampleVi": "Có một ngôi đền gần công viên.",
+    "linkedQuestionId": "v4-7",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u4-8",
+    "unitIds": [
+      "u4"
+    ],
+    "en": "market",
+    "vi": "chợ",
+    "pos": "n",
+    "ipa": "/ˈmɑːkɪt/",
+    "exampleEn": "There is a market near my house.",
+    "exampleVi": "Có một khu chợ gần nhà em.",
+    "linkedQuestionId": "v4-8",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u4-9",
+    "unitIds": [
+      "u4"
+    ],
+    "en": "city centre",
+    "vi": "trung tâm thành phố",
+    "pos": "n",
+    "ipa": "/ˈsɪti ˈsentə(r)/",
+    "exampleEn": "My school is in the city centre.",
+    "exampleVi": "Trường em ở trung tâm thành phố.",
+    "linkedQuestionId": "v4-9",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u4-10",
+    "unitIds": [
+      "u4"
+    ],
+    "en": "go for a walk",
+    "vi": "đi dạo",
+    "pos": "phr",
+    "ipa": "/ɡəʊ fɔːr ə wɔːk/",
+    "exampleEn": "My grandparents go for a walk in the park.",
+    "exampleVi": "Ông bà em đi dạo trong công viên.",
+    "linkedQuestionId": "v4-10",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u5-1",
+    "unitIds": [
+      "u5"
+    ],
+    "en": "natural wonder",
+    "vi": "kỳ quan thiên nhiên",
+    "pos": "n",
+    "ipa": "/ˈnætʃrəl ˈwʌndə(r)/",
+    "exampleEn": "Ha Long Bay is a famous natural wonder.",
+    "exampleVi": "Vịnh Hạ Long là một kỳ quan thiên nhiên nổi tiếng.",
+    "linkedQuestionId": "v5-1",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u5-2",
+    "unitIds": [
+      "u5"
+    ],
+    "en": "cave",
+    "vi": "hang động",
+    "pos": "n",
+    "ipa": "/keɪv/",
+    "exampleEn": "Son Doong Cave is very large.",
+    "exampleVi": "Hang Sơn Đoòng rất lớn.",
+    "linkedQuestionId": "v5-2",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u5-3",
+    "unitIds": [
+      "u5"
+    ],
+    "en": "waterfall",
+    "vi": "thác nước",
+    "pos": "n",
+    "ipa": "/ˈwɔːtəfɔːl/",
+    "exampleEn": "We saw a beautiful waterfall in the forest.",
+    "exampleVi": "Chúng em thấy một thác nước đẹp trong rừng.",
+    "linkedQuestionId": "v5-3",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u5-4",
+    "unitIds": [
+      "u5"
+    ],
+    "en": "island",
+    "vi": "hòn đảo",
+    "pos": "n",
+    "ipa": "/ˈaɪlənd/",
+    "exampleEn": "Visitors can take a boat trip to see the islands.",
+    "exampleVi": "Du khách có thể đi thuyền để ngắm các hòn đảo.",
+    "linkedQuestionId": "v5-4",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u5-5",
+    "unitIds": [
+      "u5"
+    ],
+    "en": "forest",
+    "vi": "rừng",
+    "pos": "n",
+    "ipa": "/ˈfɒrɪst/",
+    "exampleEn": "There is a forest inside Son Doong Cave.",
+    "exampleVi": "Có một khu rừng bên trong hang Sơn Đoòng.",
+    "linkedQuestionId": "v5-5",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u5-6",
+    "unitIds": [
+      "u5"
+    ],
+    "en": "desert",
+    "vi": "sa mạc",
+    "pos": "n",
+    "ipa": "/ˈdezət/",
+    "exampleEn": "It is very hot and dry in a desert.",
+    "exampleVi": "Ở sa mạc rất nóng và khô.",
+    "linkedQuestionId": "v5-6",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u5-7",
+    "unitIds": [
+      "u5"
+    ],
+    "en": "compass",
+    "vi": "la bàn",
+    "pos": "n",
+    "ipa": "/ˈkʌmpəs/",
+    "exampleEn": "We use a compass to find the right direction.",
+    "exampleVi": "Chúng ta dùng la bàn để tìm đúng phương hướng.",
+    "linkedQuestionId": "v5-7",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u5-8",
+    "unitIds": [
+      "u5"
+    ],
+    "en": "plaster",
+    "vi": "băng cá nhân",
+    "pos": "n",
+    "ipa": "/ˈplɑːstə(r)/",
+    "exampleEn": "Take some plasters on your camping trip.",
+    "exampleVi": "Hãy mang theo vài miếng băng cá nhân khi đi cắm trại.",
+    "linkedQuestionId": "v5-8",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u5-9",
+    "unitIds": [
+      "u5"
+    ],
+    "en": "torch",
+    "vi": "đèn pin",
+    "pos": "n",
+    "ipa": "/tɔːtʃ/",
+    "exampleEn": "You should bring a torch to explore the caves.",
+    "exampleVi": "Em nên mang đèn pin khi khám phá hang động.",
+    "linkedQuestionId": "v5-9",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u5-10",
+    "unitIds": [
+      "u5"
+    ],
+    "en": "sun cream",
+    "vi": "kem chống nắng",
+    "pos": "n",
+    "ipa": "/ˈsʌn kriːm/",
+    "exampleEn": "Please bring a hat and some sun cream.",
+    "exampleVi": "Vui lòng mang theo mũ và một ít kem chống nắng.",
+    "linkedQuestionId": "v5-10",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u5-11",
+    "unitIds": [
+      "u5"
+    ],
+    "en": "sleeping bag",
+    "vi": "túi ngủ",
+    "pos": "n",
+    "ipa": "/ˈsliːpɪŋ bæɡ/",
+    "exampleEn": "He puts a sleeping bag in his backpack.",
+    "exampleVi": "Cậu ấy bỏ túi ngủ vào ba lô.",
+    "linkedQuestionId": "v5-11",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u5-12",
+    "unitIds": [
+      "u5"
+    ],
+    "en": "tour guide",
+    "vi": "hướng dẫn viên",
+    "pos": "n",
+    "ipa": "/ˈtʊə ɡaɪd/",
+    "exampleEn": "Visitors must stay with the tour guide.",
+    "exampleVi": "Du khách phải đi cùng hướng dẫn viên.",
+    "linkedQuestionId": "v5-12",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u6-1",
+    "unitIds": [
+      "u6"
+    ],
+    "en": "peach blossom",
+    "vi": "hoa đào",
+    "pos": "n",
+    "ipa": "/ˈpiːtʃ blɒsəm/",
+    "exampleEn": "My father buys a peach blossom tree before Tet.",
+    "exampleVi": "Bố em mua một cây hoa đào trước Tết.",
+    "linkedQuestionId": "v6-1",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u6-2",
+    "unitIds": [
+      "u6"
+    ],
+    "en": "kumquat tree",
+    "vi": "cây quất",
+    "pos": "n",
+    "ipa": "/ˈkʌmkwɒt triː/",
+    "exampleEn": "People buy kumquat trees to decorate their houses.",
+    "exampleVi": "Mọi người mua cây quất để trang trí nhà.",
+    "linkedQuestionId": "v6-2",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u6-3",
+    "unitIds": [
+      "u6"
+    ],
+    "en": "lucky money",
+    "vi": "tiền lì xì",
+    "pos": "n",
+    "ipa": "/ˈlʌki ˈmʌni/",
+    "exampleEn": "Children receive lucky money in red envelopes.",
+    "exampleVi": "Trẻ em nhận tiền lì xì trong phong bao đỏ.",
+    "linkedQuestionId": "v6-3",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u6-4",
+    "unitIds": [
+      "u6"
+    ],
+    "en": "red envelope",
+    "vi": "phong bao đỏ",
+    "pos": "n",
+    "ipa": "/red ˈenvələʊp/",
+    "exampleEn": "Lucky money is in red envelopes.",
+    "exampleVi": "Tiền lì xì được để trong phong bao đỏ.",
+    "linkedQuestionId": "v6-4",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u6-5",
+    "unitIds": [
+      "u6"
+    ],
+    "en": "fireworks",
+    "vi": "pháo hoa",
+    "pos": "n",
+    "ipa": "/ˈfaɪəwɜːks/",
+    "exampleEn": "We are watching fireworks on New Year’s Eve.",
+    "exampleVi": "Chúng em sẽ xem pháo hoa vào đêm giao thừa.",
+    "linkedQuestionId": "v6-5",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u6-6",
+    "unitIds": [
+      "u6"
+    ],
+    "en": "decorate",
+    "vi": "trang trí",
+    "pos": "v",
+    "ipa": "/ˈdekəreɪt/",
+    "exampleEn": "Before Tet, people clean and decorate their houses.",
+    "exampleVi": "Trước Tết, mọi người dọn dẹp và trang trí nhà cửa.",
+    "linkedQuestionId": "v6-6",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u6-7",
+    "unitIds": [
+      "u6"
+    ],
+    "en": "relatives",
+    "vi": "họ hàng",
+    "pos": "n",
+    "ipa": "/ˈrelətɪvz/",
+    "exampleEn": "We visit our relatives at Tet.",
+    "exampleVi": "Chúng em thăm họ hàng vào dịp Tết.",
+    "linkedQuestionId": "v6-7",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u6-8",
+    "unitIds": [
+      "u6"
+    ],
+    "en": "grandparents",
+    "vi": "ông bà",
+    "pos": "n",
+    "ipa": "/ˈɡrænpeərənts/",
+    "exampleEn": "We are visiting our grandparents next Sunday.",
+    "exampleVi": "Chúng em sẽ thăm ông bà vào Chủ nhật tới.",
+    "linkedQuestionId": "v6-8",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u6-9",
+    "unitIds": [
+      "u6"
+    ],
+    "en": "pagoda",
+    "vi": "chùa",
+    "pos": "n",
+    "ipa": "/pəˈɡəʊdə/",
+    "exampleEn": "On the first day of Tet, my family goes to the pagoda.",
+    "exampleVi": "Vào mùng Một Tết, gia đình em đi chùa.",
+    "linkedQuestionId": "v6-9",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u6-10",
+    "unitIds": [
+      "u6"
+    ],
+    "en": "New Year’s Eve",
+    "vi": "đêm giao thừa",
+    "pos": "n",
+    "ipa": "/ˌnjuː jɪəz ˈiːv/",
+    "exampleEn": "We watch fireworks on New Year’s Eve.",
+    "exampleVi": "Chúng em xem pháo hoa vào đêm giao thừa.",
+    "linkedQuestionId": "v6-10",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  },
+  {
+    "id": "w-u6-11",
+    "unitIds": [
+      "u6"
+    ],
+    "en": "good luck",
+    "vi": "may mắn",
+    "pos": "n",
+    "ipa": "/ɡʊd lʌk/",
+    "exampleEn": "Tet wishes bring good luck and happiness.",
+    "exampleVi": "Lời chúc Tết mang lại may mắn và hạnh phúc.",
+    "linkedQuestionId": "v6-11",
+    "status": "reviewed",
+    "origin": "vocab-supplement-v1"
+  }
+]

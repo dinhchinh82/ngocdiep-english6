@@ -1,0 +1,152 @@
+[
+  {
+    "id": "pending-e15-3",
+    "sourceId": "school",
+    "exercise": 15,
+    "sourceNumber": 3,
+    "skill": "reading",
+    "prompt": "What does Sign 3 mean?",
+    "status": "needs_source",
+    "examEligible": false,
+    "reason": "Ảnh biển báo gốc quá mờ trong bản scan đề cương, không đủ căn cứ để chấm điểm.",
+    "provenance": {
+      "origin": "school-outline-typed",
+      "locator": "Ex.15 Q3"
+    }
+  },
+  {
+    "id": "pending-e17-1",
+    "sourceId": "school",
+    "exercise": 17,
+    "sourceNumber": 1,
+    "skill": "listening",
+    "prompt": "Mi's dad usually buys before Tet?",
+    "status": "needs_source",
+    "examEligible": false,
+    "reason": "Đề cương nhà trường không kèm audio hoặc transcript cho Ex.17 (Mi talking about Tet).",
+    "provenance": {
+      "origin": "school-outline-typed",
+      "locator": "Ex.17 Q1"
+    }
+  },
+  {
+    "id": "pending-e17-2",
+    "sourceId": "school",
+    "exercise": 17,
+    "sourceNumber": 2,
+    "skill": "listening",
+    "prompt": "Who makes banh chung with Mi's mum?",
+    "status": "needs_source",
+    "examEligible": false,
+    "reason": "Đề cương nhà trường không kèm audio hoặc transcript cho Ex.17 (Mi talking about Tet).",
+    "provenance": {
+      "origin": "school-outline-typed",
+      "locator": "Ex.17 Q2"
+    }
+  },
+  {
+    "id": "pending-e17-3",
+    "sourceId": "school",
+    "exercise": 17,
+    "sourceNumber": 3,
+    "skill": "listening",
+    "prompt": "Where does Mi's family go on the second day of Tet?",
+    "status": "needs_source",
+    "examEligible": false,
+    "reason": "Đề cương nhà trường không kèm audio hoặc transcript cho Ex.17 (Mi talking about Tet).",
+    "provenance": {
+      "origin": "school-outline-typed",
+      "locator": "Ex.17 Q3"
+    }
+  },
+  {
+    "id": "pending-e17-4",
+    "sourceId": "school",
+    "exercise": 17,
+    "sourceNumber": 4,
+    "skill": "listening",
+    "prompt": "What is Mi's family doing on New Year's Eve this year?",
+    "status": "needs_source",
+    "examEligible": false,
+    "reason": "Đề cương nhà trường không kèm audio hoặc transcript cho Ex.17 (Mi talking about Tet).",
+    "provenance": {
+      "origin": "school-outline-typed",
+      "locator": "Ex.17 Q4"
+    }
+  },
+  {
+    "id": "pending-e18-1",
+    "sourceId": "school",
+    "exercise": 18,
+    "sourceNumber": 1,
+    "skill": "listening",
+    "prompt": "Duy's school has a computer room.",
+    "status": "needs_source",
+    "examEligible": false,
+    "reason": "Đề cương nhà trường không kèm audio hoặc transcript cho Ex.18 (Duy talking about his new school).",
+    "provenance": {
+      "origin": "school-outline-typed",
+      "locator": "Ex.18 Q1"
+    }
+  },
+  {
+    "id": "pending-e18-2",
+    "sourceId": "school",
+    "exercise": 18,
+    "sourceNumber": 2,
+    "skill": "listening",
+    "prompt": "Duy goes to school by bus.",
+    "status": "needs_source",
+    "examEligible": false,
+    "reason": "Đề cương nhà trường không kèm audio hoặc transcript cho Ex.18 (Duy talking about his new school).",
+    "provenance": {
+      "origin": "school-outline-typed",
+      "locator": "Ex.18 Q2"
+    }
+  },
+  {
+    "id": "pending-e18-3",
+    "sourceId": "school",
+    "exercise": 18,
+    "sourceNumber": 3,
+    "skill": "listening",
+    "prompt": "Classes finish at 11:30.",
+    "status": "needs_source",
+    "examEligible": false,
+    "reason": "Đề cương nhà trường không kèm audio hoặc transcript cho Ex.18 (Duy talking about his new school).",
+    "provenance": {
+      "origin": "school-outline-typed",
+      "locator": "Ex.18 Q3"
+    }
+  },
+  {
+    "id": "pending-e18-4",
+    "sourceId": "school",
+    "exercise": 18,
+    "sourceNumber": 4,
+    "skill": "listening",
+    "prompt": "Duy's favourite subject is History.",
+    "status": "needs_source",
+    "examEligible": false,
+    "reason": "Đề cương nhà trường không kèm audio hoặc transcript cho Ex.18 (Duy talking about his new school).",
+    "provenance": {
+      "origin": "school-outline-typed",
+      "locator": "Ex.18 Q4"
+    }
+  },
+  {
+    "id": "pending-e18-5",
+    "sourceId": "school",
+    "exercise": 18,
+    "sourceNumber": 5,
+    "skill": "listening",
+    "prompt": "Duy does judo on Fridays.",
+    "status": "needs_source",
+    "examEligible": false,
+    "reason": "Đề cương nhà trường không kèm audio hoặc transcript cho Ex.18 (Duy talking about his new school).",
+    "provenance": {
+      "origin": "school-outline-typed",
+      "locator": "Ex.18 Q5"
+    }
+  }
+]

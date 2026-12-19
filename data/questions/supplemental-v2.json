@@ -1,0 +1,1215 @@
+[
+  {
+    "id": "v2-wr-1",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 1,
+    "skill": "writing",
+    "kind": "reorder",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "daily-routines"
+    ],
+    "grammarIds": [
+      "g1",
+      "g2"
+    ],
+    "difficulty": "basic",
+    "prompt": "Sắp xếp các từ thành câu hoàn chỉnh:",
+    "tokens": [
+      {
+        "id": "t1",
+        "text": "often"
+      },
+      {
+        "id": "t2",
+        "text": "after school."
+      },
+      {
+        "id": "t3",
+        "text": "plays badminton"
+      },
+      {
+        "id": "t4",
+        "text": "My sister"
+      }
+    ],
+    "answerSpec": {
+      "type": "sequence",
+      "acceptedSequences": [
+        [
+          "t4",
+          "t1",
+          "t3",
+          "t2"
+        ]
+      ]
+    },
+    "explanationVi": "Trạng từ tần suất \"often\" đứng trước động từ thường \"plays\". Câu đúng: My sister often plays badminton after school.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-supplement-from-handbook",
+      "locator": "Ex.20 Q2 / PDF 01",
+      "note": "Bài tập sắp xếp từ bổ sung V2."
+    }
+  },
+  {
+    "id": "v2-wr-2",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 2,
+    "skill": "writing",
+    "kind": "reorder",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ],
+    "grammarIds": [
+      "g6"
+    ],
+    "difficulty": "basic",
+    "prompt": "Sắp xếp các từ thành câu so sánh hơn:",
+    "tokens": [
+      {
+        "id": "t1",
+        "text": "than"
+      },
+      {
+        "id": "t2",
+        "text": "Hue."
+      },
+      {
+        "id": "t3",
+        "text": "is bigger"
+      },
+      {
+        "id": "t4",
+        "text": "Ha Noi"
+      }
+    ],
+    "answerSpec": {
+      "type": "sequence",
+      "acceptedSequences": [
+        [
+          "t4",
+          "t3",
+          "t1",
+          "t2"
+        ]
+      ]
+    },
+    "explanationVi": "Cấu trúc so sánh hơn với tính từ ngắn: S + be + adj-er + than + ... Câu đúng: Ha Noi is bigger than Hue.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-supplement-from-handbook",
+      "locator": "PDF 01 Grammar 6",
+      "note": "Bài tập sắp xếp từ bổ sung V2."
+    }
+  },
+  {
+    "id": "v2-wr-3",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 3,
+    "skill": "writing",
+    "kind": "reorder",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "tet"
+    ],
+    "grammarIds": [
+      "g9"
+    ],
+    "difficulty": "basic",
+    "prompt": "Sắp xếp các từ thành câu khuyên bảo dịp Tết:",
+    "tokens": [
+      {
+        "id": "t1",
+        "text": "at Tet."
+      },
+      {
+        "id": "t2",
+        "text": "your grandparents"
+      },
+      {
+        "id": "t3",
+        "text": "should visit"
+      },
+      {
+        "id": "t4",
+        "text": "You"
+      }
+    ],
+    "answerSpec": {
+      "type": "sequence",
+      "acceptedSequences": [
+        [
+          "t4",
+          "t3",
+          "t2",
+          "t1"
+        ]
+      ]
+    },
+    "explanationVi": "Sau should dùng động từ nguyên mẫu: You should visit your grandparents at Tet.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-supplement-from-handbook",
+      "locator": "PDF 01 Grammar 9",
+      "note": "Bài tập sắp xếp từ bổ sung V2."
+    }
+  },
+  {
+    "id": "v2-wr-4",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 4,
+    "skill": "writing",
+    "kind": "reorder",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel"
+    ],
+    "grammarIds": [
+      "g8"
+    ],
+    "difficulty": "basic",
+    "prompt": "Sắp xếp các từ thành câu nội quy:",
+    "tokens": [
+      {
+        "id": "t1",
+        "text": "in the caves."
+      },
+      {
+        "id": "t2",
+        "text": "leave rubbish"
+      },
+      {
+        "id": "t3",
+        "text": "mustn’t"
+      },
+      {
+        "id": "t4",
+        "text": "Visitors"
+      }
+    ],
+    "answerSpec": {
+      "type": "sequence",
+      "acceptedSequences": [
+        [
+          "t4",
+          "t3",
+          "t2",
+          "t1"
+        ]
+      ]
+    },
+    "explanationVi": "mustn’t + V nguyên mẫu diễn đạt điều bị cấm: Visitors mustn’t leave rubbish in the caves.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-supplement-from-handbook",
+      "locator": "PDF 01 Grammar 8",
+      "note": "Bài tập sắp xếp từ bổ sung V2."
+    }
+  },
+  {
+    "id": "v2-wr-5",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 5,
+    "skill": "writing",
+    "kind": "reorder",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [
+      "g4"
+    ],
+    "difficulty": "basic",
+    "prompt": "Sắp xếp các từ thành câu mô tả vị trí:",
+    "tokens": [
+      {
+        "id": "t1",
+        "text": "and the TV cabinet."
+      },
+      {
+        "id": "t2",
+        "text": "between"
+      },
+      {
+        "id": "t3",
+        "text": "is"
+      },
+      {
+        "id": "t4",
+        "text": "the sofa"
+      },
+      {
+        "id": "t5",
+        "text": "The cat"
+      }
+    ],
+    "answerSpec": {
+      "type": "sequence",
+      "acceptedSequences": [
+        [
+          "t5",
+          "t3",
+          "t2",
+          "t4",
+          "t1"
+        ]
+      ]
+    },
+    "explanationVi": "Cấu trúc between A and B: The cat is between the sofa and the TV cabinet.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-supplement-from-handbook",
+      "locator": "PDF 01 Grammar 4",
+      "note": "Bài tập sắp xếp từ bổ sung V2."
+    }
+  },
+  {
+    "id": "v2-wr-6",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 6,
+    "skill": "writing",
+    "kind": "reorder",
+    "unitIds": [
+      "u3"
+    ],
+    "topicIds": [
+      "friends"
+    ],
+    "grammarIds": [
+      "g5"
+    ],
+    "difficulty": "standard",
+    "prompt": "Sắp xếp các từ thành câu kế hoạch tương lai:",
+    "tokens": [
+      {
+        "id": "t1",
+        "text": "next Sunday."
+      },
+      {
+        "id": "t2",
+        "text": "our grandparents"
+      },
+      {
+        "id": "t3",
+        "text": "are visiting"
+      },
+      {
+        "id": "t4",
+        "text": "We"
+      }
+    ],
+    "answerSpec": {
+      "type": "sequence",
+      "acceptedSequences": [
+        [
+          "t4",
+          "t3",
+          "t2",
+          "t1"
+        ]
+      ]
+    },
+    "explanationVi": "Hiện tại tiếp diễn cho kế hoạch đã sắp xếp: We are visiting our grandparents next Sunday.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-supplement-from-handbook",
+      "locator": "PDF 01 Grammar 5",
+      "note": "Bài tập sắp xếp từ bổ sung V2."
+    }
+  },
+  {
+    "id": "v2-wt-1",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 7,
+    "skill": "writing",
+    "kind": "fill",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [
+      "g6"
+    ],
+    "difficulty": "standard",
+    "prompt": "Viết lại câu sao cho nghĩa không đổi:<br>My house is bigger than Lan’s house.<br>→ Lan’s house is _____",
+    "answerSpec": {
+      "type": "text",
+      "normalization": "sentence-basic",
+      "accepted": [
+        "smaller than my house",
+        "smaller than mine"
+      ]
+    },
+    "explanationVi": "Đảo ngược so sánh hơn: bigger → smaller. Đáp án: Lan’s house is smaller than my house.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-supplement-from-handbook",
+      "locator": "Ex.19 Q1",
+      "note": "Gõ câu ngắn chấm tự động theo tập đáp án chấp nhận."
+    }
+  },
+  {
+    "id": "v2-wt-2",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 8,
+    "skill": "writing",
+    "kind": "fill",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "school"
+    ],
+    "grammarIds": [
+      "g3"
+    ],
+    "difficulty": "basic",
+    "prompt": "Viết lại câu dùng sở hữu cách:<br>This pencil case belongs to Mai.<br>→ This is _____",
+    "answerSpec": {
+      "type": "text",
+      "normalization": "sentence-basic",
+      "accepted": [
+        "mai's pencil case"
+      ]
+    },
+    "explanationVi": "belong to Mai = Mai’s pencil case (sở hữu cách số ít thêm ’s).",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-supplement-from-handbook",
+      "locator": "Ex.19 Q3",
+      "note": "Gõ câu ngắn bổ sung V2."
+    }
+  },
+  {
+    "id": "v2-wt-3",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 9,
+    "skill": "writing",
+    "kind": "fill",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "signs",
+      "school"
+    ],
+    "grammarIds": [
+      "g8"
+    ],
+    "difficulty": "standard",
+    "prompt": "Viết lại câu dùng <b>mustn’t</b>:<br>Don’t make a noise in the library.<br>→ You _____",
+    "answerSpec": {
+      "type": "text",
+      "normalization": "sentence-basic",
+      "accepted": [
+        "mustn't make a noise in the library",
+        "must not make a noise in the library"
+      ]
+    },
+    "explanationVi": "Don’t... = You mustn’t... + V nguyên mẫu.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-supplement-from-handbook",
+      "locator": "Ex.19 Q2",
+      "note": "Gõ câu ngắn bổ sung V2."
+    }
+  },
+  {
+    "id": "v2-wt-4",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 10,
+    "skill": "writing",
+    "kind": "fill",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "tet"
+    ],
+    "grammarIds": [
+      "g9"
+    ],
+    "difficulty": "standard",
+    "prompt": "Viết lại câu dùng <b>should</b>:<br>It’s a good idea to visit your grandparents at Tet.<br>→ You _____",
+    "answerSpec": {
+      "type": "text",
+      "normalization": "sentence-basic",
+      "accepted": [
+        "should visit your grandparents at tet"
+      ]
+    },
+    "explanationVi": "It’s a good idea to... = You should + V nguyên mẫu.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-supplement-from-handbook",
+      "locator": "Ex.19 Q4",
+      "note": "Gõ câu ngắn bổ sung V2."
+    }
+  },
+  {
+    "id": "v2-wt-5",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 11,
+    "skill": "writing",
+    "kind": "fill",
+    "unitIds": [
+      "u1",
+      "u2"
+    ],
+    "topicIds": [
+      "school"
+    ],
+    "grammarIds": [
+      "g7"
+    ],
+    "subtopicIds": [
+      "there-is-are",
+      "have-has"
+    ],
+    "difficulty": "standard",
+    "prompt": "Viết lại câu bắt đầu bằng <b>There</b>:<br>My school has a big library.<br>→ _____",
+    "answerSpec": {
+      "type": "text",
+      "normalization": "sentence-basic",
+      "accepted": [
+        "there is a big library in my school",
+        "there's a big library in my school"
+      ]
+    },
+    "explanationVi": "a big library là số ít → dùng There is a big library in my school.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-supplement-from-handbook",
+      "locator": "Ex.19 Q6",
+      "note": "Gõ câu ngắn bổ sung V2."
+    }
+  },
+  {
+    "id": "v2-wt-6",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 12,
+    "skill": "writing",
+    "kind": "fill",
+    "unitIds": [
+      "u5",
+      "u6"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [
+      "g7",
+      "g10"
+    ],
+    "subtopicIds": [
+      "there-is-are"
+    ],
+    "difficulty": "standard",
+    "prompt": "Tạo câu đầy đủ từ gợi ý:<br>There / not / any / milk / fridge.",
+    "answerSpec": {
+      "type": "text",
+      "normalization": "sentence-basic",
+      "accepted": [
+        "there isn't any milk in the fridge",
+        "there is not any milk in the fridge"
+      ]
+    },
+    "explanationVi": "milk không đếm được → dùng There isn’t any milk in the fridge.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-supplement-from-handbook",
+      "locator": "Ex.20 Q3",
+      "note": "Gõ câu ngắn bổ sung V2."
+    }
+  },
+  {
+    "id": "v2-wo-1",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 13,
+    "skill": "writing",
+    "kind": "self_assess",
+    "unitIds": [
+      "u3"
+    ],
+    "topicIds": [
+      "friends"
+    ],
+    "grammarIds": [
+      "g1",
+      "g2"
+    ],
+    "difficulty": "standard",
+    "prompt": "Tự viết đoạn ngắn (4–6 câu) về người bạn thân của em (<i>My best friend</i>). Bài viết mở không chấm tự động.",
+    "answerSpec": {
+      "type": "self-assessment",
+      "checklist": [
+        "Có tên, tuổi và ngoại hình của bạn (dùng has/is)",
+        "Có ít nhất 2 tính từ chỉ tính cách (helpful, funny, clever...)",
+        "Có hoạt động thường làm cùng nhau (trạng từ tần suất)",
+        "Có lý do vì sao em thích bạn"
+      ]
+    },
+    "modelAnswer": "My best friend is Mai. She is twelve years old. She is tall and has long black hair. She is friendly and helpful. We often do our homework together and play badminton after school. I like her because she always helps me when I have a problem.",
+    "explanationVi": "Tự kiểm tra bài viết theo rubric và đối chiếu bài mẫu (PDF 01). Không cộng vào điểm thi tự động.",
+    "maxPoints": 0,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-supplement-from-handbook",
+      "locator": "PDF 01 Speaking/Writing 1",
+      "note": "Tự đánh giá theo rubric."
+    }
+  },
+  {
+    "id": "v2-wo-2",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 14,
+    "skill": "writing",
+    "kind": "self_assess",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ],
+    "grammarIds": [
+      "g6",
+      "g7"
+    ],
+    "difficulty": "standard",
+    "prompt": "Tự viết đoạn ngắn (4–6 câu) giới thiệu khu phố của em (<i>My neighbourhood</i>). Bài viết mở không chấm tự động.",
+    "answerSpec": {
+      "type": "self-assessment",
+      "checklist": [
+        "Giới thiệu nơi em sống",
+        "Dùng there is / there are để kể 2–3 địa điểm quanh nhà",
+        "Nêu điều em thích / chưa thích (peaceful, noisy, crowded...)",
+        "Có câu so sánh hơn hoặc cảm nhận chung"
+      ]
+    },
+    "modelAnswer": "I live in a neighbourhood in Ha Noi. There is a park, a market and a school near my house. I like the park because it is peaceful. I often go for a walk there with my family. My street is sometimes noisy because there are many cars, but I really like my neighbourhood.",
+    "explanationVi": "Tự kiểm tra bài viết theo rubric và đối chiếu bài mẫu (PDF 01). Không cộng vào điểm thi tự động.",
+    "maxPoints": 0,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-supplement-from-handbook",
+      "locator": "PDF 01 Speaking/Writing 2",
+      "note": "Tự đánh giá theo rubric."
+    }
+  },
+  {
+    "id": "v2-wo-3",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 15,
+    "skill": "writing",
+    "kind": "self_assess",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "tet"
+    ],
+    "grammarIds": [
+      "g9"
+    ],
+    "difficulty": "standard",
+    "prompt": "Tự viết đoạn ngắn (4–6 câu) về ngày Tết của em (<i>My Tet holiday</i>). Bài viết mở không chấm tự động.",
+    "answerSpec": {
+      "type": "self-assessment",
+      "checklist": [
+        "Kể việc gia đình làm trước Tết (clean, decorate, peach blossom...)",
+        "Kể việc em làm trong Tết (visit grandparents, lucky money...)",
+        "Có ít nhất 1 câu dùng should và 1 câu dùng shouldn’t",
+        "Có câu kết bày tỏ cảm xúc"
+      ]
+    },
+    "modelAnswer": "Tet is my favourite holiday. Before Tet, my family cleans and decorates our house. We buy peach blossoms and make banh chung. At Tet, I wear new clothes, visit my grandparents and get lucky money. We should wish everyone good health. We shouldn’t say bad words. I love Tet because my family spends time together.",
+    "explanationVi": "Tự kiểm tra bài viết theo rubric và đối chiếu bài mẫu (PDF 01). Không cộng vào điểm thi tự động.",
+    "maxPoints": 0,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-supplement-from-handbook",
+      "locator": "PDF 01 Speaking/Writing 3",
+      "note": "Tự đánh giá theo rubric."
+    }
+  },
+  {
+    "id": "v2-gf-1",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 16,
+    "skill": "grammar",
+    "kind": "fill",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "daily-routines"
+    ],
+    "grammarIds": [
+      "g1"
+    ],
+    "difficulty": "basic",
+    "prompt": "Chia động từ ở thì hiện tại đơn:<br>My brother _____ (play) football every day.",
+    "answerSpec": {
+      "type": "text",
+      "normalization": "casefold-trim",
+      "accepted": [
+        "plays"
+      ]
+    },
+    "explanationVi": "Chủ ngữ ngôi thứ ba số ít \"My brother\" + \"every day\" → plays.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-supplement-from-handbook",
+      "locator": "PDF 01 Grammar 1",
+      "note": "Luyện điền dạng đúng V2."
+    }
+  },
+  {
+    "id": "v2-gf-2",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 17,
+    "skill": "grammar",
+    "kind": "fill",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "school",
+      "daily-routines"
+    ],
+    "grammarIds": [
+      "g2"
+    ],
+    "difficulty": "basic",
+    "prompt": "Điền 2 từ đúng thứ tự (be + never):<br>He _____ late for school.",
+    "answerSpec": {
+      "type": "text",
+      "normalization": "casefold-trim",
+      "accepted": [
+        "is never"
+      ]
+    },
+    "explanationVi": "Trạng từ tần suất đứng SAU động từ to be: He is never late for school.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-supplement-from-handbook",
+      "locator": "PDF 01 Grammar 2",
+      "note": "Luyện điền dạng đúng V2."
+    }
+  },
+  {
+    "id": "v2-gf-3",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 18,
+    "skill": "grammar",
+    "kind": "fill",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "school"
+    ],
+    "grammarIds": [
+      "g3"
+    ],
+    "difficulty": "basic",
+    "prompt": "Điền dạng sở hữu cách của từ <b>Mai</b>:<br>This is _____ pencil case.",
+    "answerSpec": {
+      "type": "text",
+      "normalization": "sentence-basic",
+      "accepted": [
+        "mai's"
+      ]
+    },
+    "explanationVi": "Sở hữu cách của 1 người thêm ’s → Mai’s.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-supplement-from-handbook",
+      "locator": "PDF 01 Grammar 3",
+      "note": "Luyện điền dạng đúng V2."
+    }
+  },
+  {
+    "id": "v2-gf-4",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 19,
+    "skill": "grammar",
+    "kind": "fill",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "grammarIds": [
+      "g4"
+    ],
+    "difficulty": "basic",
+    "prompt": "Điền giới từ chỉ vị trí thích hợp:<br>The picture is _____ the wall.",
+    "answerSpec": {
+      "type": "text",
+      "normalization": "casefold-trim",
+      "accepted": [
+        "on"
+      ]
+    },
+    "explanationVi": "Ở trên bề mặt tường dùng giới từ \"on\".",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-supplement-from-handbook",
+      "locator": "PDF 01 Grammar 4",
+      "note": "Luyện điền dạng đúng V2."
+    }
+  },
+  {
+    "id": "v2-gf-5",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 20,
+    "skill": "grammar",
+    "kind": "fill",
+    "unitIds": [
+      "u3"
+    ],
+    "topicIds": [
+      "daily-routines"
+    ],
+    "grammarIds": [
+      "g5"
+    ],
+    "difficulty": "basic",
+    "prompt": "Chia động từ ở thì hiện tại tiếp diễn:<br>Look! Mai _____ (ride) her bike.",
+    "answerSpec": {
+      "type": "text",
+      "normalization": "casefold-trim",
+      "accepted": [
+        "is riding",
+        "'s riding"
+      ]
+    },
+    "explanationVi": "Dấu hiệu \"Look!\" → thì hiện tại tiếp diễn. Bỏ e trước khi thêm -ing: is riding.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-supplement-from-handbook",
+      "locator": "PDF 01 Grammar 5",
+      "note": "Luyện điền dạng đúng V2."
+    }
+  },
+  {
+    "id": "v2-gf-6",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 21,
+    "skill": "grammar",
+    "kind": "fill",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ],
+    "grammarIds": [
+      "g6"
+    ],
+    "difficulty": "basic",
+    "prompt": "Điền dạng so sánh hơn của tính từ <b>noisy</b>:<br>The city is _____ than the countryside.",
+    "answerSpec": {
+      "type": "text",
+      "normalization": "casefold-trim",
+      "accepted": [
+        "noisier"
+      ]
+    },
+    "explanationVi": "Tính từ 2 âm tiết tận cùng -y đổi y → ier: noisier.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-supplement-from-handbook",
+      "locator": "PDF 01 Grammar 6",
+      "note": "Luyện điền dạng đúng V2."
+    }
+  },
+  {
+    "id": "v2-gf-7",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 22,
+    "skill": "grammar",
+    "kind": "fill",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "daily-routines"
+    ],
+    "grammarIds": [
+      "g7"
+    ],
+    "difficulty": "basic",
+    "prompt": "Điền <b>many</b> hoặc <b>much</b>:<br>How _____ milk is there in the fridge?",
+    "answerSpec": {
+      "type": "text",
+      "normalization": "casefold-trim",
+      "accepted": [
+        "much"
+      ]
+    },
+    "explanationVi": "milk là danh từ không đếm được → dùng How much.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-supplement-from-handbook",
+      "locator": "PDF 01 Grammar 7",
+      "note": "Luyện điền dạng đúng V2."
+    }
+  },
+  {
+    "id": "v2-gf-8",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 23,
+    "skill": "grammar",
+    "kind": "fill",
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel"
+    ],
+    "grammarIds": [
+      "g8"
+    ],
+    "difficulty": "basic",
+    "prompt": "Điền <b>must</b> hoặc <b>mustn’t</b>:<br>You _____ swim here. It is very dangerous.",
+    "answerSpec": {
+      "type": "text",
+      "normalization": "sentence-basic",
+      "accepted": [
+        "mustn't",
+        "must not"
+      ]
+    },
+    "explanationVi": "Nguy hiểm → cấm bơi: mustn’t.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-supplement-from-handbook",
+      "locator": "PDF 01 Grammar 8",
+      "note": "Luyện điền dạng đúng V2."
+    }
+  },
+  {
+    "id": "v2-gf-9",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 24,
+    "skill": "grammar",
+    "kind": "fill",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "tet"
+    ],
+    "grammarIds": [
+      "g9"
+    ],
+    "difficulty": "basic",
+    "prompt": "Điền <b>should</b> hoặc <b>shouldn’t</b>:<br>You _____ visit your grandparents at Tet.",
+    "answerSpec": {
+      "type": "text",
+      "normalization": "casefold-trim",
+      "accepted": [
+        "should"
+      ]
+    },
+    "explanationVi": "Việc nên làm vào dịp Tết → should.",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-supplement-from-handbook",
+      "locator": "PDF 01 Grammar 9",
+      "note": "Luyện điền dạng đúng V2."
+    }
+  },
+  {
+    "id": "v2-gf-10",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 25,
+    "skill": "grammar",
+    "kind": "fill",
+    "unitIds": [
+      "u6",
+      "u5"
+    ],
+    "topicIds": [
+      "daily-routines"
+    ],
+    "grammarIds": [
+      "g10"
+    ],
+    "difficulty": "basic",
+    "prompt": "Điền <b>some</b> hoặc <b>any</b>:<br>Can I have _____ water, please?",
+    "answerSpec": {
+      "type": "text",
+      "normalization": "casefold-trim",
+      "accepted": [
+        "some"
+      ]
+    },
+    "explanationVi": "Trong lời mời hoặc yêu cầu lịch sự, ta dùng \"some\".",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "v2-supplement-from-handbook",
+      "locator": "PDF 01 Grammar 10",
+      "note": "Luyện điền dạng đúng V2."
+    }
+  },
+  {
+    "id": "v2-ld-1",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 26,
+    "skill": "listening",
+    "kind": "dictation",
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "tet"
+    ],
+    "difficulty": "standard",
+    "audioRef": "t1-1.mp3",
+    "transcript": "Hi, I’m Lan. Tet is my favourite holiday. Before Tet, my father usually buys a peach blossom tree. My grandmother helps my mother make banh chung. On the first day of Tet, my family goes to the pagoda. This year, we are watching fireworks near our home on New Year’s Eve. I’m very excited!",
+    "prompt": "Nghe đoạn ghi âm (Lan – Tết) và chép lại câu bắt đầu bằng <b>Before Tet</b>:",
+    "answerSpec": {
+      "type": "text",
+      "normalization": "sentence-basic",
+      "accepted": [
+        "before tet, my father usually buys a peach blossom tree",
+        "before tet my father usually buys a peach blossom tree"
+      ]
+    },
+    "explanationVi": "Nguyên văn trong transcript (PDF 04): “Before Tet, my father usually buys a peach blossom tree.” (Giọng đọc tổng hợp).",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "mock-test-1-dictation",
+      "locator": "PDF 04 Test 1 Audio 1",
+      "note": "Dictation dựa trên audio tổng hợp đề thử 1."
+    }
+  },
+  {
+    "id": "v2-ld-2",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 27,
+    "skill": "listening",
+    "kind": "dictation",
+    "unitIds": [
+      "u1"
+    ],
+    "topicIds": [
+      "school",
+      "daily-routines"
+    ],
+    "difficulty": "standard",
+    "audioRef": "t1-2.mp3",
+    "transcript": "Hello, I’m Minh. My new school is very big. It has a big library and a beautiful garden. I ride my bike to school every day. My classes start at seven and finish at eleven thirty. I like English best because my teacher is very friendly.",
+    "prompt": "Nghe đoạn ghi âm (Minh – Trường mới) và chép lại câu bắt đầu bằng <b>I ride</b>:",
+    "answerSpec": {
+      "type": "text",
+      "normalization": "sentence-basic",
+      "accepted": [
+        "i ride my bike to school every day"
+      ]
+    },
+    "explanationVi": "Nguyên văn trong transcript (PDF 04): “I ride my bike to school every day.” (Giọng đọc tổng hợp).",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "mock-test-1-dictation",
+      "locator": "PDF 04 Test 1 Audio 2",
+      "note": "Dictation dựa trên audio tổng hợp đề thử 1."
+    }
+  },
+  {
+    "id": "v2-ld-3",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 28,
+    "skill": "listening",
+    "kind": "dictation",
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ],
+    "difficulty": "standard",
+    "audioRef": "t2-1.mp3",
+    "transcript": "Hi, I’m Nam. Let me tell you about my house. My favourite room is my bedroom. There is a bookshelf next to my desk. I share this room with my older brother. I often read books there after school. It is a small room, but I love it.",
+    "prompt": "Nghe đoạn ghi âm (Nam – Ngôi nhà) và chép lại câu bắt đầu bằng <b>My favourite room</b>:",
+    "answerSpec": {
+      "type": "text",
+      "normalization": "sentence-basic",
+      "accepted": [
+        "my favourite room is my bedroom",
+        "my favorite room is my bedroom"
+      ]
+    },
+    "explanationVi": "Nguyên văn trong transcript (PDF 04): “My favourite room is my bedroom.” (Giọng đọc tổng hợp).",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "mock-test-2-dictation",
+      "locator": "PDF 04 Test 2 Audio 1",
+      "note": "Dictation dựa trên audio tổng hợp đề thử 2."
+    }
+  },
+  {
+    "id": "v2-ld-4",
+    "revision": 1,
+    "curriculumId": "english6-term1",
+    "sourceId": "v2-practice",
+    "sourceNumber": 29,
+    "skill": "listening",
+    "kind": "dictation",
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ],
+    "difficulty": "standard",
+    "audioRef": "t2-2.mp3",
+    "transcript": "My name is Mai. I live in a small town. There is a park next to my house and a market near my school. There isn’t a cinema in my neighbourhood. At weekends, my street is crowded and noisy. I like walking in the park with my mum because the park is very peaceful.",
+    "prompt": "Nghe đoạn ghi âm (Mai – Khu phố) và chép lại câu bắt đầu bằng <b>There isn’t</b>:",
+    "answerSpec": {
+      "type": "text",
+      "normalization": "sentence-basic",
+      "accepted": [
+        "there isn't a cinema in my neighbourhood",
+        "there is not a cinema in my neighbourhood",
+        "there isn't a cinema in my neighborhood"
+      ]
+    },
+    "explanationVi": "Nguyên văn trong transcript (PDF 04): “There isn’t a cinema in my neighbourhood.” (Giọng đọc tổng hợp).",
+    "maxPoints": 0.25,
+    "status": "reviewed",
+    "examEligible": false,
+    "provenance": {
+      "origin": "mock-test-2-dictation",
+      "locator": "PDF 04 Test 2 Audio 2",
+      "note": "Dictation dựa trên audio tổng hợp đề thử 2."
+    }
+  }
+]

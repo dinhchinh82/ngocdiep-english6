@@ -1,45 +1,59 @@
-# Chíp English 6 — Ôn thi cuối học kỳ I (2026–2027)
+# Chíp English 6 — V2 (Ôn thi học kỳ I · 2026–2027)
 
-Ứng dụng web tĩnh dùng HTML, CSS, JavaScript thuần. Không cần backend, API key, npm, database, hay dịch vụ bên ngoài. Tất cả dữ liệu câu hỏi, hình và 4 bài nghe MP3 được nhúng trong `index.html` (~1 MB). Có thể mở trực tiếp trên trình duyệt máy tính hoặc triển khai GitHub Pages.
+Ứng dụng web tĩnh học và ôn thi Tiếng Anh lớp 6 học kỳ I (Unit 1–6), chạy hoàn toàn bằng HTML, CSS và JavaScript ES Modules thuần. **Không cần backend, API key, database, npm hay chi phí vận hành.** Tương thích trực tiếp với GitHub Pages ở đường dẫn con `/ngocdiep-english6/`.
 
-## Triển khai GitHub Pages
+## Chạy trên máy cục bộ
 
-1. Tạo repository GitHub, ví dụ `chip-english-6` (Public để dùng Pages miễn phí với tài khoản cá nhân Free; kiểm tra quyền hiển thị trước khi đăng).
-2. Giải nén gói ZIP. Đưa `index.html`, `README.md` và `.nojekyll` lên thư mục gốc của nhánh `main` bằng Add file → Upload files hoặc Git.
-3. Vào **Settings → Pages**. Trong **Build and deployment**, chọn **Deploy from a branch**, chọn `main` và `/ (root)`, sau đó Save.
-4. Khi GitHub báo triển khai thành công, chọn Visit site. Địa chỉ dự kiến `https://<username>.github.io/chip-english-6/` (thay username và tên repo thực tế).
-5. Mở đường dẫn trên điện thoại/iPad. Trên Safari iOS, có thể dùng Share → Add to Home Screen để tạo lối tắt.
-
-Nếu dùng Git CLI với repository mới đã tạo:
+Do V2 dùng ES modules và `fetch('./data/...')`, hãy mở qua máy chủ tĩnh thay vì double-click trực tiếp `index.html`:
 
 ```bash
-cd chip-english-web
-git init -b main
-git add .
-git commit -m "Initial English 6 revision website"
-git remote add origin https://github.com/<username>/chip-english-6.git
-git push -u origin main
+python3 -m http.server 8000
 ```
 
-## Chức năng
+Sau đó truy cập `http://localhost:8000/`.
 
-- 275 câu: 123 câu chấm được từ bản đánh máy đề cương trường, 80 câu từ hai đề thử, 63 câu từ vựng thuộc 6 Unit, 9 câu ngữ pháp bổ sung.
-- Luyện theo dạng bài, Exercise, chủ điểm ngữ pháp, Unit từ vựng, nguồn và số câu; có giải thích ngay. Có thể ôn tất cả câu hoặc chọn 10/20/40 câu ngẫu nhiên (tối đa số câu sẵn có).
-- Thi thử 2 đề cố định và chế độ tổng hợp ngẫu nhiên theo từng phần từ 2 đề, 40 câu/60 phút, thang 10, mỗi câu 0,25 điểm. Không hiện đáp án trước khi nộp; đánh dấu câu cần xem lại, di chuyển giữa các câu, nộp tự động khi hết thời gian (nếu trang đang mở; nếu đã đóng thì xử lý khi mở lại).
-- 4 đoạn nghe MP3 tạo bằng giọng đọc tổng hợp tiếng Anh, dựa trên transcript đề thử; có thể phát lại. Giải thích và transcript hiển thị khi chữa bài.
-- Sổ tay kiến thức ngữ pháp, từ vựng, phát âm, 3 bài nói mẫu với đồng hồ luyện nói 60 giây.
-- Lưu bài đang làm, kết quả 100 lần nộp gần nhất, số câu đã làm, danh sách câu sai bằng localStorage. Có xuất JSON lịch sử. Không có đồng bộ nhiều máy hoặc tài khoản.
+> Bản V1 đơn tệp gốc vẫn được lưu nguyên vẹn tại `baseline/v1-index.html` và trên tag Git `v1-baseline`.
 
-## Nội dung và giới hạn
+## Triển khai miễn phí lên GitHub Pages
 
-Nguồn: bản đánh máy đề cương English 6 (trang 9–18) và 4 PDF bổ trợ đã tạo cho Chíp. Câu 3 Ex.15 bị mờ, Ex.17–18 không có audio chính thức nên bỏ khỏi ngân hàng chấm điểm. Ex.10 câu 6 chấp nhận is going và are going theo cách hiểu danh từ tập hợp. Những câu bị cắt trong bản scan đã được phục dựng như bản đánh máy trước đó. Đáp án là tham khảo, không phải đáp án chính thức của trường. Các câu bổ trợ và đề thử không phải đề chính thức. Speaking chỉ tự luyện, không chấm phát âm bằng AI.
+Repository đích: `https://github.com/dinhchinh82/ngocdiep-english6`  
+Địa chỉ dự kiến sau khi bật Pages: `https://dinhchinh82.github.io/ngocdiep-english6/`
 
-Nếu repo/site công khai, nội dung câu hỏi, đáp án và tên hiển thị Chíp có thể xem công khai. Đáp án nằm trong mã nguồn vì đây là ứng dụng tự luyện, không phải hệ thống thi bảo mật. Tiến độ chỉ nằm trên trình duyệt đang dùng, không gửi đến GitHub; xóa dữ liệu trình duyệt có thể mất tiến độ. Không đăng thông tin cá nhân khác vào repo.
+1. Tạo bản artifact tĩnh sạch (chỉ chứa `index.html`, `.nojekyll`, `README.md`, `src/`, `data/`, `assets/` — **không** kèm `references/` hay dữ liệu cá nhân):
+   ```bash
+   node scripts/build-pages-artifact.mjs
+   ```
+2. Đưa nội dung thư mục `dist-pages/` lên nhánh xuất bản (hoặc cấu hình GitHub Pages deploy từ nhánh `main` nếu chỉ đẩy các file runtime lên `main` / nhánh `gh-pages`).
+3. Trên GitHub: vào **Settings → Pages → Build and deployment**, chọn **Deploy from a branch**, chọn nhánh & thư mục `/ (root)`, bấm **Save**.
+4. Mở `https://dinhchinh82.github.io/ngocdiep-english6/` trên máy tính hoặc Safari iOS (`Share → Add to Home Screen`).
 
-## Cách sửa hoặc mở rộng
+## Tính năng chính (V2 · P0 + P1)
 
-Trong `index.html`, tìm `<script id="data" type="application/json">`. Dữ liệu JSON gồm `questions`, `study`, `vocab`, `topics`, `assets`. Mỗi câu hỏi có ID duy nhất, `source`, `category`, `q`, `options`, `answer` (chỉ số 0-based), `why`, `context`; có thể có `exercise`, `unit`, `topics`, `image`, `audio`, `transcript`, `also`. Giữ ID cũ để lịch sử vẫn hợp lệ. Hai đề cố định dựa vào `source=test1/test2` và thứ tự trong mảng, mỗi đề 40 câu. Đề ngẫu nhiên trộn cả nhóm theo category để bảo toàn ngữ cảnh. Có thể sửa CSS/JS trực tiếp không cần build.
+- **Bảo toàn 100% V1:** 275 câu hỏi gốc (`school: 123`, `test1: 40`, `test2: 40`, `vocab: 63`, `extra: 9`), 4 ảnh biển báo PNG, 4 bài nghe MP3, 2 đề cố định, chế độ trộn phần V1, và đáp án kép của `e10-6` (`is going` / `are going`).
+- **Bổ sung V2 (29 bài luyện đã duyệt, `examEligible: false`):** 6 sắp xếp từ (`reorder`), 6 gõ câu ngắn (`fill`), 3 viết đoạn tự đánh giá theo rubric (`self_assess`, không chấm tự động), 10 điền từ ngữ pháp (1 câu/chủ điểm), 4 chép chính tả từ transcript đề thử (`dictation`).
+- **Loại trừ minh bạch (`data/questions/pending.json`):** Ex.15 câu 3 (ảnh mờ) và Ex.17–18 (thiếu audio gốc) tách riêng, **không** đưa vào chấm điểm.
+- **Học theo Unit 1–6:** trang riêng từng Unit gồm Học kiến thức, Luyện kỹ năng (chỉ hiện kỹ năng có học liệu), Ôn lỗi, Mini test và Luyện nói.
+- **Từ vựng & Flashcard (`63 từ`):** lật thẻ EN↔VI, khoá nút đánh giá khi chưa lật, nghe TTS (fallback an toàn), lặp lại ngắt quãng (`Again 10p / Hard 1d / Good 1→30d / Easy ≥3d`), chế độ EN→VI, VI→EN, Chính tả, Điền vào câu, Nghe chọn nghĩa, Ghép cặp.
+- **10 chủ điểm ngữ pháp:** công thức, ví dụ Anh–Việt, bẫy thường gặp, bài tập chuyên sâu, mini test 5/10/20 câu, gắn nhãn ưu tiên khi `< 70%` (≥ 5 lượt).
+- **Luyện nghe & Chép chính tả:** 4 đoạn nghe giữ vị trí phát khi chuyển câu cùng đoạn (không chồng tiếng), chỉnh tốc độ 0.75x/1x/1.25x trong luyện tập, chính sách giới hạn 2 lượt bắt đầu (lưu qua reload) cho đề thi sinh tự động, đối chiếu từng từ cho dictation.
+- **Thi thử & Sinh đề theo blueprint:** 2 đề cố định V1, đề trộn phần V1, **engine sinh đề V2** (8 nghe + 6 phát âm + 12 ngữ pháp + 8 đọc + 6 viết = 40 câu / 60 phút / 10 điểm) với seed tái lập, giữ nguyên nhóm bài đọc/nghe, báo thiếu ngân hàng rõ ràng thay vì tự giảm quota; đồng hồ deadline tuyệt đối & nộp bài idempotent (chống ghi trùng lịch sử).
+- **Tiến độ, Ôn lỗi & Sao lưu:** tự động nâng cấp dữ liệu từ `localStorage["chip-english6-v1"]` sang `chip-english6-v2` (giữ nguyên key V1 để rollback), tự nộp đúng 1 lần nếu đề thi V1 đang dở đã hết hạn, biểu đồ xu hướng điểm, báo cáo CSV phụ huynh, xuất/nhập JSON hỗ trợ cả V1 và V2 có kiểm tra an toàn (chống XSS).
 
-## Kiểm tra
+## Kiểm thử
 
-Đã chạy kiểm tra giao diện desktop/mobile bằng Chromium headless với HTML nạp trực tiếp và mô phỏng localStorage do môi trường kiểm tra chặn điều hướng file/localhost. Đã kiểm tra chọn chuyên mục, trả lời, giải thích, tiếp tục bài, thi thử, ẩn đáp án, bài đọc, nộp bài, lịch sử, sổ tay và kích thước mobile. Chưa triển khai thử trên GitHub Pages hoặc thiết bị iOS thực tế.
+```bash
+node scripts/validate-content.mjs
+node --test tests/unit/*.test.mjs
+node tests/e2e/run-e2e.mjs
+node scripts/build-pages-artifact.mjs
+node tests/e2e/run-e2e.mjs --root dist-pages --smoke
+```
+
+Xem chi tiết kết quả và giới hạn tại [docs/TEST_REPORT.md](docs/TEST_REPORT.md) và hướng dẫn thêm học liệu tại [docs/CONTENT_GUIDE.md](docs/CONTENT_GUIDE.md).
+
+## Quyền riêng tư & giới hạn
+
+- Đáp án nằm trong mã nguồn tĩnh vì đây là ứng dụng tự luyện cá nhân, không phải hệ thống thi bảo mật.
+- Đáp án các bài tập đề cương là đáp án tham khảo, không phải đáp án chính thức của nhà trường.
+- 4 file MP3 sử dụng giọng đọc tổng hợp tiếng Anh theo transcript đề thử.
+- Không thu âm giọng nói, không chấm phát âm bằng AI, không gửi analytics hay tiến độ học sinh lên bất kỳ máy chủ nào.

@@ -1,0 +1,108 @@
+{
+  "id": "english6-term1",
+  "title": "Tiếng Anh 6 · Học kỳ I (2026–2027)",
+  "shortTitle": "English 6 · Term 1",
+  "units": [
+    {
+      "id": "u1",
+      "number": 1,
+      "title": "My New School",
+      "titleVi": "Ngôi trường mới của em",
+      "grammarIds": [
+        "g1",
+        "g2"
+      ],
+      "soundFocus": "/ɑː/ – /ʌ/",
+      "soundExamples": "smart, park, scarf – mother, brother, Monday",
+      "themes": [
+        "school",
+        "daily-routines"
+      ],
+      "speakingIds": []
+    },
+    {
+      "id": "u2",
+      "number": 2,
+      "title": "My House",
+      "titleVi": "Ngôi nhà của em",
+      "grammarIds": [
+        "g3",
+        "g4"
+      ],
+      "soundFocus": "/s/ – /z/ – /ɪz/",
+      "soundExamples": "books /s/; bags /z/; watches /ɪz/",
+      "themes": [
+        "house"
+      ],
+      "speakingIds": []
+    },
+    {
+      "id": "u3",
+      "number": 3,
+      "title": "My Friends",
+      "titleVi": "Những người bạn của em",
+      "grammarIds": [
+        "g5"
+      ],
+      "soundFocus": "/b/ – /p/",
+      "soundExamples": "beach, bathroom – palace, ponytail (câm: climb, cupboard)",
+      "themes": [
+        "friends"
+      ],
+      "speakingIds": [
+        "sp-friends"
+      ]
+    },
+    {
+      "id": "u4",
+      "number": 4,
+      "title": "My Neighbourhood",
+      "titleVi": "Khu phố của em",
+      "grammarIds": [
+        "g6"
+      ],
+      "soundFocus": "/ɪ/ – /iː/",
+      "soundExamples": "cinema, historic – cheap, street, peaceful",
+      "themes": [
+        "places"
+      ],
+      "speakingIds": [
+        "sp-neighbourhood"
+      ]
+    },
+    {
+      "id": "u5",
+      "number": 5,
+      "title": "Natural Wonders of Viet Nam",
+      "titleVi": "Kỳ quan thiên nhiên Việt Nam",
+      "grammarIds": [
+        "g7",
+        "g8"
+      ],
+      "soundFocus": "/t/ – /d/",
+      "soundExamples": "travel, forest – day, door (câm: listen)",
+      "themes": [
+        "travel"
+      ],
+      "speakingIds": []
+    },
+    {
+      "id": "u6",
+      "number": 6,
+      "title": "Our Tet Holiday",
+      "titleVi": "Tết của chúng em",
+      "grammarIds": [
+        "g9",
+        "g10"
+      ],
+      "soundFocus": "/s/ – /ʃ/",
+      "soundExamples": "sweep, sticky, special – sugar, shop",
+      "themes": [
+        "tet"
+      ],
+      "speakingIds": [
+        "sp-tet"
+      ]
+    }
+  ]
+}

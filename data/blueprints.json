@@ -1,0 +1,48 @@
+[
+  {
+    "id": "term1-40q-v1",
+    "version": 1,
+    "title": "Đề chuẩn học kỳ I (40 câu · 60 phút)",
+    "description": "8 nghe + 6 phát âm/trọng âm + 12 từ vựng & ngữ pháp + 8 đọc + 6 viết · mỗi câu 0,25 điểm · thang 10.",
+    "durationSeconds": 3600,
+    "totalScore": 10,
+    "sections": [
+      {
+        "code": "A",
+        "label": "Listening · Nghe",
+        "skill": "listening",
+        "count": 8,
+        "pointsPerQuestion": 0.25
+      },
+      {
+        "code": "B",
+        "label": "Phonetics · Phát âm & Trọng âm",
+        "skill": "phonetics",
+        "count": 6,
+        "pointsPerQuestion": 0.25
+      },
+      {
+        "code": "C",
+        "label": "Vocabulary & Grammar",
+        "skill": "grammar",
+        "count": 12,
+        "pointsPerQuestion": 0.25
+      },
+      {
+        "code": "D",
+        "label": "Reading · Đọc hiểu",
+        "skill": "reading",
+        "count": 8,
+        "pointsPerQuestion": 0.25
+      },
+      {
+        "code": "E",
+        "label": "Writing · Viết",
+        "skill": "writing",
+        "count": 6,
+        "pointsPerQuestion": 0.25
+      }
+    ],
+    "audioPolicy": "unlimited"
+  }
+]
