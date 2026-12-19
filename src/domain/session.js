@@ -48,6 +48,7 @@ export function createSession(params, clock = defaultClock) {
       sectionSkill: it.sectionSkill || null,
     })),
     responses: {},
+    lockedIds: [],
     marks: [],
     cursor: 0,
     startedAt: now,
@@ -69,8 +70,24 @@ export function getRemainingSeconds(session, clock = defaultClock) {
   return Math.max(0, Math.ceil((session.deadlineAt - clock.now()) / 1000));
 }
 
+export function isPracticeQuestionLocked(session, question) {
+  if (!session || session.mode !== 'practice' || !question || question.kind === 'self_assess') {
+    return false;
+  }
+  if (Array.isArray(session.lockedIds) && session.lockedIds.includes(question.id)) {
+    return true;
+  }
+  if (question.kind === 'reorder') {
+    return false;
+  }
+  return !isResponseEmpty(question, session.responses?.[question.id]);
+}
+
 export function isItemAnswered(session, question) {
   if (!session || !question) return false;
+  if (session.mode === 'practice' && question.kind === 'reorder') {
+    return isPracticeQuestionLocked(session, question);
+  }
   return !isResponseEmpty(question, session.responses?.[question.id]);
 }
 
@@ -89,7 +106,7 @@ export function recordAnswer(state, questionId, response, bank, clock = defaultC
   const q = bank.byId[questionId];
   if (!q) return { state, changed: false, expired: false, locked: false };
 
-  if (session.mode === 'practice' && q.kind !== 'self_assess' && !isResponseEmpty(q, session.responses[questionId])) {
+  if (isPracticeQuestionLocked(session, q)) {
     return { state, changed: false, expired: false, locked: true };
   }
 
@@ -99,6 +116,9 @@ export function recordAnswer(state, questionId, response, bank, clock = defaultC
       ...session.responses,
       [questionId]: response,
     },
+    ...(session.mode === 'practice' && q.kind !== 'self_assess'
+      ? { lockedIds: [...new Set([...(session.lockedIds || []), questionId])] }
+      : {}),
   };
 
   let nextStats = state.questionStats || {};

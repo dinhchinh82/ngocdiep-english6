@@ -2,7 +2,7 @@ import { escapeHtml, sanitizeHtml, highlightReadingKeywords } from '../utils/san
 import { formatClock } from '../utils/time.js';
 import { SKILL_LABELS, SOURCE_LABELS } from '../domain/question-bank.js';
 import { gradeQuestion, formatOptionText } from '../domain/grading.js';
-import { isItemAnswered, getRemainingSeconds, toggleMark, setCursor, isSessionExpired } from '../domain/session.js';
+import { isItemAnswered, isPracticeQuestionLocked, getRemainingSeconds, toggleMark, setCursor, isSessionExpired } from '../domain/session.js';
 import { openConfirmModal, showToast, renderEmptyState } from './components.js';
 import { navigate } from '../router.js';
 
@@ -81,7 +81,7 @@ export function renderSession(container, ctx) {
     ? `Ex.${q.exercise} · Câu ${q.sourceNumber}`
     : (q.unitIds?.length ? `Unit ${q.unitIds.map((u) => u.slice(1)).join(', ')}` : (SOURCE_LABELS[q.sourceId] || q.sourceId));
 
-  const showFeedback = isPractice && q.kind !== 'self_assess' && answered;
+  const showFeedback = isPractice && q.kind !== 'self_assess' && isPracticeQuestionLocked(session, q);
   const outcome = showFeedback ? gradeQuestion(q, userResp) : null;
   const hasSplitPassage = Boolean(contextHtml || imageAsset);
 

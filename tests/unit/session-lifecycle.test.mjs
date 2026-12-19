@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadBankFromDisk, createFakeClock } from '../fixtures/load-bank.mjs';
 import { createEmptyStateV2 } from '../../src/storage/migration.js';
-import { createSession, recordAnswer, isSessionExpired, getRemainingSeconds, submitSession } from '../../src/domain/session.js';
+import { createSession, recordAnswer, isItemAnswered, isPracticeQuestionLocked, isSessionExpired, getRemainingSeconds, submitSession } from '../../src/domain/session.js';
 import { buildFixedExam } from '../../src/domain/exam-generator.js';
 
 const bank = loadBankFromDisk();
@@ -79,4 +79,43 @@ test('EXAM-01 & EXAM-05: exam allows changing answers, uses absolute deadline, a
   const sub3 = submitSession(staleState, bank, { auto: false }, clock);
   assert.equal(sub3.alreadySubmitted, true);
   assert.equal(sub3.state.history.length, 1);
+});
+
+test('WRIT-01 / PRA-01: reorder practice draft does not lock until submitted via recordAnswer', () => {
+  const clock = createFakeClock(2000000);
+  const q = bank.byId['v2-wr-1'];
+  assert.equal(q.kind, 'reorder');
+
+  let state = createEmptyStateV2();
+  state.activeSession = createSession({
+    mode: 'practice',
+    title: 'Ôn lỗi viết',
+    items: [{ questionId: q.id }],
+  }, clock);
+
+  // Partial draft stored in responses must NOT lock or mark answered
+  const draftState = {
+    ...state,
+    activeSession: {
+      ...state.activeSession,
+      responses: { [q.id]: ['t4'] },
+    },
+  };
+  assert.equal(isPracticeQuestionLocked(draftState.activeSession, q), false);
+  assert.equal(isItemAnswered(draftState.activeSession, q), false);
+
+  // Submitting full sequence via recordAnswer grades, updates stats, and locks
+  const submitted = recordAnswer(draftState, q.id, ['t4', 't1', 't3', 't2'], bank, clock);
+  assert.equal(submitted.changed, true);
+  assert.equal(submitted.locked, false);
+  assert.equal(submitted.outcome.status, 'correct');
+  assert.equal(isPracticeQuestionLocked(submitted.state.activeSession, q), true);
+  assert.equal(isItemAnswered(submitted.state.activeSession, q), true);
+  assert.equal(submitted.state.questionStats[q.id].attempts, 1);
+
+  // Subsequent recordAnswer is locked
+  const second = recordAnswer(submitted.state, q.id, ['t1', 't2', 't3', 't4'], bank, clock);
+  assert.equal(second.changed, false);
+  assert.equal(second.locked, true);
+  assert.equal(second.state.questionStats[q.id].attempts, 1);
 });

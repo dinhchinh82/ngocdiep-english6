@@ -3,7 +3,7 @@ import { SKILL_LABELS } from '../domain/question-bank.js';
 import { generateBlueprintExam, buildCustomMiniTest } from '../domain/exam-generator.js';
 import { filterQuestions, selectPracticeQuestions } from '../domain/filters.js';
 import { randomSeedString } from '../utils/rng.js';
-import { showToast } from './components.js';
+import { showToast, renderActiveSessionBanner, bindActiveSessionBanner } from './components.js';
 
 const genConfig = {
   seed: '',
@@ -48,6 +48,8 @@ export function renderExam(container, ctx) {
   container.innerHTML = `
     <h1>Trung tâm Thi thử</h1>
     <p class="muted">Cấu trúc đề chuẩn học kỳ I (40 câu · 60 phút · thang 10 · 0,25 điểm/câu). Không hiện đáp án hay transcript trước khi nộp bài.</p>
+
+    ${renderActiveSessionBanner(state, bank)}
 
     <h2>1. Hai đề thi thử cố định (V1)</h2>
     <div class="two mb-2">
@@ -163,6 +165,8 @@ export function renderExam(container, ctx) {
       <button type="button" class="primary" id="start-mini-test" ${miniPool.length ? '' : 'disabled'}>Bắt đầu Mini test →</button>
     </div>
   `;
+
+  bindActiveSessionBanner(container, ctx);
 
   container.querySelectorAll('[data-start-fixed]').forEach((btn) => {
     btn.addEventListener('click', () => ctx.startFixedExam(btn.dataset.startFixed));

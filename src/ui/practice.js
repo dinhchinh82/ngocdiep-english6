@@ -2,7 +2,7 @@ import { escapeHtml } from '../utils/sanitize.js';
 import { SKILL_LABELS, SKILL_ICONS, EXERCISE_NAMES } from '../domain/question-bank.js';
 import { filterQuestions, selectPracticeQuestions } from '../domain/filters.js';
 import { buildCustomMiniTest } from '../domain/exam-generator.js';
-import { showToast } from './components.js';
+import { showToast, renderActiveSessionBanner, bindActiveSessionBanner } from './components.js';
 
 const filterState = {
   skill: 'all',
@@ -46,6 +46,8 @@ export function renderPractice(container, ctx) {
   container.innerHTML = `
     <h1>Luyện tập theo bộ lọc</h1>
     <p class="muted">Lọc kết hợp nhiều chiều (AND giữa các bộ lọc). Giữ nguyên ngữ cảnh bài đọc/bài nghe, không lặp lại ID câu hỏi.</p>
+
+    ${renderActiveSessionBanner(state, bank)}
 
     <div class="card">
       <h2>Thiết lập bài luyện</h2>
@@ -171,6 +173,8 @@ export function renderPractice(container, ctx) {
     </div>
     <p class="muted">Ex.15 câu 3 bị mờ và Ex.17–18 thiếu audio gốc nên được tách sang danh sách chờ (<code>pending.json</code>), không đưa vào chấm điểm.</p>
   `;
+
+  bindActiveSessionBanner(container, ctx);
 
   const bindSelect = (id, key) => {
     container.querySelector(id)?.addEventListener('change', (e) => {

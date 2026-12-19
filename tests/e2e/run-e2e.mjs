@@ -431,6 +431,130 @@ async function main() {
     assert.equal(attemptsAfter, attemptsBefore);
     pass('REV-02', 'Viewing history detail does not increment stats');
 
+    // 8b. REV-03: Review modal dismiss/cancel/confirm, active banner, per-question retry, and reorder draft lock
+    await evalJs(`
+      const st = JSON.parse(localStorage.getItem('chip-english6-v2'));
+      st.questionStats = st.questionStats || {};
+      st.questionStats['t1-35'] = {
+        attempts: 1,
+        correctCount: 0,
+        incorrectCount: 1,
+        unansweredCount: 0,
+        consecutiveCorrect: 0,
+        distinctCorrectSessions: 0,
+        lastResult: 'incorrect',
+        lastAttemptAt: Date.now() - 86400000,
+        lastSessionId: 'seed-wrong-1',
+        needsReview: true,
+        nextReviewAt: Date.now() - 3600000,
+        appliedSessionIds: ['seed-wrong-1'],
+      };
+      st.activeSession = {
+        sessionId: 'seed-active-retry',
+        mode: 'practice',
+        isFullExam: false,
+        blueprintId: null,
+        title: 'Luyện lại câu chưa đúng',
+        curriculumId: 'english6-term1',
+        config: { audioPolicy: 'unlimited' },
+        items: [{ questionId: 't1-35', revision: 1, optionOrder: null, sectionSkill: 'writing' }],
+        responses: {},
+        lockedIds: [],
+        marks: [],
+        cursor: 0,
+        startedAt: Date.now() - 60000,
+        deadlineAt: null,
+        status: 'in_progress',
+        mediaState: {},
+        seed: null,
+      };
+      localStorage.setItem('chip-english6-v2', JSON.stringify(st));
+    `);
+    await cdp.send('Page.reload', {}, sessionId);
+    await goto(baseUrl + '#/review');
+    await waitFor(`document.querySelector('[data-active-session-banner]') && document.querySelector('#rv-start')`);
+
+    // Dismiss via ✕ button keeps user on #/review and preserves active session
+    await evalJs(`document.getElementById('rv-start').click()`);
+    await waitFor(`document.querySelector('[data-modal-dismiss]')`);
+    await evalJs(`document.querySelector('[data-modal-dismiss]').click()`);
+    await waitFor(`!document.querySelector('[data-modal-dismiss]')`);
+    assert.equal(await evalJs(`location.hash`), '#/review');
+    assert.equal(await evalJs(`JSON.parse(localStorage.getItem('chip-english6-v2')).activeSession?.title`), 'Luyện lại câu chưa đúng');
+
+    // Cancel ("Quay lại bài cũ") navigates directly to #/session with old session
+    await evalJs(`document.getElementById('rv-start').click()`);
+    await waitFor(`document.querySelector('[data-modal-cancel]')`);
+    await evalJs(`document.querySelector('[data-modal-cancel]').click()`);
+    await waitFor(`location.hash === '#/session' && document.body.textContent.includes('Luyện lại câu chưa đúng')`);
+
+    // Confirm ("Bỏ bài cũ & Bắt đầu mới") replaces session with review session
+    await goto(baseUrl + '#/review');
+    await waitFor(`document.getElementById('rv-start')`);
+    await evalJs(`document.getElementById('rv-start').click()`);
+    await waitFor(`document.querySelector('[data-modal-ok]')`);
+    await evalJs(`document.querySelector('[data-modal-ok]').click()`);
+    await waitFor(`location.hash === '#/session' && document.body.textContent.includes('Ôn lỗi & câu đến hạn')`);
+
+    // Discard active session from #/review banner, then retry single question via [data-rv-one="t1-35"]
+    await goto(baseUrl + '#/review');
+    await waitFor(`document.querySelector('[data-discard-session]')`);
+    await evalJs(`document.querySelector('[data-discard-session]').click()`);
+    await waitFor(`document.querySelector('[data-modal-ok]')`);
+    await evalJs(`document.querySelector('[data-modal-ok]').click()`);
+    await waitFor(`!document.querySelector('[data-active-session-banner]')`);
+    assert.equal(await evalJs(`JSON.parse(localStorage.getItem('chip-english6-v2')).activeSession`), null);
+
+    await waitFor(`document.querySelector('[data-rv-one="t1-35"]')`);
+    await evalJs(`document.querySelector('[data-rv-one="t1-35"]').click()`);
+    await waitFor(`location.hash === '#/session' && document.body.textContent.includes('Ôn lại câu t1-35')`);
+
+    // Verify reorder question (v2-wr-1) does not lock on first word click in practice mode
+    await evalJs(`
+      const st = JSON.parse(localStorage.getItem('chip-english6-v2'));
+      st.activeSession = {
+        sessionId: 'seed-reorder-test',
+        mode: 'practice',
+        isFullExam: false,
+        blueprintId: null,
+        title: 'Test reorder',
+        curriculumId: 'english6-term1',
+        config: { audioPolicy: 'unlimited' },
+        items: [{ questionId: 'v2-wr-1', revision: 1, optionOrder: null, sectionSkill: 'writing' }],
+        responses: {},
+        lockedIds: [],
+        marks: [],
+        cursor: 0,
+        startedAt: Date.now() - 1000,
+        deadlineAt: null,
+        status: 'in_progress',
+        mediaState: {},
+        seed: null,
+      };
+      localStorage.setItem('chip-english6-v2', JSON.stringify(st));
+    `);
+    await cdp.send('Page.reload', {}, sessionId);
+    await waitFor(`document.querySelector('[data-reorder-add="t4"]')`);
+    await evalJs(`document.querySelector('[data-reorder-add="t4"]').click()`);
+    await waitFor(`document.querySelector('[data-reorder-remove="t4"]')`);
+    const reorderAfterOne = await evalJs(`({
+      hasFeedback: Boolean(document.querySelector('.feedback')),
+      remainingEnabled: !document.querySelector('[data-reorder-add="t1"]').disabled,
+      submitDisabled: document.getElementById('reorder-submit').disabled,
+    })`);
+    assert.equal(reorderAfterOne.hasFeedback, false);
+    assert.equal(reorderAfterOne.remainingEnabled, true);
+    assert.equal(reorderAfterOne.submitDisabled, true);
+    await evalJs(`document.querySelector('[data-reorder-add="t1"]').click()`);
+    await waitFor(`document.querySelector('[data-reorder-remove="t1"]')`);
+    await evalJs(`document.querySelector('[data-reorder-add="t3"]').click()`);
+    await waitFor(`document.querySelector('[data-reorder-remove="t3"]')`);
+    await evalJs(`document.querySelector('[data-reorder-add="t2"]').click()`);
+    await waitFor(`!document.getElementById('reorder-submit').disabled`);
+    await evalJs(`document.getElementById('reorder-submit').click()`);
+    await waitFor(`document.querySelector('.feedback') && document.body.textContent.includes('Chính xác')`);
+    pass('REV-03', 'Review modal dismiss/cancel/confirm, active banner discard, per-row retry, and reorder draft lock verified');
+
     // 9. SEC-01 & STO-02: Malicious backup import sanitized, no script execution
     await goto(baseUrl + '#/settings');
     await waitFor(`document.getElementById('import-paste')`);
@@ -463,7 +587,7 @@ async function main() {
 
     // 10. UI-01: Responsive overflow check at 360, 390, 768, 1280 across key views
     const viewports = [[360, 800], [390, 844], [768, 1024], [1280, 800]];
-    const routes = ['#/home', '#/units', '#/vocab', '#/grammar', '#/listening', '#/practice', '#/exam', '#/progress', '#/settings'];
+    const routes = ['#/home', '#/units', '#/vocab', '#/grammar', '#/listening', '#/practice', '#/exam', '#/review', '#/progress', '#/settings'];
     for (const [w, h] of viewports) {
       await setViewport(w, h);
       for (const r of routes) {
@@ -472,7 +596,7 @@ async function main() {
         assert.ok(overflow <= 1, `Horizontal overflow ${overflow}px at ${w}x${h} on ${r}`);
       }
     }
-    pass('UI-01', 'Zero horizontal overflow across 360/390/768/1280px on all 9 routes');
+    pass('UI-01', 'Zero horizontal overflow across 360/390/768/1280px on all 10 routes');
 
     // Check 0 404s and 0 JS exceptions
     assert.equal(failedRequests.length, 0, `Failed HTTP requests: ${JSON.stringify(failedRequests)}`);

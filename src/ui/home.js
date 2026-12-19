@@ -1,13 +1,12 @@
 import { escapeHtml } from '../utils/sanitize.js';
 import { computeProgressAnalytics } from '../domain/mastery.js';
+import { renderActiveSessionBanner, bindActiveSessionBanner } from './components.js';
 
 export function renderHome(container, ctx) {
   const { state, bank, clock } = ctx;
   const stats = computeProgressAnalytics(state, bank, clock);
   const name = state.settings?.displayName || 'Chíp';
   const bestLabel = stats.bestExamScore !== null ? stats.bestExamScore.toFixed(2).replace(/\.00$/, '') : '—';
-  const active = state.activeSession;
-  const answeredCount = active ? Object.keys(active.responses || {}).length : 0;
 
   container.innerHTML = `
     <section class="hero">
@@ -37,16 +36,7 @@ export function renderHome(container, ctx) {
       </div>
     </div>
 
-    ${active ? `
-      <div class="banner row between">
-        <div>
-          <strong>Đang có bài chưa hoàn thành</strong><br>
-          ${escapeHtml(active.title)} · ${answeredCount}/${active.items.length} câu
-          ${active.mode === 'exam' ? ' · <em>Đồng hồ vẫn đang chạy</em>' : ''}
-        </div>
-        <button type="button" class="primary" data-resume-session>Tiếp tục →</button>
-      </div>
-    ` : ''}
+    ${renderActiveSessionBanner(state, bank)}
 
     <h2>Chọn cách học &amp; luyện tập</h2>
     <div class="grid">
@@ -124,7 +114,7 @@ export function renderHome(container, ctx) {
     </div>
   `;
 
-  container.querySelector('[data-resume-session]')?.addEventListener('click', () => ctx.resumeSession());
+  bindActiveSessionBanner(container, ctx);
   container.querySelectorAll('[data-quick-exam]').forEach((btn) => {
     btn.addEventListener('click', () => ctx.startFixedExam(btn.dataset.quickExam));
   });

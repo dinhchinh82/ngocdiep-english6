@@ -1,7 +1,7 @@
 import { escapeHtml, stripHtml } from '../utils/sanitize.js';
 import { SKILL_LABELS } from '../domain/question-bank.js';
 import { getDueQuestionIds, getWrongQuestionIds, getDueWordIds } from '../domain/mastery.js';
-import { showToast } from './components.js';
+import { showToast, renderActiveSessionBanner, bindActiveSessionBanner } from './components.js';
 
 const rvFilter = {
   queue: 'due', // due | wrong | unanswered
@@ -41,6 +41,8 @@ export function renderReview(container, ctx) {
   container.innerHTML = `
     <h1>Ôn lỗi &amp; Lịch ôn đến hạn</h1>
     <p class="muted">Câu trả lời sai sẽ tự động được lên lịch ôn ngày hôm sau. Để gỡ khỏi danh sách cần ôn, cần trả lời đúng <strong>2 lần liên tiếp ở 2 lượt khác nhau</strong>.</p>
+
+    ${renderActiveSessionBanner(state, bank)}
 
     <div class="stats-grid">
       <div class="card stat-card"><strong>${dueQIds.length}</strong><small>Câu đến hạn ôn</small></div>
@@ -102,7 +104,7 @@ export function renderReview(container, ctx) {
       ${filteredIds.length ? `
         <div class="table-wrap">
           <table>
-            <thead><tr><th>Mã</th><th>Kỹ năng</th><th>Nội dung</th><th>Đúng liên tiếp</th></tr></thead>
+            <thead><tr><th>Mã</th><th>Kỹ năng</th><th>Nội dung</th><th>Đúng liên tiếp</th><th>Thao tác</th></tr></thead>
             <tbody>
               ${filteredIds.slice(0, 20).map((qid) => {
                 const q = bank.byId[qid];
@@ -113,6 +115,7 @@ export function renderReview(container, ctx) {
                     <td>${escapeHtml(SKILL_LABELS[q.skill] || q.skill)}</td>
                     <td>${escapeHtml(stripHtml(q.prompt).slice(0, 68))}</td>
                     <td>${st ? `${st.consecutiveCorrect || 0}/2` : 'V1'}</td>
+                    <td><button type="button" class="outline small-btn" data-rv-one="${escapeHtml(qid)}">Làm lại</button></td>
                   </tr>
                 `;
               }).join('')}
@@ -135,9 +138,19 @@ export function renderReview(container, ctx) {
   bind('#rv-grammar', 'grammarId');
   bind('#rv-limit', 'limit');
 
+  bindActiveSessionBanner(container, ctx);
+
   container.querySelector('#rv-start')?.addEventListener('click', () => {
     const qs = plannedIds.map((id) => bank.byId[id]).filter(Boolean);
     if (!qs.length) { showToast('Không có câu nào để ôn.'); return; }
     ctx.startSessionFromQuestions('Ôn lỗi & câu đến hạn', qs, 'practice');
+  });
+
+  container.querySelectorAll('[data-rv-one]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const q = bank.byId[btn.dataset.rvOne];
+      if (!q) return;
+      ctx.startSessionFromQuestions(`Ôn lại câu ${q.id}`, [q], 'practice');
+    });
   });
 }
