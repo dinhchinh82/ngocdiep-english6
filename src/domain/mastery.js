@@ -3,6 +3,7 @@
  */
 
 import { defaultClock } from '../utils/time.js';
+import { V1_BASELINE_SOURCES } from './question-bank.js';
 
 export const MINUTE_MS = 60 * 1000;
 export const DAY_MS = 24 * 60 * 60 * 1000;
@@ -233,7 +234,7 @@ export function computeProgressAnalytics(state, bank, clock = defaultClock) {
     totalIncorrect += st.incorrectCount || 0;
   }
 
-  const v1SeenCount = [...seenSet].filter((id) => bank.byId[id]?.sourceId !== 'v2-practice').length;
+  const v1SeenCount = [...seenSet].filter((id) => V1_BASELINE_SOURCES.has(bank.byId[id]?.sourceId)).length;
   const fullExams = (state?.history || []).filter((h) => h.mode === 'exam' && h.isFullExam !== false);
   const bestExamScore = fullExams.length ? Math.max(...fullExams.map((h) => Number(h.score) || 0)) : null;
 

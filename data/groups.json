@@ -327,5 +327,285 @@
     ],
     "atomic": true,
     "ordered": true
+  },
+  {
+    "id": "grp-t3-l1",
+    "kind": "listening",
+    "title": "Test 3 · Listening 1 (Phuong – Best Friend & Art Club)",
+    "audioRef": "t3-1.mp3",
+    "transcript": "Hi, I’m Phuong. My new classmate Chau sits next to me. She has shoulder-length curly hair and she is very creative. We both love drawing, so we are in the school art club. Our club usually meets on Thursday, but this week we are meeting on Friday at a quarter past three. Everyone needs to bring a box of watercolours.",
+    "questionIds": [
+      "t3-1",
+      "t3-2",
+      "t3-3",
+      "t3-4"
+    ],
+    "atomic": true,
+    "ordered": true,
+    "unitIds": [
+      "u1",
+      "u3"
+    ],
+    "topicIds": [
+      "friends",
+      "school"
+    ]
+  },
+  {
+    "id": "grp-t3-l2",
+    "kind": "listening",
+    "title": "Test 3 · Listening 2 (Quang – Family Trip to Mui Ne)",
+    "audioRef": "t3-2.mp3",
+    "transcript": "Hello, I’m Quang. Next Saturday, my family is travelling to Mui Ne by coach. The journey takes about four hours from our city. I really want to see the red sand dunes there. My mother says we must put on sun cream and wear hats because it is very sunny. Also, we mustn’t swim far from the beach.",
+    "questionIds": [
+      "t3-5",
+      "t3-6",
+      "t3-7",
+      "t3-8"
+    ],
+    "atomic": true,
+    "ordered": true,
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel"
+    ]
+  },
+  {
+    "id": "grp-t4-l1",
+    "kind": "listening",
+    "title": "Test 4 · Listening 1 (Kien – Grandparents’ Country House)",
+    "audioRef": "t4-1.mp3",
+    "transcript": "Hi, I’m Kien. Every summer, I stay at my grandparents’ country house in Ninh Binh. It is a quiet two-floor house with a big fruit garden behind it. On the first floor, the living room is between the kitchen and my grandparents’ bedroom. In my guest room upstairs, there is a wooden chest of drawers next to the window.",
+    "questionIds": [
+      "t4-1",
+      "t4-2",
+      "t4-3",
+      "t4-4"
+    ],
+    "atomic": true,
+    "ordered": true,
+    "unitIds": [
+      "u2"
+    ],
+    "topicIds": [
+      "house"
+    ]
+  },
+  {
+    "id": "grp-t4-l2",
+    "kind": "listening",
+    "title": "Test 4 · Listening 2 (Vy – Preparing for Tet)",
+    "audioRef": "t4-2.mp3",
+    "transcript": "Hello, my name is Vy. Tet is coming next week, so everyone in my house is very busy. Today I am helping my dad clean the wooden furniture in the living room. Usually we buy peach blossoms, but this year my mum is choosing a big kumquat tree. On the second day of Tet, we visit our teachers, and my mum reminds me that I shouldn’t eat too many sweets.",
+    "questionIds": [
+      "t4-5",
+      "t4-6",
+      "t4-7",
+      "t4-8"
+    ],
+    "atomic": true,
+    "ordered": true,
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "tet"
+    ]
+  },
+  {
+    "id": "grp-t5-l1",
+    "kind": "listening",
+    "title": "Test 5 · Listening 1 (An – Sunrise Boarding School)",
+    "audioRef": "t5-1.mp3",
+    "transcript": "Good morning! I’m An, a sixth-grade student at Sunrise Boarding School. Our school has thirty-five classrooms and a modern computer lab. Last term the computer lab was on the second floor, but now it is on the third floor next to the music room. After classes, I practise judo on Mondays and Thursdays with my best friend Hoang. Hoang is talkative, yet he is always hard-working in Science lessons.",
+    "questionIds": [
+      "t5-1",
+      "t5-2",
+      "t5-3",
+      "t5-4"
+    ],
+    "atomic": true,
+    "ordered": true,
+    "unitIds": [
+      "u1",
+      "u3"
+    ],
+    "topicIds": [
+      "school",
+      "friends"
+    ]
+  },
+  {
+    "id": "grp-t5-l2",
+    "kind": "listening",
+    "title": "Test 5 · Listening 2 (Walking Tour in a Coastal Town)",
+    "audioRef": "t5-2.mp3",
+    "transcript": "Welcome to our quiet coastal town! To get to the new art gallery from here, walk straight ahead and take the second turning on the left. You will see it right opposite the post office. If you want fresh seafood, visit the harbour market, though it is much noisier on Sundays than on Saturdays. Most visitors rent bicycles because cycling is faster and easier than driving in our narrow streets.",
+    "questionIds": [
+      "t5-5",
+      "t5-6",
+      "t5-7",
+      "t5-8"
+    ],
+    "atomic": true,
+    "ordered": true,
+    "unitIds": [
+      "u4"
+    ],
+    "topicIds": [
+      "places"
+    ]
+  },
+  {
+    "id": "grp-t6-l1",
+    "kind": "listening",
+    "title": "Test 6 · Listening 1 (Teacher Briefing – Ba Be Lake Trip)",
+    "audioRef": "t6-1.mp3",
+    "transcript": "Listen carefully, class six A! Tomorrow our coach to Ba Be Lake leaves at seven o’clock sharp, so everyone must be at the school gate fifteen minutes earlier, at six forty-five. Please pack a waterproof coat, a small torch and some plasters in your backpack. In the afternoon, we are taking a boat trip to explore a cave and a waterfall. Remember, you must stay with your group leader at all times.",
+    "questionIds": [
+      "t6-1",
+      "t6-2",
+      "t6-3",
+      "t6-4"
+    ],
+    "atomic": true,
+    "ordered": true,
+    "unitIds": [
+      "u5"
+    ],
+    "topicIds": [
+      "travel",
+      "signs"
+    ]
+  },
+  {
+    "id": "grp-t6-l2",
+    "kind": "listening",
+    "title": "Test 6 · Listening 2 (Linh – Tet Reunion in Hue)",
+    "audioRef": "t6-2.mp3",
+    "transcript": "Hi, I’m Linh. Every Tet, my parents and I travel to Hue by train on Friday evening to celebrate with my grandparents. Their house near the Perfume River is older than our city apartment, but the garden is much cleaner and quieter. On New Year’s Eve, I love sitting in the kitchen to help my grandmother boil sticky rice cakes. The next morning, we wish our grandparents good health before receiving lucky money.",
+    "questionIds": [
+      "t6-5",
+      "t6-6",
+      "t6-7",
+      "t6-8"
+    ],
+    "atomic": true,
+    "ordered": true,
+    "unitIds": [
+      "u2",
+      "u4",
+      "u6"
+    ],
+    "topicIds": [
+      "tet",
+      "house"
+    ]
+  },
+  {
+    "id": "grp-t3-r1",
+    "kind": "notice",
+    "title": "Test 3 · Science Club Notice",
+    "text": "SCIENCE CLUB NOTICE<br/>Do you enjoy doing fun experiments? Join our Science Club!<br/>- Time: (27) _____ Wednesday afternoon, from 3:30 to 5:00 p.m.<br/>- Place: Lab 2, on the second floor.<br/>- Note: Please bring a notebook. You don’t need to bring (28) _____ tools because the lab has everything.",
+    "questionIds": [
+      "t3-27",
+      "t3-28"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-t3-r2",
+    "kind": "passage",
+    "title": "Test 3 · Tuan’s Neighbourhood in Da Nang",
+    "text": "My name is Tuan, and I live in a coastal neighbourhood in Da Nang. My house is only ten minutes by bike from My Khe Beach. There is a clean market, a secondary school and a sports centre near my home. The streets here are wider and cleaner than those in my old town. Every Sunday morning, my brother and I cycle along the beach and breathe the fresh air. In summer, the beach becomes quite <u>crowded</u> with tourists, but people are very friendly and helpful. I never want to move anywhere else.",
+    "questionIds": [
+      "t3-29",
+      "t3-30",
+      "t3-31",
+      "t3-32"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-t4-r1",
+    "kind": "notice",
+    "title": "Test 4 · Green Summer Camp Rules",
+    "text": "GREEN SUMMER CAMP<br/>Welcome all Grade 6 campers to Cuc Phuong Forest!<br/>- Breakfast starts (27) _____ 6:30 a.m. in the dining hall.<br/>- Always walk on the trails and wear strong shoes.<br/>- Campers (28) _____ light fires in the forest because it is very dangerous.",
+    "questionIds": [
+      "t4-27",
+      "t4-28"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-t4-r2",
+    "kind": "passage",
+    "title": "Test 4 · Discovering Cat Ba Island",
+    "text": "Cat Ba is the largest island in Ha Long Bay in northern Viet Nam. It is <u>famous</u> for its green national park, limestone mountains and clear blue beaches. Visitors can take a ferry from Hai Phong City to reach the island. Many tourists enjoy kayaking in Lan Ha Bay or cycling through Viet Hai Village. If you plan to hike in Cat Ba National Park, you should bring enough drinking water, insect cream and a good compass. Remember not to drop litter or feed wild monkeys in the forest.",
+    "questionIds": [
+      "t4-29",
+      "t4-30",
+      "t4-31",
+      "t4-32"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-t5-r1",
+    "kind": "notice",
+    "title": "Test 5 · School Library Rules",
+    "text": "SCHOOL LIBRARY RULES<br/>Open: Monday – Friday (7:30 a.m. – 4:30 p.m.)<br/>1. Students (27) _____ show their library cards before borrowing books.<br/>2. Do not bring food or (28) _____ sweet drinks into the reading area.<br/>3. Return all books on time so other students can read them.",
+    "questionIds": [
+      "t5-27",
+      "t5-28"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-t5-r2",
+    "kind": "passage",
+    "title": "Test 5 · Exploring Fansipan and Sa Pa",
+    "text": "Fansipan is the highest mountain in Viet Nam, often called the “Roof of Indochina”. Located near Sa Pa Town in Lao Cai Province, <u>it</u> attracts thousands of visitors every year. Today, tourists can take a modern cable car to reach the top in about twenty minutes instead of climbing for two days. Because the weather at the peak is much colder and windier than in Sa Pa Town, visitors should wear warm coats, scarves and gloves. On clear mornings, you can stand above the white clouds and take amazing photos, but you must stay behind the safety rails.",
+    "questionIds": [
+      "t5-29",
+      "t5-30",
+      "t5-31",
+      "t5-32"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-t6-r1",
+    "kind": "notice",
+    "title": "Test 6 · Spring Charity Fair Announcement",
+    "text": "SPRING CHARITY FAIR<br/>Celebrate Tet and help children in mountainous areas!<br/>- Date: Sunday morning, (27) _____ 24th January, in the schoolyard.<br/>- Each class prepares a stall selling handmade cards or traditional food.<br/>- Would you like to donate (28) _____ warm clothes or storybooks? Bring them to Room 102 before Friday!",
+    "questionIds": [
+      "t6-27",
+      "t6-28"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-t6-r2",
+    "kind": "passage",
+    "title": "Test 6 · Two Cousins, Two Homes",
+    "text": "Minh and his cousin Ha live in very different places. Minh lives with his parents in an apartment on the twelfth floor in Ha Noi. From his balcony, he can see busy streets, shopping malls and tall buildings. Ha lives in a wooden stilt house in a peaceful valley in Mai Chau. Around her house, there are green rice fields and small streams. Although Ha’s village does not have a cinema or a supermarket, the air is much fresher and the neighbours are very close. Every Tet holiday, Minh’s family drives to Mai Chau so <u>they</u> can enjoy sticky rice, watch traditional dances and relax together.",
+    "questionIds": [
+      "t6-29",
+      "t6-30",
+      "t6-31",
+      "t6-32"
+    ],
+    "atomic": true,
+    "ordered": true
   }
 ]

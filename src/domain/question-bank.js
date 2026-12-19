@@ -32,10 +32,16 @@ export const SKILL_ICONS = {
   speaking: '🗣️',
 };
 
+export const V1_BASELINE_SOURCES = new Set(['school', 'test1', 'test2', 'vocab', 'extra']);
+
 export const SOURCE_LABELS = {
   school: 'Đề cương trường',
   test1: 'Đề thử 1',
   test2: 'Đề thử 2',
+  test3: 'Đề thử 3',
+  test4: 'Đề thử 4',
+  test5: 'Đề thử 5',
+  test6: 'Đề thử 6',
   vocab: 'Từ vựng bổ trợ',
   extra: 'Ngữ pháp bổ trợ',
   'v2-practice': 'Bài luyện V2 bổ sung',
@@ -77,7 +83,7 @@ export function createQuestionBank(bundle) {
   } = bundle;
 
   const allGraded = questions.filter((q) => q.status === 'reviewed');
-  const v1Baseline = allGraded.filter((q) => q.sourceId !== 'v2-practice');
+  const v1Baseline = allGraded.filter((q) => V1_BASELINE_SOURCES.has(q.sourceId));
   const supplemental = allGraded.filter((q) => q.sourceId === 'v2-practice');
   const byId = Object.fromEntries(allGraded.map((q) => [q.id, q]));
   const groupsById = Object.fromEntries(groups.map((g) => [g.id, g]));

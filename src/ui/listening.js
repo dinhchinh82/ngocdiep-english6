@@ -7,7 +7,7 @@ export function renderListening(container, ctx) {
 
   container.innerHTML = `
     <h1>Luyện nghe &amp; Chép chính tả</h1>
-    <p class="muted">4 bài nghe theo đoạn được tạo bằng <strong>giọng đọc tổng hợp tiếng Anh</strong> dựa trên transcript của 2 đề thử (không phải audio gốc của trường).</p>
+    <p class="muted">${listeningGroups.length} bài nghe theo đoạn được tạo bằng <strong>giọng đọc tổng hợp tiếng Anh</strong> dựa trên transcript của bộ ${bank.exams.length} đề thi thử (không phải audio gốc của trường).</p>
 
     <div class="banner amber">
       <strong>Lưu ý minh bạch học liệu:</strong> Ex.17 và Ex.18 trong đề cương gốc không kèm file âm thanh hay transcript chính thức nên được giữ ở danh sách chờ (<code>pending.json</code>) và không đưa vào chấm điểm.
@@ -63,6 +63,6 @@ export function renderListening(container, ctx) {
   });
 
   container.querySelector('#start-all-dictation')?.addEventListener('click', () => {
-    ctx.startSessionFromQuestions('Luyện chép chính tả (4 bài)', dictations, 'practice');
+    ctx.startSessionFromQuestions(`Luyện chép chính tả (${dictations.length} bài)`, dictations, 'practice');
   });
 }

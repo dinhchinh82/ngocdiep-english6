@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "contentVersion": "2.0.0",
+  "contentVersion": "2.1.0",
   "generatedFrom": "baseline/v1-index.html",
   "baselineSha256": "0ba8128384a385f7d926b57fe4669f01ae53b2aebddde1ff07576f155d6776ae",
   "counts": {
@@ -12,11 +12,18 @@
       "vocab": 63,
       "extra": 9
     },
-    "supplementalV2Questions": 29,
+    "v2MockQuestions": 160,
+    "v2MocksBySource": {
+      "test3": 40,
+      "test4": 40,
+      "test5": 40,
+      "test6": 40
+    },
+    "supplementalV2Questions": 37,
     "pendingExcludedQuestions": 10,
-    "groups": 22,
+    "groups": 38,
     "words": 63,
-    "assets": 8
+    "assets": 16
   },
   "files": {
     "curriculum": "./data/curricula/english6-term1.json",
@@ -31,6 +38,10 @@
       "./data/questions/school.json",
       "./data/questions/mock01.json",
       "./data/questions/mock02.json",
+      "./data/questions/mock03.json",
+      "./data/questions/mock04.json",
+      "./data/questions/mock05.json",
+      "./data/questions/mock06.json",
       "./data/questions/vocabulary.json",
       "./data/questions/extra.json",
       "./data/questions/supplemental-v2.json"
@@ -120,6 +131,94 @@
       "mime": "audio/mpeg",
       "bytes": 120128,
       "sha256": "0c915a0b66fd31dfa28a41a845f685068442bbb5248b04e0e4a3c32f9e21d18e"
+    },
+    {
+      "id": "t3-1.mp3",
+      "type": "audio",
+      "path": "./assets/audio/t3-1.mp3",
+      "title": "Test 3 · Listening 1 (Phuong – Best Friend & Art Club)",
+      "origin": "v2-mock-test-3-synthetic-tts",
+      "synthetic": true,
+      "mime": "audio/mpeg",
+      "bytes": 144683,
+      "sha256": "d03b6ec7fae94c73e786467efbccccbff057bffbf235b6a609f76e160d503883"
+    },
+    {
+      "id": "t3-2.mp3",
+      "type": "audio",
+      "path": "./assets/audio/t3-2.mp3",
+      "title": "Test 3 · Listening 2 (Quang – Family Trip to Mui Ne)",
+      "origin": "v2-mock-test-3-synthetic-tts",
+      "synthetic": true,
+      "mime": "audio/mpeg",
+      "bytes": 147060,
+      "sha256": "6fc65a1da141ced6e45f83b5effea28c4cdc45a059dd6a2d69cb2471bddc16b6"
+    },
+    {
+      "id": "t4-1.mp3",
+      "type": "audio",
+      "path": "./assets/audio/t4-1.mp3",
+      "title": "Test 4 · Listening 1 (Kien – Grandparents’ Country House)",
+      "origin": "v2-mock-test-4-synthetic-tts",
+      "synthetic": true,
+      "mime": "audio/mpeg",
+      "bytes": 149620,
+      "sha256": "6734482a5fecc63953bb6273d1478d70b6de79e8d253ee3cd865053824e7125c"
+    },
+    {
+      "id": "t4-2.mp3",
+      "type": "audio",
+      "path": "./assets/audio/t4-2.mp3",
+      "title": "Test 4 · Listening 2 (Vy – Preparing for Tet)",
+      "origin": "v2-mock-test-4-synthetic-tts",
+      "synthetic": true,
+      "mime": "audio/mpeg",
+      "bytes": 161323,
+      "sha256": "4272e4268c16e5b17261d7767c2a7895e7ab50c35e1abe570c92a0accd496514"
+    },
+    {
+      "id": "t5-1.mp3",
+      "type": "audio",
+      "path": "./assets/audio/t5-1.mp3",
+      "title": "Test 5 · Listening 1 (An – Sunrise Boarding School)",
+      "origin": "v2-mock-test-5-synthetic-tts",
+      "synthetic": true,
+      "mime": "audio/mpeg",
+      "bytes": 176317,
+      "sha256": "4a0121aaaa7499b8f2bd12332ce9e4cfda038cc3f9b291bf644f1c11fd915110"
+    },
+    {
+      "id": "t5-2.mp3",
+      "type": "audio",
+      "path": "./assets/audio/t5-2.mp3",
+      "title": "Test 5 · Listening 2 (Walking Tour in a Coastal Town)",
+      "origin": "v2-mock-test-5-synthetic-tts",
+      "synthetic": true,
+      "mime": "audio/mpeg",
+      "bytes": 175951,
+      "sha256": "88e904d9d0864b66f4c34de61b30fd170a7502bad2b613e7abd258e93243c83a"
+    },
+    {
+      "id": "t6-1.mp3",
+      "type": "audio",
+      "path": "./assets/audio/t6-1.mp3",
+      "title": "Test 6 · Listening 1 (Teacher Briefing – Ba Be Lake Trip)",
+      "origin": "v2-mock-test-6-synthetic-tts",
+      "synthetic": true,
+      "mime": "audio/mpeg",
+      "bytes": 191311,
+      "sha256": "93748e8d8a7a7de258dcee8179840baa4c8d91fbcb6fd9582dc4aad0201c62e0"
+    },
+    {
+      "id": "t6-2.mp3",
+      "type": "audio",
+      "path": "./assets/audio/t6-2.mp3",
+      "title": "Test 6 · Listening 2 (Linh – Tet Reunion in Hue)",
+      "origin": "v2-mock-test-6-synthetic-tts",
+      "synthetic": true,
+      "mime": "audio/mpeg",
+      "bytes": 181620,
+      "sha256": "98684fceca4dc5bf7a367a047fff9fe09779d3c5be15caba617b79d746f42005"
     }
   ]
 }

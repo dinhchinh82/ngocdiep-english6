@@ -7,6 +7,7 @@ export function renderHome(container, ctx) {
   const stats = computeProgressAnalytics(state, bank, clock);
   const name = state.settings?.displayName || 'Chíp';
   const bestLabel = stats.bestExamScore !== null ? stats.bestExamScore.toFixed(2).replace(/\.00$/, '') : '—';
+  const listeningCount = bank.groups.filter((g) => g.kind === 'listening').length;
 
   container.innerHTML = `
     <section class="hero">
@@ -61,8 +62,8 @@ export function renderHome(container, ctx) {
       <a class="tile" href="#/listening">
         <span class="icon" aria-hidden="true">🎧</span>
         <strong>Luyện nghe &amp; Chép chính tả</strong>
-        <span class="desc">4 bài nghe theo đoạn (tốc độ 0.75x–1.25x) và bài dictation kiểm đáp án</span>
-        <span class="badge">4 đoạn nghe</span>
+        <span class="desc">${listeningCount} bài nghe theo đoạn (tốc độ 0.75x–1.25x) và bài dictation kiểm đáp án</span>
+        <span class="badge">${listeningCount} đoạn nghe</span>
       </a>
       <a class="tile" href="#/practice">
         <span class="icon" aria-hidden="true">✏️</span>
@@ -90,20 +91,22 @@ export function renderHome(container, ctx) {
       </a>
     </div>
 
-    <h2>Thi thử cuối kỳ (40 câu · 60 phút · thang 10)</h2>
+    <h2>Bộ ${bank.exams.length} đề thi thử theo lộ trình độ khó (40 câu · 60 phút · thang 10)</h2>
     <div class="two">
-      <div class="card">
-        <div class="row between"><span class="tag">ĐỀ 01</span><span class="muted">60 phút · 40 câu</span></div>
-        <h3 class="mt-2" style="font-size:20px">Practice Test 1</h3>
-        <p class="muted">Đề cố định V1: 8 nghe · 6 phát âm · 12 ngữ pháp · 8 đọc · 6 viết.</p>
-        <button type="button" class="primary mt-1" data-quick-exam="fixed-test-1">Bắt đầu thi →</button>
-      </div>
-      <div class="card">
-        <div class="row between"><span class="tag">ĐỀ 02</span><span class="muted">60 phút · 40 câu</span></div>
-        <h3 class="mt-2" style="font-size:20px">Practice Test 2</h3>
-        <p class="muted">Đề cố định V1: 8 nghe · 6 phát âm · 12 ngữ pháp · 8 đọc · 6 viết.</p>
-        <button type="button" class="primary mt-1" data-quick-exam="fixed-test-2">Bắt đầu thi →</button>
-      </div>
+      ${bank.exams.map((ex, i) => `
+        <div class="card">
+          <div class="row between">
+            <div class="row">
+              <span class="tag">ĐỀ ${String(i + 1).padStart(2, '0')}</span>
+              ${ex.difficultyLabel ? `<span class="badge ${escapeHtml(ex.difficultyBadgeClass || '')}">${escapeHtml(ex.difficultyLabel)}</span>` : ''}
+            </div>
+            <span class="muted">60 phút · 40 câu</span>
+          </div>
+          <h3 class="mt-2" style="font-size:20px">${escapeHtml(ex.title)}</h3>
+          <p class="muted">${escapeHtml(ex.subtitle)}</p>
+          <button type="button" class="primary mt-1" data-quick-exam="${escapeHtml(ex.id)}">Bắt đầu thi →</button>
+        </div>
+      `).join('')}
     </div>
     <div class="card row between mt-2">
       <div>
