@@ -505,6 +505,96 @@
     ]
   },
   {
+    "id": "grp-t7-l1",
+    "kind": "listening",
+    "title": "Test 7 · Listening 1 (Trang – New School & Music Club)",
+    "audioRef": "t7-1.mp3",
+    "transcript": "Hello, I’m Trang. I’m in Grade 6 at Hoa Sen Secondary School. My classmate Nam plays the guitar very well, and he is very friendly and patient. We both join the school music club. The club usually meets on Tuesday afternoons, but this week we are meeting on Wednesday at half past four. Remember to bring a music notebook to the practice room.",
+    "questionIds": [
+      "t7-1",
+      "t7-2",
+      "t7-3",
+      "t7-4"
+    ],
+    "atomic": true,
+    "ordered": true,
+    "unitIds": [
+      "u1",
+      "u3"
+    ],
+    "topicIds": [
+      "school",
+      "friends"
+    ]
+  },
+  {
+    "id": "grp-t7-l2",
+    "kind": "listening",
+    "title": "Test 7 · Listening 2 (Huy – Weekend Trip to Hoi An)",
+    "audioRef": "t7-2.mp3",
+    "transcript": "Hi, I’m Huy. This weekend, my family is going to Hoi An Old Town by bus. The trip takes about forty-five minutes from our house in Da Nang. In the evening, we want to see the colourful lanterns beside the Thu Bon River and eat some local noodles. The streets in the old town are quieter and narrower than the main roads in Da Nang. Remember, visitors must walk on the old streets at night and mustn’t ride motorbikes there.",
+    "questionIds": [
+      "t7-5",
+      "t7-6",
+      "t7-7",
+      "t7-8"
+    ],
+    "atomic": true,
+    "ordered": true,
+    "unitIds": [
+      "u5",
+      "u4"
+    ],
+    "topicIds": [
+      "travel",
+      "places"
+    ]
+  },
+  {
+    "id": "grp-t8-l1",
+    "kind": "listening",
+    "title": "Test 8 · Listening 1 (Khoa – Best Friend & Football Club)",
+    "audioRef": "t8-1.mp3",
+    "transcript": "Hi, I’m Khoa. My best friend is Bao. He is tall with short black hair, and he is very sporty and helpful. We live in the same neighbourhood, so we often cycle to school together. Our football club usually practises at four o’clock on Saturday afternoons. However, this weekend we are meeting at a quarter past eight in the morning for a friendly match. Our coach says everyone should bring trainers and a water bottle.",
+    "questionIds": [
+      "t8-1",
+      "t8-2",
+      "t8-3",
+      "t8-4"
+    ],
+    "atomic": true,
+    "ordered": true,
+    "unitIds": [
+      "u3",
+      "u1"
+    ],
+    "topicIds": [
+      "friends",
+      "daily-routines"
+    ]
+  },
+  {
+    "id": "grp-t8-l2",
+    "kind": "listening",
+    "title": "Test 8 · Listening 2 (Ngoc – Getting Ready for Tet)",
+    "audioRef": "t8-2.mp3",
+    "transcript": "Hello, I’m Ngoc. Tet is my favourite holiday of the year. On the twenty-eighth day of the lunar month, I go to the flower market with my parents. We buy a small kumquat tree and some red envelopes there. At home, I help my mother clean the kitchen and make banh chung. My grandmother always reminds us that we should give kind wishes to our relatives, and we shouldn’t break bowls or plates at Tet.",
+    "questionIds": [
+      "t8-5",
+      "t8-6",
+      "t8-7",
+      "t8-8"
+    ],
+    "atomic": true,
+    "ordered": true,
+    "unitIds": [
+      "u6"
+    ],
+    "topicIds": [
+      "tet"
+    ]
+  },
+  {
     "id": "grp-t3-r1",
     "kind": "notice",
     "title": "Test 3 · Science Club Notice",
@@ -604,6 +694,58 @@
       "t6-30",
       "t6-31",
       "t6-32"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-t7-r1",
+    "kind": "notice",
+    "title": "Test 7 · Book Club Notice",
+    "text": "SCHOOL BOOK CLUB<br/>Love reading stories? Come and join us!<br/>- Time: (27) _____ Friday afternoon, from 3:00 to 4:15 p.m.<br/>- Place: Room 105, next to the school library.<br/>- We have (28) _____ new comic books and short stories for all members to share.",
+    "questionIds": [
+      "t7-27",
+      "t7-28"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-t7-r2",
+    "kind": "passage",
+    "title": "Test 7 · Linh’s Cosy Flat in Hue",
+    "text": "My name is Linh, and my family lives in a cosy flat on the third floor in Hue. It is near the Perfume River, so we can walk along the riverbank every evening. Our flat has a bright living room, two bedrooms, a small kitchen and a sunny balcony. In my bedroom, there is a desk under the window and a wardrobe opposite my bed. The area around our building is much quieter and more <u>peaceful</u> than the busy city centre. At weekends, my parents often take me to visit old pagodas or try famous local dishes near our home.",
+    "questionIds": [
+      "t7-29",
+      "t7-30",
+      "t7-31",
+      "t7-32"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-t8-r1",
+    "kind": "notice",
+    "title": "Test 8 · History Museum Visit",
+    "text": "HISTORY MUSEUM TRIP<br/>Notice for all Grade 6 students:<br/>- The school bus leaves (27) _____ 8:00 a.m. sharp this Sunday.<br/>- Please wear your school uniform and bring a small bottle of water.<br/>- Inside the museum, students (28) _____ touch the old objects or take flash photos.",
+    "questionIds": [
+      "t8-27",
+      "t8-28"
+    ],
+    "atomic": true,
+    "ordered": true
+  },
+  {
+    "id": "grp-t8-r2",
+    "kind": "passage",
+    "title": "Test 8 · Discovering Phong Nha Cave",
+    "text": "Phong Nha Cave is a famous natural wonder in Quang Binh Province, central Viet Nam. To enter the cave, visitors take a short boat trip along the Son River. Inside the cave, the air is much cooler than outside, even on hot summer days. Tourists can admire <u>amazing</u> rock shapes and clear underground water under the soft lights. If you visit Phong Nha Cave, you should wear comfortable shoes and bring a light jacket. Remember not to drop rubbish into the river so we can keep the wonder clean.",
+    "questionIds": [
+      "t8-29",
+      "t8-30",
+      "t8-31",
+      "t8-32"
     ],
     "atomic": true,
     "ordered": true

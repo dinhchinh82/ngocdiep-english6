@@ -80,6 +80,8 @@ export function filterQuestions(questions, criteria = {}, state = null, clock = 
         expanded.add('test4');
         expanded.add('test5');
         expanded.add('test6');
+        expanded.add('test7');
+        expanded.add('test8');
       }
       if (expanded.has('supp')) {
         expanded.add('vocab');
