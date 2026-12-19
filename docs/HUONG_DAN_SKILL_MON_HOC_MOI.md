@@ -8,7 +8,7 @@ Tài liệu này dành cho phụ huynh/người dùng muốn tạo một **web �
 
 - **Vị trí skill toàn cục (đã cài sẵn, tự nhận diện ở mọi dự án):**
   `~/.gemini/config/skills/web-on-tap-mon-hoc/`
-- **7 môn học được hỗ trợ (THCS – chương trình GDPT 2018):**
+- **8 môn học được hỗ trợ (THCS – chương trình GDPT 2018):**
   1. **Khoa học Tự nhiên (KHTN)**
   2. **Địa lý**
   3. **Lịch sử** *(làm riêng hoặc ghép **Lịch sử & Địa lý**)*
@@ -16,6 +16,7 @@ Tài liệu này dành cho phụ huynh/người dùng muốn tạo một **web �
   5. **Ngữ văn (Văn)**
   6. **Tin học**
   7. **Công nghệ**
+  8. **Tiếng Nhật**
 - **Chưa áp dụng cho môn Toán:** Môn Toán có yêu cầu công thức LaTeX, vẽ hình học/đồ thị và chấm biểu thức tương đương riêng nên sẽ cân nhắc thiết kế sau.
 
 ---
@@ -26,12 +27,13 @@ Tài liệu này dành cho phụ huynh/người dùng muốn tạo một **web �
    - `104_Chip_KHTN6/`
    - `105_Chip_Van6/`
    - `106_Chip_Su_Dia6/`
+   - `107_Chip_TiengNhat6/`
 2. **Đặt file đề cương vào thư mục con `references/`** trong dự án mới:
    - File `.docx` hoặc `.pdf` (kèm file đáp án riêng nếu nhà trường có phát).
    - *Lưu ý:* Nếu có ảnh câu hỏi nào bị mờ trong file gốc, bạn có thể chụp ảnh rõ đặt cùng vào `references/`.
 3. **Mở thư mục môn mới trong Antigravity** và bắt đầu **một cuộc trò chuyện mới** (để ngữ cảnh gọn, tiết kiệm token và không lẫn dữ liệu môn Tiếng Anh).
 4. **Chọn trước tên repo GitHub Pages (`/<repo-name>/`)** ngắn gọn, không dấu, viết thường:
-   - Ví dụ: `chip-khtn6`, `chip-van6`, `chip-su-dia6`, `chip-gdcd6`, `chip-tinhoc6`, `chip-congnghe6`.
+   - Ví dụ: `chip-khtn6`, `chip-van6`, `chip-su-dia6`, `chip-gdcd6`, `chip-tinhoc6`, `chip-congnghe6`, `chip-tiengnhat6`.
    - **Lưu ý quyền riêng tư GitHub:**
      - **GitHub Free:** repo bắt buộc **Public** để bật GitHub Pages — nhưng skill luôn tách bản chạy sạch `dist-pages/` đẩy lên `gh-pages` nên **không** làm lộ thư mục `references/` (file đề cương gốc), `scripts/`, `tests/`, `docs/`.
      - **Muốn giữ repo Private hoàn toàn:** dùng **GitHub Pro** (Pages vẫn mở Public bình thường), hoặc kết nối repo Private miễn phí với **Cloudflare Pages / Vercel / Netlify** trỏ vào `dist-pages/` (hoặc nhánh `gh-pages`).
@@ -55,7 +57,7 @@ Hãy dùng skill `web-on-tap-mon-hoc` để tạo web ôn tập tĩnh cho Chíp 
 Yêu cầu: bám sát 100% phạm vi đề cương & SGK (không vượt cấp), tách câu mờ hình/thiếu dữ liệu vào pending.json, cô lập localStorage riêng cho môn này, chạy đủ 3 tầng kiểm thử (validate, unit, E2E subpath), build dist-pages sạch và cập nhật docs/HANDOFF.md.
 ```
 
-### 3.2. Mẫu sẵn cho từng môn (7 môn + bản ghép Lịch sử & Địa lý)
+### 3.2. Mẫu sẵn cho từng môn (8 môn + bản ghép Lịch sử & Địa lý)
 
 #### Khoa học Tự nhiên (KHTN)
 ```text
@@ -105,6 +107,12 @@ Dùng skill `web-on-tap-mon-hoc` tạo web ôn tập môn Công nghệ 6 HK1 t�
 Có Cẩm nang Quy trình & An toàn, bảng phân loại (chế biến nhiệt/không nhiệt, loại vải, thông số V/W), `reorder` quy trình kỹ thuật/chế biến, `tf_group` an toàn & tiết kiệm điện, và `self_assess` bài tập thực tiễn có rubric. Mọi hình thiết bị mờ tách vào `pending.json`. Tạo 6 đề phân tầng, test đủ 3 tầng và build `dist-pages/`.
 ```
 
+#### Tiếng Nhật
+```text
+Dùng skill `web-on-tap-mon-hoc` tạo web ôn tập môn Tiếng Nhật 6 HK1 từ `references/De_cuong_TiengNhat6_HK1.docx` (SGK <KNTT/CTST/Cánh Diều>, repo `chip-tiengnhat6`).
+Bắt buộc có bảng chữ cái `#/kana` (Hiragana/Katakana + âm đục/ghép/ngắt/trường âm), hỗ trợ Kanji có Furigana `<ruby>` + `lang="ja"`, nút gạt `Hiện Romaji`/`Hiện Furigana` (mặc định TẮT Romaji trong đề thi), Sổ tay Trợ từ & Mẫu câu (`は`/`へ`/`を`), `reorder` câu S–O–V, `fill` dùng `japanese-kana` (phân biệt chính xác `っ` vs `つ`, trường âm `ー`, Hiragana vs Katakana). Phần Nghe thiếu MP3/transcript trong đề cương gốc tách vào `pending.json` (chỉ được tạo TTS `say -v Kyoko` cho đề thi thử mở rộng kèm `synthetic: true`). Không đưa ngữ pháp/Kanji vượt cấp N4–N3 vào đề lớp 6. Tạo 6 đề phân tầng, test đủ 3 tầng và build `dist-pages/`.
+```
+
 ---
 
 ## 4. Bước 3 — Skill sẽ tự làm gì & Bảng kiểm nghiệm thu nhanh cho phụ huynh
@@ -119,8 +127,8 @@ Có Cẩm nang Quy trình & An toàn, bảng phân loại (chế biến nhiệt/
 
 ### Checklist 6 điểm phụ huynh tự kiểm trước khi đưa Chíp học
 1. **Kiểm tra mục câu chờ bản rõ (`pending.json`):** Xem thông báo số câu đang tạm tách trên trang chủ; nếu có câu bị mờ hình, chụp ảnh nét hơn gửi bổ sung.
-2. **Mở thử trên điện thoại Chíp (iOS Safari / Android Chrome):** Kiểm tra bảng biểu, công thức (`H₂O`, `m³`), đoạn thơ và ảnh minh họa không bị tràn ngang hay cắt chữ.
-3. **Thử các dạng câu đặc thù:** Làm thử 1 câu `reorder` (chọn từ đầu tiên không bị khóa sớm), 1 câu `tf_group` Đúng/Sai 4 ý, và 1 câu tự luận (nếu có) để chắc màn Kết quả tách bạch điểm tự động với điểm tự đánh giá tham khảo.
+2. **Mở thử trên điện thoại Chíp (iOS Safari / Android Chrome):** Kiểm tra bảng biểu, công thức (`H₂O`, `m³`), đoạn thơ, ảnh minh họa — riêng môn **Tiếng Nhật** kiểm thêm chữ Kana/Furigana (`<ruby>`), font chữ Nhật không lệch nét và phát âm MP3 nghe mượt — không bị tràn ngang hay cắt chữ.
+3. **Thử các dạng câu đặc thù:** Làm thử 1 câu `reorder` (chọn từ đầu tiên không bị khóa sớm), 1 câu `tf_group` Đúng/Sai 4 ý, và 1 câu tự luận (nếu có) để chắc màn Kết quả tách bạch điểm tự động với điểm tự đánh giá tham khảo. Với **Tiếng Nhật**, kiểm tra nút gạt `Hiện Romaji` mặc định **TẮT** trong đề thi.
 4. **Xác nhận không ghi đè tiến độ Chíp English 6:** Mở lại `https://dinhchinh82.github.io/ngocdiep-english6/` và kiểm tra lịch sử/điểm Tiếng Anh vẫn còn nguyên.
 5. **Kiểm tra link live trên GitHub Pages:** Mở URL `https://dinhchinh82.github.io/<repo-name>/` tải bình thường (HTTP 200), không lỗi ảnh, không lộ thư mục `references/`.
 6. **Sao lưu tiến độ định kỳ:** Nhắc Chíp vào **Cài đặt → Xuất sao lưu JSON** sau mỗi tuần ôn hoặc trước khi đổi điện thoại/trình duyệt.
